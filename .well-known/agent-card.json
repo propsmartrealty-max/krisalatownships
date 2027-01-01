@@ -1,0 +1,63 @@
+{
+  "name": "Krisala Developers Portfolio Discovery",
+  "description": "Read-only public A2A discovery card for Krisala Developers' 25 real estate project entities across Pune & PCMC (townships, residential, commercial, and plotted developments). Provides access to Schema.org JSON-LD entities, MahaRERA specs, CAD blueprints, RSS feeds, and JSON Feed v1.1.",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "Krisala Developers Pvt. Ltd.",
+    "url": "https://krisalatownships.com/"
+  },
+  "documentationUrl": "https://krisalatownships.com/projects/",
+  "supportedInterfaces": [
+    {
+      "url": "https://krisalatownships.com/projects-feed.json",
+      "protocolBinding": "HTTP+JSON",
+      "protocolVersion": "1.1"
+    }
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "application/ld+json",
+    "application/rss+xml",
+    "text/html"
+  ],
+  "skills": [
+    {
+      "id": "list-projects",
+      "name": "List All 25 Krisala Projects",
+      "description": "Retrieve the complete JSON Feed v1.1 catalog of all 25 Krisala Developers projects across Pune & PCMC including status, corridor, tagline, and canonical entity links.",
+      "tags": ["real-estate", "pune", "portfolio", "catalog"],
+      "examples": [
+        "GET https://krisalatownships.com/projects-feed.json"
+      ]
+    },
+    {
+      "id": "get-project-entity",
+      "name": "Get Project JSON-LD Entity & MahaRERA Specs",
+      "description": "Fetch Schema.org JSON-LD @graph metadata (ApartmentComplex/Place, Article, BreadcrumbList, FAQPage, amenities, MahaRERA registration, and carpet ranges) for any project slug.",
+      "tags": ["schema-org", "json-ld", "maharera", "specifications"],
+      "examples": [
+        "GET https://krisalatownships.com/projects/krisala-aventis/entity.json",
+        "GET https://krisalatownships.com/projects/krisala-hiranandani-township/entity.json"
+      ]
+    },
+    {
+      "id": "get-project-feed",
+      "name": "Subscribe to Per-Project RSS 2.0 Feed",
+      "description": "Retrieve dedicated RSS 2.0 feeds for any individual Krisala project or the master portfolio feed covering editorial guides, floor plans, master layouts, and artifacts.",
+      "tags": ["rss", "feed", "floor-plans", "master-layout"],
+      "examples": [
+        "GET https://krisalatownships.com/feed.xml",
+        "GET https://krisalatownships.com/projects/krisala-central-wakad/feed.xml"
+      ]
+    }
+  ]
+}

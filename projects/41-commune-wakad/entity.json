@@ -168,39 +168,47 @@
           "name": "Where is 41 Commune Wakad located in Pune?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "41 Commune Wakad is located at Wakad, Pune within the strategic Wakad growth corridor of Pune, offering direct access to Wakad Flyover (03 mins), Balewadi High Street (07 mins), Hinjawadi Phase 1 (10 mins)."
+            "text": "41 Commune Wakad is located at Wakad, Pune within the strategic Wakad corridor, offering direct access to Wakad Flyover (03 mins), Balewadi High Street (07 mins), Hinjawadi Phase 1 (10 mins)."
           }
         },
         {
           "@type": "Question",
-          "name": "What configurations and carpet areas are offered at 41 Commune Wakad?",
+          "name": "What configurations, floor plans and carpet areas are offered at 41 Commune Wakad?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "41 Commune Wakad offers Studios, Retail & Co-Working with indicative carpet / plot area spanning 350 – 2,800 Sq. Ft.. Each layout emphasizes daylight, cross-ventilation, and efficient spatial utility aligned with Krisala Developers’ design standards."
+            "text": "41 Commune Wakad features Studios, Retail & Co-Working with an indicative carpet / plot range of 350 – 2,800 Sq. Ft.. Indicative schematic floor plans and master layout zoning are available above; always verify sanctioned unit dimensions on the official brochure before booking."
           }
         },
         {
           "@type": "Question",
-          "name": "What is the current status and MahaRERA registration of 41 Commune Wakad?",
+          "name": "What is the price, cost sheet, and booking status of 41 Commune Wakad?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "41 Commune Wakad is currently listed as Ongoing (Ongoing). Regulatory reference: MahaRERA Registered. Buyers are advised to verify official registration details directly on the MahaRERA portal or official krisala.com listing."
+            "text": "41 Commune Wakad is currently Ongoing (Ongoing). Contact Krisala’s official advisory desk for current inventory, cost sheet, and booking milestones. Upfront statutory costs (stamp duty, registration, GST where applicable) and monthly loan outflow can be estimated on our Pune EMI & Stamp Duty Calculator (/emi-calculator/)."
           }
         },
         {
           "@type": "Question",
-          "name": "Who is the developer behind 41 Commune Wakad?",
+          "name": "What is the MahaRERA registration status of 41 Commune Wakad?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "41 Commune Wakad is developed by Krisala Developers Pvt. Ltd. (Headquartered at Amar Business Zone, Baner, Pune – 411045), a trusted real estate brand with 15+ years of experience, 21+ delivered projects, 25M+ sq. ft. under development, and 10,000+ happy homeowners."
+            "text": "Regulatory reference for 41 Commune Wakad: MahaRERA Registered. Homebuyers are advised to independently verify phase-wise registration details, sanctioned layouts, and completion timelines on the official MahaRERA portal."
           }
         },
         {
           "@type": "Question",
-          "name": "How can I request a brochure, floor plan, or site visit for 41 Commune Wakad?",
+          "name": "Who is 41 Commune Wakad best suited for — families, IT professionals, NRIs, or investors?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can print the indicative architectural floor plans directly from this page, visit the official project listing at https://krisala.com/projects/41-commune-wakad/, or connect with Krisala’s private advisory desk at +91 91721 74141 / connect@krisala.com."
+            "text": "Positioned in Wakad with access to major employment hubs, schools, healthcare, and transit routes, 41 Commune Wakad serves entrepreneurs, retail brands, startups, and commercial investors."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I request the official brochure or schedule a site visit for 41 Commune Wakad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can print this project dossier directly, visit the official listing at https://krisala.com/projects/41-commune-wakad/, or connect with Krisala Developers’ private advisory desk at +91 91721 74141 / connect@krisala.com to arrange an in-person site visit or virtual walkthrough."
           }
         }
       ]

@@ -1,67 +1,66 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/locations/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
-  <url>
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/locations/vadgaon-lonavala/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
-  <url>
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/locations/mamurdi/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
-  <url>
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/locations/ravet/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
-  <url>
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/locations/punawale/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
-  <url>
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/locations/tathawade/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
-  <url>
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/locations/hinjawadi/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
-  <url>
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/locations/wakad/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
-  <url>
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/locations/balewadi/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
-  <url>
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/locations/hadapsar/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
-  <url>
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/locations/nagpur/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>

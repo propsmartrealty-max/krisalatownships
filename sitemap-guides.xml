@@ -1,67 +1,66 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/guides/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
-  <url>
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/guides/tathawade-vs-hinjawadi-vs-punawale/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
-  <url>
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/guides/maharera-verification-checklist-pune/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
-  <url>
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/guides/what-are-025-bed-residences/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
-  <url>
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/guides/pune-nri-property-buying-guide/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
-  <url>
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/guides/pune-ring-road-metro-impact-2027/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
-  <url>
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/guides/township-vs-standalone-apartment-pune/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
-  <url>
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/guides/pune-stamp-duty-registration-charges-2027/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
-  <url>
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/guides/na-villa-plots-lonavala-vadgaon-checklist/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
-  <url>
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/guides/commercial-property-investment-wakad-hinjawadi/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
-  <url>
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/guides/krisala-hiranandani-nagpur-township-guide/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>

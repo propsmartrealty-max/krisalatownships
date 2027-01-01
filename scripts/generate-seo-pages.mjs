@@ -41,28 +41,70 @@ const statusClass = (status) => {
 };
 
 function buildFaqs(p, bp) {
+  const availabilityNote =
+    p.status === "Sold Out"
+      ? `${p.name} is currently Sold Out; buyers interested in Krisala homes nearby can explore ongoing projects in ${p.corridor} or compare alternatives via /compare/.`
+      : p.status === "Completed"
+      ? `${p.name} is a delivered community. Resale and rental availability varies by individual homeowner listings.`
+      : `${p.name} is currently ${p.status} (${p.year}). Contact Krisala’s official advisory desk for current inventory, cost sheet, and booking milestones.`;
+
   return [
     {
-      q: `Where is ${p.name} located in Pune?`,
-      a: `${p.name} is located at ${p.location} within the strategic ${p.corridor} growth corridor of Pune, offering direct access to ${p.connectivity.map((c) => `${c.place} (${c.time})`).join(", ")}.`,
+      q: `Where is ${p.name} located in ${p.corridor === "Nagpur" ? "Nagpur" : "Pune"}?`,
+      a: `${p.name} is located at ${p.location} within the strategic ${p.corridor} corridor, offering direct access to ${p.connectivity.map((c) => `${c.place} (${c.time})`).join(", ")}.`,
     },
     {
-      q: `What configurations and carpet areas are offered at ${p.name}?`,
-      a: `${p.name} offers ${p.configs} with indicative carpet / plot area spanning ${bp.carpet}. Each layout emphasizes daylight, cross-ventilation, and efficient spatial utility aligned with Krisala Developers’ design standards.`,
+      q: `What configurations, floor plans and carpet areas are offered at ${p.name}?`,
+      a: `${p.name} features ${p.configs} with an indicative carpet / plot range of ${bp.carpet}. Indicative schematic floor plans and master layout zoning are available above; always verify sanctioned unit dimensions on the official brochure before booking.`,
     },
     {
-      q: `What is the current status and MahaRERA registration of ${p.name}?`,
-      a: `${p.name} is currently listed as ${p.status} (${p.year}). Regulatory reference: ${bp.rera}. Buyers are advised to verify official registration details directly on the MahaRERA portal or official krisala.com listing.`,
+      q: `What is the price, cost sheet, and booking status of ${p.name}?`,
+      a: `${availabilityNote} Upfront statutory costs (stamp duty, registration, GST where applicable) and monthly loan outflow can be estimated on our Pune EMI & Stamp Duty Calculator (/emi-calculator/).`,
     },
     {
-      q: `Who is the developer behind ${p.name}?`,
-      a: `${p.name} is developed by Krisala Developers Pvt. Ltd. (Headquartered at Amar Business Zone, Baner, Pune – 411045), a trusted real estate brand with 15+ years of experience, 21+ delivered projects, 25M+ sq. ft. under development, and 10,000+ happy homeowners.`,
+      q: `What is the MahaRERA registration status of ${p.name}?`,
+      a: `Regulatory reference for ${p.name}: ${bp.rera}. Homebuyers are advised to independently verify phase-wise registration details, sanctioned layouts, and completion timelines on the official MahaRERA portal.`,
     },
     {
-      q: `How can I request a brochure, floor plan, or site visit for ${p.name}?`,
-      a: `You can print the indicative architectural floor plans directly from this page, visit the official project listing${p.officialUrl ? ` at ${p.officialUrl}` : ""}, or connect with Krisala’s private advisory desk at +91 91721 74141 / connect@krisala.com.`,
+      q: `Who is ${p.name} best suited for — families, IT professionals, NRIs, or investors?`,
+      a: `Positioned in ${p.corridor} with access to major employment hubs, schools, healthcare, and transit routes, ${p.name} serves ${p.category === "Commercial" ? "entrepreneurs, retail brands, startups, and commercial investors" : p.category === "Plotted" ? "custom villa builders, second-home buyers, NRIs, and long-term land investors" : "first-time homebuyers, growing families, IT professionals, NRIs, and long-term investors"}.`,
+    },
+    {
+      q: `How can I request the official brochure or schedule a site visit for ${p.name}?`,
+      a: `You can print this project dossier directly, visit the official listing${p.officialUrl ? ` at ${p.officialUrl}` : ""}, or connect with Krisala Developers’ private advisory desk at +91 91721 74141 / connect@krisala.com to arrange an in-person site visit or virtual walkthrough.`,
     },
   ];
+}
+
+function buildIntentClusterHTML(p, bp) {
+  const audience =
+    p.category === "Commercial"
+      ? "Retail Brands · Boutique Offices · Startups · Investors"
+      : p.category === "Plotted"
+      ? "Villa Builders · Second-Home Buyers · NRIs · Land Investors"
+      : "Families · IT Professionals · First-Time Buyers · NRIs · Investors";
+
+  return `
+    <h3>Buyer Research &amp; Topic-Cluster Quick Answers</h3>
+    <div class="pp-highlights-grid" style="margin-top:16px; margin-bottom:28px;">
+      <div class="pp-hl-card">
+        <span class="pp-hl-num">01</span>
+        <span class="pp-hl-text"><strong>Price, Cost &amp; EMI:</strong> ${esc(p.status === "Sold Out" ? "Sold Out — check resale/nearby launches" : p.status === "Completed" ? "Delivered — resale & rental market" : "Official cost sheet on request")} · <a href="../../emi-calculator/" style="color:var(--gold-dark); text-decoration:underline;">Estimate EMI &amp; Stamp Duty</a></span>
+      </div>
+      <div class="pp-hl-card">
+        <span class="pp-hl-num">02</span>
+        <span class="pp-hl-text"><strong>Floor Plans &amp; Brochure:</strong> ${esc(p.configs)} (${esc(bp.carpet)}) · <a href="#plans" style="color:var(--gold-dark); text-decoration:underline;">Inspect Master Layout &amp; CAD Plans</a></span>
+      </div>
+      <div class="pp-hl-card">
+        <span class="pp-hl-num">03</span>
+        <span class="pp-hl-text"><strong>MahaRERA &amp; Compliance:</strong> ${esc(bp.rera)} · <a href="../../guides/maharera-verification-checklist-pune/" style="color:var(--gold-dark); text-decoration:underline;">6-Step Verification Guide</a></span>
+      </div>
+      <div class="pp-hl-card">
+        <span class="pp-hl-num">04</span>
+        <span class="pp-hl-text"><strong>Ideal Buyer Profiles:</strong> ${esc(audience)} · <a href="../../compare/" style="color:var(--gold-dark); text-decoration:underline;">Compare Side-by-Side</a></span>
+      </div>
+    </div>
+  `;
 }
 
 function buildArticleHTML(p, bp) {
@@ -70,17 +112,19 @@ function buildArticleHTML(p, bp) {
   return `
     <h2>${esc(p.name)} — Architectural Guide &amp; Micro-Market Analysis</h2>
     <p>${esc(p.description)}</p>
-    <p>Within Pune’s evolving real estate landscape, <strong>${esc(p.corridor)}</strong> has emerged as one of the most resilient and high-appreciation destinations for homebuyers and investors alike. Positioned at <strong>${esc(p.location)}</strong>, ${esc(p.name)} delivers a thoughtful equilibrium between contemporary architectural poise, everyday convenience, and long-term capital value.</p>
+    <p>Within ${p.corridor === "Nagpur" ? "Central India’s" : "Pune’s"} evolving real estate landscape, <strong>${esc(p.corridor)}</strong> has emerged as one of the most resilient destinations for homebuyers and investors evaluating location connectivity, livability, and long-term capital value. Positioned at <strong>${esc(p.location)}</strong>, ${esc(p.name)} balances contemporary architectural poise with everyday convenience.</p>
 
-    <h3>Spatial Philosophy &amp; Configuration Intelligence</h3>
-    <p>Engineered under the <em>${esc(p.series)}</em> lineage, ${esc(p.name)} offers <strong>${esc(p.configs)}</strong> across an indicative range of <strong>${esc(bp.carpet)}</strong>. Every residence and commercial plate is conceived around practical livability — minimizing wasted passageways while framing generous daylight, breeze corridors, and horizon outlooks.</p>
+    ${buildIntentClusterHTML(p, bp)}
 
-    <h3>Location &amp; Connectivity Advantage in ${esc(p.corridor)}</h3>
-    <p>Connectivity anchors both lifestyle comfort and rental demand. Residents and stakeholders at ${esc(p.name)} benefit from seamless access to key urban lifelines:</p>
+    <h3>Spatial Philosophy, Configurations &amp; Floor Plan Intelligence</h3>
+    <p>Engineered under the <em>${esc(p.series)}</em> lineage, ${esc(p.name)} offers <strong>${esc(p.configs)}</strong> across an indicative range of <strong>${esc(bp.carpet)}</strong>. Every residence and commercial plate is conceived around practical livability — minimizing wasted passageways while framing generous daylight, cross-ventilation, and horizon outlooks.</p>
+
+    <h3>Location, Amenities &amp; Connectivity Advantage in ${esc(p.corridor)}</h3>
+    <p>Connectivity to IT hubs, highways, schools, hospitals, and retail anchors both lifestyle comfort and rental demand. Residents and stakeholders at ${esc(p.name)} benefit from seamless access to key urban lifelines:</p>
     <ul>${connText}</ul>
 
-    <h3>Why Invest With Krisala Developers?</h3>
-    <p>With over <strong>15+ years</strong> of execution excellence, <strong>21+ delivered projects</strong> (3.15M+ sq. ft.), <strong>25M+ sq. ft. under development</strong>, and more than <strong>10,000+ happy homeowners</strong>, Krisala Developers brings institutional transparency and enduring trust to every micro-market it enters. ${esc(p.name)} stands as a distinct chapter in this legacy, backed by disciplined engineering and thoughtful community curation.</p>
+    <h3>Reviews, Resale, Investment &amp; Developer Legacy</h3>
+    <p>With over <strong>15+ years</strong> of execution excellence, <strong>21+ delivered projects</strong> (3.15M+ sq. ft.), <strong>25M+ sq. ft. under development</strong>, and more than <strong>10,000+ happy homeowners</strong>, Krisala Developers brings institutional transparency and enduring trust to every micro-market it enters. ${esc(p.name)} stands as a distinct, independently indexed chapter in this legacy, backed by disciplined engineering and thoughtful community curation.</p>
   `;
 }
 

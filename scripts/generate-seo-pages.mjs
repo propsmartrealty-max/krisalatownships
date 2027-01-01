@@ -791,7 +791,7 @@ fs.writeFileSync(path.join(ROOT, "sitemap.xml"), buildSitemap(), "utf8");
 fs.writeFileSync(path.join(ROOT, "feed.xml"), buildRssFeed(), "utf8");
 fs.writeFileSync(
   path.join(ROOT, "robots.txt"),
-  `User-agent: *\nContent-Signal: ai-train=no, search=yes, ai-input=no\nAllow: /\nSitemap: ${SITE_URL}/sitemap.xml\n`,
+  `User-agent: *\nContent-Signal: ai-train=no, search=yes, ai-input=no\nAllow: /\nSitemap: ${SITE_URL}/sitemap.xml\nSitemap: ${SITE_URL}/sitemap-index.xml\n`,
   "utf8"
 );
 

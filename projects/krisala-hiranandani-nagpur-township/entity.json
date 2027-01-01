@@ -45,7 +45,7 @@
         "encodingFormat": "application/rss+xml"
       },
       "sameAs": [
-        "https://krisala.com/"
+        "https://krisalatownships.com/projects/krisala-hiranandani-nagpur-township/"
       ],
       "image": [
         "https://krisalatownships.com/assets/land-of-dreams.jpg",
@@ -153,9 +153,9 @@
         "@type": "Organization",
         "@id": "https://krisalatownships.com/#organization",
         "name": "Krisala Developers",
-        "url": "https://krisala.com/",
+        "url": "https://krisalatownships.com/",
         "telephone": "+91-91721-74141",
-        "email": "connect@krisala.com"
+        "email": "info@krisalatownships.com"
       }
     },
     {
@@ -234,7 +234,7 @@
         "name": "Krisala Developers",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://krisala.com/krisala-white-logo.webp"
+          "url": "https://krisalatownships.com/assets/krisala-logo.svg"
         }
       },
       "about": {
@@ -328,7 +328,7 @@
           "name": "How can I download the brochure, master layout, or schedule a Nagpur site visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Explore the interactive golf-course Master Layout and CAD villa/plot floor plans on this page, read our complete Nagpur Township Guide (/guides/krisala-hiranandani-nagpur-township-guide/), or contact +91 91721 74141 / connect@krisala.com to request the official brochure and book a private site visit at Ladgaon / Bid Borgaon Dam."
+            "text": "Explore the interactive golf-course Master Layout and CAD villa/plot floor plans on this page, read our complete Nagpur Township Guide (/guides/krisala-hiranandani-nagpur-township-guide/), or contact +91 91721 74141 / info@krisalatownships.com to request the official brochure and book a private site visit at Ladgaon / Bid Borgaon Dam."
           }
         }
       ]

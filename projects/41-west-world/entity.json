@@ -29,7 +29,7 @@
         "encodingFormat": "application/rss+xml"
       },
       "sameAs": [
-        "https://krisala.com/projects/41-west-world-balewadi/"
+        "https://krisalatownships.com/projects/41-west-world/"
       ],
       "image": [
         "https://krisalatownships.com/assets/commercial-commune.jpg",
@@ -137,9 +137,9 @@
         "@type": "Organization",
         "@id": "https://krisalatownships.com/#organization",
         "name": "Krisala Developers",
-        "url": "https://krisala.com/",
+        "url": "https://krisalatownships.com/",
         "telephone": "+91-91721-74141",
-        "email": "connect@krisala.com"
+        "email": "info@krisalatownships.com"
       }
     },
     {
@@ -160,7 +160,7 @@
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://krisala.com/uploads/projects/41-west-world-balewadi/featured-600x600/1798527682682-hero-banner-westworld-03.webp"
+        "url": "https://krisalatownships.com/assets/commercial-commune.jpg"
       },
       "breadcrumb": {
         "@id": "https://krisalatownships.com/projects/41-west-world/#breadcrumb"
@@ -206,7 +206,7 @@
       "@id": "https://krisalatownships.com/projects/41-west-world/#article",
       "headline": "41 West World (Balewadi, Pune) — Floor Plans, Master Layout & Guide",
       "description": "Contemporary studio living & co-working near Balewadi High Street.",
-      "image": "https://krisala.com/uploads/projects/41-west-world-balewadi/featured-600x600/1798527682682-hero-banner-westworld-03.webp",
+      "image": "https://krisalatownships.com/assets/commercial-commune.jpg",
       "datePublished": "2027-01-01",
       "dateModified": "2027-01-01",
       "author": {
@@ -218,7 +218,7 @@
         "name": "Krisala Developers",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://krisala.com/krisala-white-logo.webp"
+          "url": "https://krisalatownships.com/assets/krisala-logo.svg"
         }
       },
       "about": {
@@ -280,7 +280,7 @@
           "name": "How can I request the official brochure or schedule a site visit for 41 West World?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can print this project dossier directly, visit the official listing at https://krisala.com/projects/41-west-world-balewadi/, or connect with Krisala Developers’ private advisory desk at +91 91721 74141 / connect@krisala.com to arrange an in-person site visit or virtual walkthrough."
+            "text": "You can print this project dossier directly, visit the official listing, or connect with Krisala Developers’ private advisory desk at +91 91721 74141 / info@krisalatownships.com to arrange an in-person site visit or virtual walkthrough."
           }
         }
       ]

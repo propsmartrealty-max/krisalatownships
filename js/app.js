@@ -593,7 +593,6 @@ function openDossier(projectId) {
             <div style="margin-top:28px; display:flex; gap:14px; flex-wrap:wrap;">
               <button type="button" class="btn btn-solid" id="dossierInquireBtn">Schedule Private Visit &rarr;</button>
               <a href="projects/${p.id}/index.html" class="btn btn-outline">Open Full Project Page &rarr;</a>
-              ${p.officialUrl ? `<a href="${p.officialUrl}" target="_blank" rel="noopener" class="btn btn-outline">Official krisala.com &nearr;</a>` : ``}
             </div>
           </div>
 

@@ -273,7 +273,7 @@ const GUIDES = [
       { q: "What is the current launch and MahaRERA status?", a: "The project is officially announced and currently in its pre-launch / Expression of Interest (EOI) phase. Buyers should verify specific phase-wise MahaRERA approvals directly on the official MahaRERA portal before booking." },
       { q: "Is Eleva by Hiranandani associated with the Krisala Nagpur Township?", a: "Yes — the ~₹2,100 Crore joint development combines Krisala Developers and Hiranandani Communities under the Eleva by Hiranandani township platform in New Nagpur / MIHAN." },
       { q: "Are NA villa plots near Wardha Road & MIHAN good for long-term investment?", a: "Master-planned gated townships with golf-course frontage, underground utilities, and institutional proximity (MIHAN, AIIMS, IIM, Samruddhi Mahamarg) historically show stronger liquidity and end-user appreciation than unorganized plots." },
-      { q: "How can NRIs and local buyers book a site visit or request the cost sheet?", a: "Visit the dedicated Krisala × Hiranandani Nagpur Township project page (/projects/krisala-hiranandani-nagpur-township/) or contact +91 91721 74141 / connect@krisala.com for the latest EOI details and private Ladgaon / Bid Borgaon Dam site visits." },
+      { q: "How can NRIs and local buyers book a site visit or request the cost sheet?", a: "Visit the dedicated Krisala × Hiranandani Nagpur Township project page (/projects/krisala-hiranandani-nagpur-township/) or contact +91 91721 74141 / info@krisalatownships.com for the latest EOI details and private Ladgaon / Bid Borgaon Dam site visits." },
     ],
   },
   {
@@ -405,7 +405,7 @@ function buildGuidePage(g) {
         publisher: {
           "@type": "Organization",
           name: "Krisala Developers",
-          logo: { "@type": "ImageObject", url: "https://krisala.com/krisala-white-logo.webp" },
+          logo: { "@type": "ImageObject", url: "https://krisalatownships.com/assets/krisala-logo.svg" },
         },
         mainEntityOfPage: canonical,
       },
@@ -441,9 +441,9 @@ function buildGuidePage(g) {
   <meta property="og:title" content="${esc(g.title)}">
   <meta property="og:description" content="${esc(g.summary)}">
   <meta property="og:url" content="${canonical}">
-  <meta property="og:image" content="https://krisala.com/about-image.webp">
+  <meta property="og:image" content="https://krisalatownships.com/assets/hero-township.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/svg+xml" href="https://krisala.com/icon.svg?43c79a3c4fe2c209">
+  <link rel="icon" type="image/svg+xml" href="/assets/krisala-logo.svg">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../css/styles.css">
   <link rel="stylesheet" href="../../css/project-page.css">
@@ -452,7 +452,7 @@ function buildGuidePage(g) {
 <body style="background:var(--travertine);">
   <header class="site-header scrolled">
     <div class="nav-inner">
-      <a href="../../index.html" class="brand-logo"><img src="https://krisala.com/krisala-white-logo.webp" onerror="this.onerror=null;this.src='../../assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="40" style="object-fit:contain;"></a>
+      <a href="../../index.html" class="brand-logo"><img src="/assets/krisala-logo.svg" onerror="this.onerror=null;this.src='/assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="40" style="object-fit:contain;"></a>
       <nav><ul class="nav-links"><li><a href="../../index.html">Home</a></li><li><a href="../../projects/index.html">All 25 Projects</a></li><li><a href="../index.html">All Guides</a></li><li><a href="../../compare/index.html">Compare</a></li></ul></nav>
     </div>
   </header>
@@ -492,6 +492,9 @@ function buildGuidePage(g) {
       </div>
     </div>
   </main>
+  <footer style="background:#11100e; color:#cfc6b8; padding:22px 16px; text-align:center; font-size:0.82rem; line-height:1.6; border-top:1px solid rgba(196,149,45,0.22);">
+    <p style="max-width:1040px; margin:0 auto;"><strong>Disclaimer:</strong> krisalatownships.com is an independent informational real estate showcase portal and is <em>not</em> the official website of Krisala Developers or Hiranandani Communities. All images, master layouts, floor plans, pricing, and availability are indicative artistic impressions subject to change. Verify all phase-wise MahaRERA details at <a href="https://maharera.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" style="color:#d4a74a;">maharera.mahaonline.gov.in</a>. <a href="/disclaimer/" style="color:#d4a74a; text-decoration:underline;">Read Full Disclaimer</a></p>
+  </footer>
 </body>
 </html>`;
 }
@@ -538,9 +541,9 @@ function buildGuidesHub() {
   <meta property="og:type" content="website">
   <meta property="og:title" content="Pune Real Estate Buyer Guides | Krisala Developers">
   <meta property="og:url" content="${canonical}">
-  <meta property="og:image" content="https://krisala.com/about-image.webp">
+  <meta property="og:image" content="https://krisalatownships.com/assets/hero-township.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/svg+xml" href="https://krisala.com/icon.svg?43c79a3c4fe2c209">
+  <link rel="icon" type="image/svg+xml" href="/assets/krisala-logo.svg">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/styles.css">
   <link rel="stylesheet" href="../css/project-page.css">
@@ -549,7 +552,7 @@ function buildGuidesHub() {
 <body style="background:var(--travertine);">
   <header class="site-header scrolled">
     <div class="nav-inner">
-      <a href="../index.html" class="brand-logo"><img src="https://krisala.com/krisala-white-logo.webp" onerror="this.onerror=null;this.src='../assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="40" style="object-fit:contain;"></a>
+      <a href="../index.html" class="brand-logo"><img src="/assets/krisala-logo.svg" onerror="this.onerror=null;this.src='../assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="40" style="object-fit:contain;"></a>
       <nav><ul class="nav-links"><li><a href="../index.html">Home</a></li><li><a href="../projects/index.html">All 25 Projects</a></li><li><a href="../locations/index.html">Locations</a></li><li><a href="../compare/index.html">Compare</a></li></ul></nav>
     </div>
   </header>
@@ -575,6 +578,9 @@ function buildGuidesHub() {
       </div>
     </div>
   </main>
+  <footer style="background:#11100e; color:#cfc6b8; padding:22px 16px; text-align:center; font-size:0.82rem; line-height:1.6; border-top:1px solid rgba(196,149,45,0.22);">
+    <p style="max-width:1040px; margin:0 auto;"><strong>Disclaimer:</strong> krisalatownships.com is an independent informational real estate showcase portal and is <em>not</em> the official website of Krisala Developers or Hiranandani Communities. All images, master layouts, floor plans, pricing, and availability are indicative artistic impressions subject to change. Verify all phase-wise MahaRERA details at <a href="https://maharera.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" style="color:#d4a74a;">maharera.mahaonline.gov.in</a>. <a href="/disclaimer/" style="color:#d4a74a; text-decoration:underline;">Read Full Disclaimer</a></p>
+  </footer>
 </body>
 </html>`;
 }

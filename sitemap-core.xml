@@ -45,6 +45,11 @@
   <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://krisalatownships.com/emi-calculator/</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
+  </url>
+  <url xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <loc>https://krisalatownships.com/disclaimer/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

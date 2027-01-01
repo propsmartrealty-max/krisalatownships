@@ -29,7 +29,7 @@
         "encodingFormat": "application/rss+xml"
       },
       "sameAs": [
-        "https://krisala.com/"
+        "https://krisalatownships.com/projects/41-cosmo-nxt/"
       ],
       "image": [
         "https://krisalatownships.com/assets/zoy-urban.jpg",
@@ -137,9 +137,9 @@
         "@type": "Organization",
         "@id": "https://krisalatownships.com/#organization",
         "name": "Krisala Developers",
-        "url": "https://krisala.com/",
+        "url": "https://krisalatownships.com/",
         "telephone": "+91-91721-74141",
-        "email": "connect@krisala.com"
+        "email": "info@krisalatownships.com"
       }
     },
     {
@@ -218,7 +218,7 @@
         "name": "Krisala Developers",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://krisala.com/krisala-white-logo.webp"
+          "url": "https://krisalatownships.com/assets/krisala-logo.svg"
         }
       },
       "about": {
@@ -280,7 +280,7 @@
           "name": "How can I request the official brochure or schedule a site visit for 41 Cosmo NXT?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can print this project dossier directly, visit the official listing, or connect with Krisala Developers’ private advisory desk at +91 91721 74141 / connect@krisala.com to arrange an in-person site visit or virtual walkthrough."
+            "text": "You can print this project dossier directly, visit the official listing, or connect with Krisala Developers’ private advisory desk at +91 91721 74141 / info@krisalatownships.com to arrange an in-person site visit or virtual walkthrough."
           }
         }
       ]

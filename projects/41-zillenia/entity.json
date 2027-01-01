@@ -29,10 +29,10 @@
         "encodingFormat": "application/rss+xml"
       },
       "sameAs": [
-        "https://krisala.com/projects/41-zillenia/"
+        "https://krisalatownships.com/projects/41-zillenia/"
       ],
       "image": [
-        "https://krisala.com/uploads/projects/41-zillenia-punawale/featured-600x600/1798527199606-hero-banner-41-zillenia-punawale-03.webp",
+        "https://krisalatownships.com/assets/sky-balcony.jpg",
         "https://krisalatownships.com/assets/amenity-clubhouse.jpg",
         "https://krisalatownships.com/assets/sky-balcony.jpg",
         "https://krisalatownships.com/assets/interiors-signature.jpg"
@@ -137,9 +137,9 @@
         "@type": "Organization",
         "@id": "https://krisalatownships.com/#organization",
         "name": "Krisala Developers",
-        "url": "https://krisala.com/",
+        "url": "https://krisalatownships.com/",
         "telephone": "+91-91721-74141",
-        "email": "connect@krisala.com"
+        "email": "info@krisalatownships.com"
       }
     },
     {
@@ -160,7 +160,7 @@
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://krisala.com/uploads/projects/41-zillenia-punawale/featured-600x600/1798527199606-hero-banner-41-zillenia-punawale-03.webp"
+        "url": "https://krisalatownships.com/assets/sky-balcony.jpg"
       },
       "breadcrumb": {
         "@id": "https://krisalatownships.com/projects/41-zillenia/#breadcrumb"
@@ -206,7 +206,7 @@
       "@id": "https://krisalatownships.com/projects/41-zillenia/#article",
       "headline": "41 Zillenia (Punawale, Pune) — Floor Plans, Master Layout & Guide",
       "description": "Built for the Zillenial generation bordering Punawale Forest Reserve.",
-      "image": "https://krisala.com/uploads/projects/41-zillenia-punawale/featured-600x600/1798527199606-hero-banner-41-zillenia-punawale-03.webp",
+      "image": "https://krisalatownships.com/assets/sky-balcony.jpg",
       "datePublished": "2027-01-01",
       "dateModified": "2027-01-01",
       "author": {
@@ -218,7 +218,7 @@
         "name": "Krisala Developers",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://krisala.com/krisala-white-logo.webp"
+          "url": "https://krisalatownships.com/assets/krisala-logo.svg"
         }
       },
       "about": {
@@ -280,7 +280,7 @@
           "name": "How can I request the official brochure or schedule a site visit for 41 Zillenia?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can print this project dossier directly, visit the official listing at https://krisala.com/projects/41-zillenia/, or connect with Krisala Developers’ private advisory desk at +91 91721 74141 / connect@krisala.com to arrange an in-person site visit or virtual walkthrough."
+            "text": "You can print this project dossier directly, visit the official listing, or connect with Krisala Developers’ private advisory desk at +91 91721 74141 / info@krisalatownships.com to arrange an in-person site visit or virtual walkthrough."
           }
         }
       ]

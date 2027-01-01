@@ -88,7 +88,7 @@ function buildFaqs(p, bp) {
       },
       {
         q: "How can I download the brochure, master layout, or schedule a Nagpur site visit?",
-        a: "Explore the interactive golf-course Master Layout and CAD villa/plot floor plans on this page, read our complete Nagpur Township Guide (/guides/krisala-hiranandani-nagpur-township-guide/), or contact +91 91721 74141 / connect@krisala.com to request the official brochure and book a private site visit at Ladgaon / Bid Borgaon Dam.",
+        a: "Explore the interactive golf-course Master Layout and CAD villa/plot floor plans on this page, read our complete Nagpur Township Guide (/guides/krisala-hiranandani-nagpur-township-guide/), or contact +91 91721 74141 / info@krisalatownships.com to request the official brochure and book a private site visit at Ladgaon / Bid Borgaon Dam.",
       },
     ];
   }
@@ -116,7 +116,7 @@ function buildFaqs(p, bp) {
     },
     {
       q: `How can I request the official brochure or schedule a site visit for ${p.name}?`,
-      a: `You can print this project dossier directly, visit the official listing${p.officialUrl ? ` at ${p.officialUrl}` : ""}, or connect with Krisala Developers’ private advisory desk at +91 91721 74141 / connect@krisala.com to arrange an in-person site visit or virtual walkthrough.`,
+      a: `You can print this project dossier directly, visit the official listing${p.officialUrl ? ` at ${p.officialUrl}` : ""}, or connect with Krisala Developers’ private advisory desk at +91 91721 74141 / info@krisalatownships.com to arrange an in-person site visit or virtual walkthrough.`,
     },
   ];
 }
@@ -229,7 +229,7 @@ function buildEntityJson(p, bp, faqs) {
           url: `${canonical}feed.xml`,
           encodingFormat: "application/rss+xml",
         },
-        sameAs: p.officialUrl ? [p.officialUrl] : ["https://krisala.com/"],
+        sameAs: [canonical],
         image: bp.gallery.map((g) => (g.src.startsWith("http") ? g.src : `${SITE_URL}/${g.src}`)),
         address: {
           "@type": "PostalAddress",
@@ -252,9 +252,9 @@ function buildEntityJson(p, bp, faqs) {
           "@type": "Organization",
           "@id": `${SITE_URL}/#organization`,
           name: "Krisala Developers",
-          url: "https://krisala.com/",
+          url: "https://krisalatownships.com/",
           telephone: "+91-91721-74141",
-          email: "connect@krisala.com",
+          email: "info@krisalatownships.com",
         },
       },
       {
@@ -300,7 +300,7 @@ function buildEntityJson(p, bp, faqs) {
         publisher: {
           "@type": "Organization",
           name: "Krisala Developers",
-          logo: { "@type": "ImageObject", url: "https://krisala.com/krisala-white-logo.webp" },
+          logo: { "@type": "ImageObject", url: "https://krisalatownships.com/assets/krisala-logo.svg" },
         },
         about: { "@id": `${canonical}#project` },
         mainEntityOfPage: { "@id": `${canonical}#webpage` },
@@ -398,7 +398,7 @@ function buildProjectPage(p) {
   <meta name="twitter:title" content="${esc(p.name)} — Krisala Developers">
   <meta name="twitter:description" content="${esc(p.tagline)}">
   <meta name="twitter:image" content="${ogImg}">
-  <link rel="icon" type="image/svg+xml" href="https://krisala.com/icon.svg?43c79a3c4fe2c209">
+  <link rel="icon" type="image/svg+xml" href="/assets/krisala-logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -410,7 +410,7 @@ function buildProjectPage(p) {
   <header class="site-header scrolled">
     <div class="nav-inner">
       <a href="../../index.html" class="brand-logo" aria-label="Krisala Developers Home">
-        <img src="https://krisala.com/krisala-white-logo.webp" onerror="this.onerror=null;this.src='../../assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="40" style="object-fit:contain;">
+        <img src="/assets/krisala-logo.svg" onerror="this.onerror=null;this.src='/assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="40" style="object-fit:contain;">
       </a>
       <nav aria-label="Primary Navigation">
         <ul class="nav-links">
@@ -445,7 +445,7 @@ function buildProjectPage(p) {
             <p class="pp-tagline">${esc(p.tagline)}</p>
             <div class="pp-actions">
               <a href="#plans" class="btn btn-solid">Explore Floor Plans &amp; Layout</a>
-              ${p.officialUrl ? `<a href="${p.officialUrl}" target="_blank" rel="noopener" class="btn btn-outline">Official krisala.com Page &nearr;</a>` : `<button type="button" class="btn btn-outline" onclick="window.print()">Print Dossier</button>`}
+              <button type="button" class="btn btn-outline" onclick="window.print()">Print Dossier</button>
             </div>
           </div>
 
@@ -506,7 +506,7 @@ function buildProjectPage(p) {
               <h3>Direct Advisory Desk</h3>
               <p style="font-size:0.88rem; color:#4a4d54; margin-bottom:16px;">Connect with Krisala Developers for current availability, verified pricing, and private site tours.</p>
               <a href="tel:+919172174141" class="btn btn-dark" style="width:100%; margin-bottom:10px;">Call +91 91721 74141</a>
-              <a href="mailto:connect@krisala.com?subject=${encodeURIComponent(`Inquiry: ${p.name}`)}" class="btn btn-outline" style="width:100%; border-color:var(--gold-dark); color:var(--gold-dark);">Email Advisory</a>
+              <a href="mailto:info@krisalatownships.com?subject=${encodeURIComponent(`Inquiry: ${p.name}`)}" class="btn btn-outline" style="width:100%; border-color:var(--gold-dark); color:var(--gold-dark);">Email Advisory</a>
             </div>
           </aside>
         </div>
@@ -722,6 +722,9 @@ function buildProjectPage(p) {
     document.getElementById('lbClose').addEventListener('click', () => lb.close());
     lb.addEventListener('click', (e) => { if (e.target === lb) lb.close(); });
   </script>
+  <footer style="background:#11100e; color:#cfc6b8; padding:22px 16px; text-align:center; font-size:0.82rem; line-height:1.6; border-top:1px solid rgba(196,149,45,0.22);">
+    <p style="max-width:1040px; margin:0 auto;"><strong>Disclaimer:</strong> krisalatownships.com is an independent informational real estate showcase portal and is <em>not</em> the official website of Krisala Developers or Hiranandani Communities. All images, master layouts, floor plans, pricing, and availability are indicative artistic impressions subject to change. Verify all phase-wise MahaRERA details at <a href="https://maharera.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" style="color:#d4a74a;">maharera.mahaonline.gov.in</a>. <a href="/disclaimer/" style="color:#d4a74a; text-decoration:underline;">Read Full Disclaimer</a></p>
+  </footer>
 </body>
 </html>`;
 }
@@ -804,11 +807,11 @@ function buildDirectoryPage() {
   <meta property="og:url" content="${SITE_URL}/projects/">
   <meta property="og:title" content="All 25 Krisala Developers Projects — Pune &amp; PCMC">
   <meta property="og:description" content="Complete showcase directory of all 25 Krisala Developers project entities across Pune &amp; PCMC.">
-  <meta property="og:image" content="https://krisala.com/about-image.webp">
+  <meta property="og:image" content="https://krisalatownships.com/assets/hero-township.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="All 25 Krisala Developers Projects — Pune &amp; PCMC">
-  <meta name="twitter:image" content="https://krisala.com/about-image.webp">
-  <link rel="icon" type="image/svg+xml" href="https://krisala.com/icon.svg?43c79a3c4fe2c209">
+  <meta name="twitter:image" content="https://krisalatownships.com/assets/hero-township.jpg">
+  <link rel="icon" type="image/svg+xml" href="/assets/krisala-logo.svg">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/styles.css">
   <link rel="stylesheet" href="../css/project-page.css">
@@ -818,7 +821,7 @@ function buildDirectoryPage() {
   <header class="site-header scrolled">
     <div class="nav-inner">
       <a href="../index.html" class="brand-logo">
-        <img src="https://krisala.com/krisala-white-logo.webp" onerror="this.onerror=null;this.src='../assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="40" style="object-fit:contain;">
+        <img src="/assets/krisala-logo.svg" onerror="this.onerror=null;this.src='../assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="40" style="object-fit:contain;">
       </a>
       <nav><ul class="nav-links"><li><a href="../index.html">Home</a></li><li><a href="../sitemap.xml">Sitemap</a></li><li><a href="../feed.xml">Master RSS</a></li><li><a href="../projects-feed.json">JSON Feed</a></li></ul></nav>
     </div>
@@ -836,6 +839,9 @@ function buildDirectoryPage() {
   <main class="section section-light" style="padding-top:24px;">
     <div class="container">${groups}</div>
   </main>
+  <footer style="background:#11100e; color:#cfc6b8; padding:22px 16px; text-align:center; font-size:0.82rem; line-height:1.6; border-top:1px solid rgba(196,149,45,0.22);">
+    <p style="max-width:1040px; margin:0 auto;"><strong>Disclaimer:</strong> krisalatownships.com is an independent informational real estate showcase portal and is <em>not</em> the official website of Krisala Developers or Hiranandani Communities. All images, master layouts, floor plans, pricing, and availability are indicative artistic impressions subject to change. Verify all phase-wise MahaRERA details at <a href="https://maharera.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" style="color:#d4a74a;">maharera.mahaonline.gov.in</a>. <a href="/disclaimer/" style="color:#d4a74a; text-decoration:underline;">Read Full Disclaimer</a></p>
+  </footer>
 </body>
 </html>`;
 }

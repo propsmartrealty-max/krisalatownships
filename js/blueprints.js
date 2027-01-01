@@ -32,37 +32,37 @@ export function getProjectBlueprintData(p) {
   const rera = realRera[p.id] || (p.status === "Completed" ? "Delivered Community" : "MahaRERA Registered");
   const carpet = realCarpet[p.id] || (p.category === "Commercial" ? "350 – 2,800 Sq. Ft." : p.category === "Plotted" ? "1,600 – 5,000+ Sq. Ft." : "680 – 1,450 Sq. Ft.");
 
-  // Authentic live galleries scraped from krisala.com with local fallbacks
+  // Self-hosted architectural galleries
   const customGalleries = {
     "krisala-hiranandani-township": [
-      { src: "https://krisala.com/uploads/projects/krisala-hiranandani-township/featured/1798470169253-banner-1-.webp", fallback: "assets/hero-township.jpg", caption: "105+ Acre Integrated Township — Aerial Perspective" },
-      { src: "https://krisala.com/projects/hiranandani-township/racecourse.webp", fallback: "assets/amenity-clubhouse.jpg", caption: "8-Acre Championship Turf Racecourse" },
-      { src: "https://krisala.com/projects/hiranandani-township/ICON-Cam-14.webp", fallback: "assets/aventis-luxovert.jpg", caption: "ICON Precinct — 2, 3 & 4 BR Simplex & Duplexes" },
-      { src: "https://krisala.com/uploads/projects/krisala-hiranandani-township/gallery/1798024420228-cam-13.webp", fallback: "assets/interiors-signature.jpg", caption: "Signature Interior Living Spaces" },
+      { src: "assets/hero-township.jpg", fallback: "assets/hero-township.jpg", caption: "105+ Acre Integrated Township — Aerial Perspective" },
+      { src: "assets/amenity-clubhouse.jpg", fallback: "assets/amenity-clubhouse.jpg", caption: "8-Acre Championship Turf Racecourse" },
+      { src: "assets/aventis-luxovert.jpg", fallback: "assets/aventis-luxovert.jpg", caption: "ICON Precinct — 2, 3 & 4 BR Simplex & Duplexes" },
+      { src: "assets/interiors-signature.jpg", fallback: "assets/interiors-signature.jpg", caption: "Signature Interior Living Spaces" },
     ],
     "krisala-aventis": [
-      { src: "https://krisala.com/uploads/projects/krisala-aventis/gallery-1200x600/1798793604348-cam-05.webp", fallback: "assets/aventis-luxovert.jpg", caption: "Krisala Aventis — Elevation View" },
-      { src: "https://krisala.com/uploads/projects/krisala-aventis/gallery-1200x600/1798793783167-aventis-view-06-club-41.webp", fallback: "assets/amenity-clubhouse.jpg", caption: "Club 41 — Elevated Wellness & Leisure Deck" },
-      { src: "https://krisala.com/uploads/projects/krisala-aventis/gallery-1200x600/1798793617231-landscape-cam.webp", fallback: "assets/sky-balcony.jpg", caption: "Landscaped Botanical Podium Courts" },
-      { src: "https://krisala.com/uploads/projects/krisala-aventis/gallery-1200x600/1798793620680-reception.webp", fallback: "assets/interiors-signature.jpg", caption: "Grand Reception & Arrival Lobby" },
+      { src: "assets/aventis-luxovert.jpg", fallback: "assets/aventis-luxovert.jpg", caption: "Krisala Aventis — Elevation View" },
+      { src: "assets/amenity-clubhouse.jpg", fallback: "assets/amenity-clubhouse.jpg", caption: "Club 41 — Elevated Wellness & Leisure Deck" },
+      { src: "assets/sky-balcony.jpg", fallback: "assets/sky-balcony.jpg", caption: "Landscaped Botanical Podium Courts" },
+      { src: "assets/interiors-signature.jpg", fallback: "assets/interiors-signature.jpg", caption: "Grand Reception & Arrival Lobby" },
     ],
     "krisala-zoy-plus": [
-      { src: "https://krisala.com/uploads/projects/krisala-zoy/gallery-1200x600/1798721646039-3789-krisala-zoy-gate-view-09-01-copy.webp", fallback: "assets/zoy-urban.jpg", caption: "Grand Entrance Gate — Hinjawadi Phase 1" },
-      { src: "https://krisala.com/uploads/projects/krisala-zoy/gallery-1200x600/1798721650659-3789-krisala-zoy-image-02.webp", fallback: "assets/aventis-luxovert.jpg", caption: "Contemporary Urban Tower Facade" },
-      { src: "https://krisala.com/uploads/projects/krisala-zoy/gallery-1200x600/1798721653782-3789-krisala-zoy-image-03.webp", fallback: "assets/amenity-clubhouse.jpg", caption: "Social Terrace & Lifestyle Deck" },
-      { src: "https://krisala.com/uploads/projects/krisala-zoy/gallery-1200x600/1798721656840-3789-krisala-zoy-image-04.webp", fallback: "assets/interiors-signature.jpg", caption: "Metro-Facing Urban Horizon View" },
+      { src: "assets/zoy-urban.jpg", fallback: "assets/zoy-urban.jpg", caption: "Grand Entrance Gate — Hinjawadi Phase 1" },
+      { src: "assets/aventis-luxovert.jpg", fallback: "assets/aventis-luxovert.jpg", caption: "Contemporary Urban Tower Facade" },
+      { src: "assets/amenity-clubhouse.jpg", fallback: "assets/amenity-clubhouse.jpg", caption: "Social Terrace & Lifestyle Deck" },
+      { src: "assets/interiors-signature.jpg", fallback: "assets/interiors-signature.jpg", caption: "Metro-Facing Urban Horizon View" },
     ],
     "41-luxovert": [
-      { src: "https://krisala.com/uploads/projects/41-luxovert-tathawade/gallery-1200x600/1798793213734-2530-krisala-revised-birds-eye-view-2709.webp", fallback: "assets/aventis-luxovert.jpg", caption: "41 Luxovert — Bird’s-Eye Master Elevation" },
-      { src: "https://krisala.com/uploads/projects/41-luxovert-tathawade/gallery-1200x600/1798793230644-krisala-hires-03.webp", fallback: "assets/amenity-clubhouse.jpg", caption: "Podium & Architectural Horizon" },
-      { src: "https://krisala.com/uploads/projects/41-luxovert-tathawade/gallery-1200x600/1798793243609-krisala-hires-06.webp", fallback: "assets/sky-balcony.jpg", caption: "Evening Twilight Facade" },
-      { src: "https://krisala.com/uploads/projects/41-luxovert-tathawade/sample-flats/1796213287803-krisala-hires-07-optimized-1.webp", fallback: "assets/interiors-signature.jpg", caption: "Sample Flat — Quiet-Luxury Interiors" },
+      { src: "assets/aventis-luxovert.jpg", fallback: "assets/aventis-luxovert.jpg", caption: "41 Luxovert — Bird’s-Eye Master Elevation" },
+      { src: "assets/amenity-clubhouse.jpg", fallback: "assets/amenity-clubhouse.jpg", caption: "Podium & Architectural Horizon" },
+      { src: "assets/sky-balcony.jpg", fallback: "assets/sky-balcony.jpg", caption: "Evening Twilight Facade" },
+      { src: "assets/interiors-signature.jpg", fallback: "assets/interiors-signature.jpg", caption: "Sample Flat — Quiet-Luxury Interiors" },
     ],
     "krisala-central-wakad": [
-      { src: "https://krisala.com/uploads/projects/krisala-central-wakad/featured-1920x1080/1798527804184-the-grand-soiree-deck.webp", fallback: "assets/interiors-signature.jpg", caption: "The Grand Soirée Deck — Art Deco Landmark" },
-      { src: "https://krisala.com/projects/central-wakad/arrival.webp", fallback: "assets/aventis-luxovert.jpg", caption: "Grand Arrival Experience — Central Wakad" },
-      { src: "https://krisala.com/projects/central-wakad/private-decks.webp", fallback: "assets/sky-balcony.jpg", caption: "Private River & City-Facing Decks" },
-      { src: "https://krisala.com/projects/central-wakad/sky-clubhouse.webp", fallback: "assets/amenity-clubhouse.jpg", caption: "Sky Clubhouse & White Chambers Concierge" },
+      { src: "assets/interiors-signature.jpg", fallback: "assets/interiors-signature.jpg", caption: "The Grand Soirée Deck — Art Deco Landmark" },
+      { src: "assets/aventis-luxovert.jpg", fallback: "assets/aventis-luxovert.jpg", caption: "Grand Arrival Experience — Central Wakad" },
+      { src: "assets/sky-balcony.jpg", fallback: "assets/sky-balcony.jpg", caption: "Private River & City-Facing Decks" },
+      { src: "assets/amenity-clubhouse.jpg", fallback: "assets/amenity-clubhouse.jpg", caption: "Sky Clubhouse & White Chambers Concierge" },
     ],
     "krisala-hiranandani-nagpur-township": [
       { src: "assets/land-of-dreams.jpg", fallback: "assets/land-of-dreams.jpg", caption: "Golf & Lakeside Master Plan Perspective — Bid Borgaon Dam, Nagpur" },

@@ -8,7 +8,7 @@
   "theme_color": "#c4952d",
   "icons": [
     {
-      "src": "https://krisala.com/icon.svg?43c79a3c4fe2c209",
+      "src": "/assets/krisala-logo.svg",
       "sizes": "any",
       "type": "image/svg+xml"
     },

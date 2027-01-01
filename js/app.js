@@ -836,15 +836,44 @@ function initDrawer() {
   $("#drawerBackdrop").addEventListener("click", closeInquiryDrawer);
   $("#confirmDoneBtn").addEventListener("click", closeInquiryDrawer);
 
-  $("#inquiryForm").addEventListener("submit", (e) => {
+  $("#inquiryForm").addEventListener("submit", async (e) => {
     e.preventDefault();
+    const form = e.target;
+    const btn = form.querySelector('button[type="submit"]');
+    const origText = btn?.textContent || "Request Private Callback";
     const name = $("#inqName").value.trim();
-    const proj = $("#inqProject").value;
-    const slot = $("#inqSlot").value;
-    $("#inquiryForm").style.display = "none";
-    $("#confirmMessage").textContent = `Thank you, ${name}. Our private advisory team will contact you shortly to confirm your ${slot.toLowerCase()} for ${proj}.`;
-    $("#formConfirm").classList.add("show");
-    e.target.reset();
+    const phone = $("#inqPhone").value.trim();
+    const email = $("#inqEmail").value.trim();
+    const project = $("#inqProject").value;
+    const visitMode = $("#inqSlot").value;
+
+    if (btn) {
+      btn.disabled = true;
+      btn.textContent = "Submitting…";
+    }
+
+    try {
+      const res = await fetch("/api/lead", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ project, name, phone, email, visitMode, sourcePage: window.location.pathname }),
+      });
+      const data = await res.json();
+      if (!res.ok || !data.ok) throw new Error(data.error || "Request failed");
+
+      form.style.display = "none";
+      const refText = data.leadId ? ` (Ref #${data.leadId})` : "";
+      $("#confirmMessage").textContent = `Thank you, ${name}. Your ${visitMode.toLowerCase()} request for ${project} has been registered${refText}. Our advisory desk will contact you shortly.`;
+      $("#formConfirm").classList.add("show");
+      form.reset();
+    } catch (err) {
+      alert(err.message || "Could not submit request. Please call +91 91721 74141.");
+    } finally {
+      if (btn) {
+        btn.disabled = false;
+        btn.textContent = origText;
+      }
+    }
   });
 }
 

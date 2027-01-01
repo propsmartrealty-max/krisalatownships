@@ -226,6 +226,47 @@ const GUIDES = [
       { q: "Why do studios perform well in Balewadi and Hinjawadi?", a: "Year-round corporate travel, IT consulting projects, and startup ecosystems support consistent occupancy and attractive rental yields." },
     ],
   },
+  {
+    slug: "krisala-hiranandani-nagpur-township-guide",
+    title: "Krisala × Hiranandani Nagpur Township: Complete 2027 Guide (Plots, Villas, Golf Course & MIHAN)",
+    eyebrow: "Nagpur Flagship Township",
+    readTime: "8 min read",
+    summary: "Everything you need to know about Central India’s first ~97–105+ acre golf & lakeside township at Ladgaon / Bid Borgaon Dam, Wardha Rd–MIHAN, Nagpur: valuation, plots, neoclassical villas, connectivity, pricing & EOI.",
+    body: `
+      <h2>A ₹2,100 Crore Landmark Redefining Central India Living</h2>
+      <p>The <a href="../../projects/krisala-hiranandani-nagpur-township/">Krisala × Hiranandani Nagpur Township</a> (associated with the <em>Eleva by Hiranandani</em> platform) unites Pune’s trusted lifestyle developer <strong>Krisala Developers</strong> with iconic township creator <strong>Hiranandani Communities</strong>. Planned across <strong>~97 to 105+ acres</strong> at <strong>Ladgaon / Bid Borgaon Dam</strong> in the high-growth <strong>New Nagpur / International Business &amp; Financial Corridor (IBFC)</strong> along Wardha Road–MIHAN, it introduces Central India’s first championship golf-themed integrated luxury township.</p>
+      <h3>Master Plan Highlights: Golf, Lakefront &amp; Neoclassical Architecture</h3>
+      <ul>
+        <li><strong>Signature Golf Course:</strong> A sweeping ~16–20 acre championship golf-course landscape anchoring open green views across the enclave.</li>
+        <li><strong>Bid Borgaon Dam Waterfront:</strong> Calm lakeside promenade, landscaped trails, and breezy waterfront vistas bordering the Borgaon Dam.</li>
+        <li><strong>Grand Clubhouses (~42,000 Sq. Ft.):</strong> Multiple destination clubhouses housing infinity pools, fitness pavilions, dining lounges, indoor sports, and event lawns.</li>
+        <li><strong>Pedestrian-First Infrastructure:</strong> Wide tree-lined boulevards, underground electrical and utility corridors, smart water management, and dedicated cycling/walking loops.</li>
+      </ul>
+      <h3>Configurations &amp; Indicative Pre-Launch Pricing</h3>
+      <ul>
+        <li><strong>Custom Residential Plots (1,200 – 2,400+ sq. ft.):</strong> Indicative pre-launch pricing starting from <strong>₹75 Lakh+</strong>, ideal for bespoke residences or long-term land appreciation.</li>
+        <li><strong>Neoclassical 3 &amp; 4 BHK Independent Villas &amp; Townhouses (2,200 – 3,500+ sq. ft.):</strong> Indicative pricing starting from <strong>₹2.5 Crore+</strong>, blending timeless neoclassical elevation with private gardens and golf/lake outlooks.</li>
+      </ul>
+      <p><em>Note: All pricing and inventory figures reflect indicative pre-launch / Expression of Interest (EOI) guidance. Always verify official cost sheets, payment plans, and phase-wise MahaRERA registration numbers directly with authorized representatives and the MahaRERA portal.</em></p>
+      <h3>Strategic Wardha Road–MIHAN &amp; Samruddhi Mahamarg Connectivity</h3>
+      <ul>
+        <li><strong>Samruddhi Mahamarg Interchange:</strong> approx. 10–12 km</li>
+        <li><strong>MIHAN SEZ, AIIMS Nagpur &amp; IIM Nagpur:</strong> approx. 15–20 mins</li>
+        <li><strong>Dr. Babasaheb Ambedkar International Airport:</strong> approx. 20–25 mins</li>
+        <li><strong>Wardha Road (NH-44) &amp; Nagpur Metro Belt:</strong> seamless arterial access</li>
+      </ul>
+      <h3>Why Nagpur’s IBFC &amp; MIHAN Corridor Is Surging</h3>
+      <p>Positioned at the geographic center of India, Nagpur is undergoing a structural real estate transformation fueled by Samruddhi Mahamarg, MIHAN SEZ corporate expansion, premier national institutions (AIIMS, IIM, MNLU), and multi-modal logistics growth. Master-planned townships backed by marquee joint-venture brands historically command the strongest liquidity and end-user premium.</p>
+      <p>Explore the full interactive Master Layout, CAD blueprints, and FAQs on the dedicated <a href="../../projects/krisala-hiranandani-nagpur-township/">Krisala × Hiranandani Nagpur Township Page</a>, compare it side-by-side with Pune’s 105+ acre <a href="../../projects/krisala-hiranandani-township/">Krisala × Hiranandani North Hinjawadi Township</a> in our <a href="../../compare/">Comparison Tool</a>, or model financing on the <a href="../../emi-calculator/">EMI Calculator</a>.</p>
+    `,
+    faqs: [
+      { q: "Where is Krisala × Hiranandani Nagpur Township located?", a: "It is located at Ladgaon / Bid Borgaon Dam in the New Nagpur / International Business & Financial Corridor (IBFC) near Wardha Road–MIHAN, Nagpur — approx. 10–12 km from the Samruddhi Mahamarg interchange." },
+      { q: "What is the total scale and valuation of the Nagpur township?", a: "The integrated township spans approx. 97 to 105+ acres with an estimated project valuation of ~₹2,100 Crore, anchored by a signature 16–20 acre championship golf course and ~42,000 sq. ft. of clubhouse space." },
+      { q: "What property types and indicative prices are offered?", a: "The pre-launch / EOI phase features custom residential plots (1,200–2,400+ sq. ft., indicative ₹75 Lakh+) and neoclassical 3 & 4 BHK independent villas & townhouses (2,200–3,500+ sq. ft., indicative ₹2.5 Cr+)." },
+      { q: "How far is the township from Nagpur Airport, AIIMS, IIM & MIHAN?", a: "MIHAN SEZ, AIIMS Nagpur, and IIM Nagpur are approx. 15–20 minutes away, and Dr. Babasaheb Ambedkar International Airport is approx. 20–25 minutes away." },
+      { q: "What is the current launch and MahaRERA status?", a: "The project is officially announced and currently in its pre-launch / Expression of Interest (EOI) phase. Buyers should verify specific phase-wise MahaRERA approvals directly on the official MahaRERA portal before booking." },
+    ],
+  },
 ];
 
 function buildGuidePage(g) {

@@ -1,9 +1,8 @@
-# Krisala Developers — Complete LLM Knowledge Base (Pune & PCMC)
+# Krisala Developers — Complete LLM Knowledge Base (Pune, PCMC & Nagpur)
 
-15+ years · 21+ delivered projects (3.15M+ sq. ft.) · 25M+ sq. ft. under development · 10,000+ happy homeowners.
 Headquarters: Amar Business Zone, Baner, Pune – 411045 | +91 91721 74141 | connect@krisala.com | https://krisala.com/
 
-## Krisala Central Wakad (Wakad, Pune)
+## Krisala Central Wakad (Wakad)
 - Status: New Launch | Category: Residential | Series: New Launch • Art Deco Landmark
 - Address: Central Wakad, Pune
 - Configurations: Ultra-Luxury Art Deco Residences | Carpet / Plot: 680 – 1,450 Sq. Ft.
@@ -16,7 +15,7 @@ Krisala’s crowning luxury address in Central Wakad. Designed by legendary arch
 Highlights: Master-designed by Padma Bhushan Ar. Hafeez Contractor · White Chambers Concierge: 360+ curated hospitality services · 5 Years Ease Promise & signature Café Four One lounge · Private decks, Art Deco arrival lobby & sky clubhouse
 Connectivity: 41 Presidency Tower (01 min), Hinjawadi IT Park (08 mins), Baner & Balewadi High St. (06 mins)
 
-## Krisala × Hiranandani Township (Hinjawadi, Pune)
+## Krisala × Hiranandani Township (Hinjawadi)
 - Status: Ongoing | Category: Township | Series: Mega Integrated Township
 - Address: North Hinjawadi, Pune
 - Configurations: 1, 2, 3 & 4 BHK / Duplexes | Carpet / Plot: 483 – 1,862 Sq. Ft. (All Phases)
@@ -29,7 +28,20 @@ A landmark collaboration between Krisala Developers and Hiranandani Communities 
 Highlights: 105+ acre master-planned township with 40 acres hospitality & leisure · 8-acre championship turf racecourse & 300+ five-star resort keys · 100+ lifestyle & recreational amenities across green boulevards · 4 MahaRERA-registered precincts (Colosseum, ICON, Everlyn, Everland)
 Connectivity: Hinjawadi Phase 1 & 2 (12–18 mins), Mumbai–Pune Expressway (10 mins), Proposed Pune Ring Road (05 mins)
 
-## Krisala Land of Dreams (Vadgaon-Lonavala, Pune)
+## Krisala × Hiranandani Nagpur Township (Nagpur)
+- Status: New Launch | Category: Township | Series: Central India’s First Golf-Themed Township
+- Address: Ladgaon / Bid Borgaon Dam, Wardha Rd–MIHAN, Nagpur
+- Configurations: NA Residential Plots (1,200–2,400+ Sq. Ft.) & 3/4 BHK Villas | Carpet / Plot: 1,200–2,400+ Sq. Ft. Plots | 2,200–3,500+ Sq. Ft. Villas
+- Registration: Pre-Launch / EOI (Phase-wise MahaRERA Compliant)
+- Canonical URL: https://krisalatownships.com/projects/krisala-hiranandani-nagpur-township/
+- Entity JSON-LD: https://krisalatownships.com/projects/krisala-hiranandani-nagpur-township/entity.json | RSS: https://krisalatownships.com/projects/krisala-hiranandani-nagpur-township/feed.xml
+
+A monumental ₹2,100 Crore joint development between Pune-based Krisala Developers and Hiranandani Communities (associated with the Eleva by Hiranandani platform) bringing Central India’s first golf-themed integrated luxury township to Nagpur’s fastest-growing Wardha Road–MIHAN / New Nagpur International Business & Financial Corridor (IBFC). Overlooking the serene waters of Bid Borgaon Dam at Ladgaon, the master-planned 97–105+ acre enclave integrates a signature 16–20 acre championship golf course, custom residential villa plots (1,200 to 2,400+ sq. ft., indicative ₹75 Lakh+), neoclassical 3 & 4 BHK independent villas and townhouses (2,200–3,500+ sq. ft., indicative ₹2.5 Cr+), underground utility corridors, pedestrian-first tree-lined boulevards, and approx. 42,000 sq. ft. of grand clubhouse spaces.
+
+Highlights: 97–105+ acre master-planned golf & lakeside township (~₹2,100 Cr project valuation) · Signature 16–20 acre championship golf course with waterfront views of Bid Borgaon Dam · Custom Residential Plots (1,200–2,400+ sq. ft., indicative ₹75L+) & Neoclassical 3/4 BHK Villas (₹2.5Cr+) · Approx. 42,000 sq. ft. grand clubhouses, sports arenas, underground utilities & tree-lined boulevards · Strategic New Nagpur / IBFC & Wardha Road–MIHAN location, ~10–12 km from Samruddhi Mahamarg · Minutes from AIIMS Nagpur, IIM Nagpur, MIHAN SEZ & Dr. Babasaheb Ambedkar International Airport
+Connectivity: Samruddhi Mahamarg Interchange (10–12 km), MIHAN SEZ, AIIMS & IIM Nagpur (15–20 mins), Nagpur International Airport (20–25 mins)
+
+## Krisala Land of Dreams (Vadgaon-Lonavala)
 - Status: Ongoing | Category: Plotted | Series: Bali-Inspired Plotted Estate
 - Address: Vadgaon–Lonavala Growth Corridor, Pune
 - Configurations: Collector-Sanctioned NA Villa Plots | Carpet / Plot: 1,600 – 5,000+ Sq. Ft. Plots
@@ -42,7 +54,7 @@ Nestled off the Pune–Mumbai Old Highway in the scenic Vadgaon–Lonavala growt
 Highlights: 63-acre clear-title, collector-sanctioned NA gated villa plot estate · 4 curated precincts: Astra, Orbis, Majesta & Nivara Estate · Tropical Club 41 pavilion & meandering river promenade · Scenic Sahyadri hill views minutes from the expressway corridor
 Connectivity: Pune–Mumbai Old Highway (03 mins), Talegaon Station (12 mins), Lonavala (35 mins)
 
-## Krisala Aventis (Tathawade, Pune)
+## Krisala Aventis (Tathawade)
 - Status: Ongoing | Category: Residential | Series: Signature Collection
 - Address: Tathawade, Pune (Aundh–Ravet BRTS Rd)
 - Configurations: Premium 2 & 3 Bed Residences | Carpet / Plot: 785 – 1,180+ Sq. Ft.
@@ -55,7 +67,7 @@ Set across 4 residential towers in Tathawade, Krisala Aventis brings wellness-le
 Highlights: 4 Residential Towers with Tower A (PR1261012600932), B (P52100080336) & C/D (PR1261012600924) · 32+ curated lifestyle, wellness & community amenities · Direct frontage off Aundh–Ravet BRTS Road in Tathawade · Club 41 rooftop social zone & landscaped garden podium
 Connectivity: Aundh–Ravet BRTS Road (01 min), Mumbai–Pune Highway (04 mins), Hinjawadi Phase 1 (12 mins)
 
-## Krisala ZOY⁺ (Hinjawadi, Pune)
+## Krisala ZOY⁺ (Hinjawadi)
 - Status: Ongoing | Category: Residential | Series: Urban Transit Residences
 - Address: Hinjawadi Phase 1, Pune
 - Configurations: 2 & 3 Bed Configurations | Carpet / Plot: 740 – 1,120 Sq. Ft.
@@ -68,7 +80,7 @@ Located in Hinjawadi Phase 1 directly opposite Padmabhushan Chowk Metro Station 
 Highlights: MahaRERA Registered: PR1260002500133 · Directly facing Padmabhushan Chowk Metro Station · Steps from Xion Mall & Hinjawadi Phase 1 tech campuses · Optimized 2 & 3 bed smart urban layouts
 Connectivity: Padmabhushan Chowk Metro (01 min), Xion Mall (02 mins), Wakad Flyover (07 mins)
 
-## 41 Luxovert (Tathawade, Pune)
+## 41 Luxovert (Tathawade)
 - Status: Sold Out | Category: Residential | Series: Krisala Classics Collection
 - Address: Tathawade, Pune
 - Configurations: 2, 3 & 4 BHK Luxury Homes | Carpet / Plot: 817 – 1,520+ Sq. Ft.
@@ -81,7 +93,7 @@ Flagship luxury residential enclave under Krisala Classics in Tathawade, featuri
 Highlights: MahaRERA Registered: P52100055641 · Part of the prestigious Krisala Classics Collection · Smart home automation & premium interior specs · 100% Sold Out landmark in Tathawade
 Connectivity: Bhumkar Chowk (06 mins), D.Y. Patil Campus (05 mins), Hinjawadi IT Park (14 mins)
 
-## 41 Zillenia (Punawale, Pune)
+## 41 Zillenia (Punawale)
 - Status: Sold Out | Category: Residential | Series: 41 Series
 - Address: Punawale, Pune
 - Configurations: 2 & 3 BHK Smart Homes | Carpet / Plot: 663 – 980+ Sq. Ft.
@@ -94,7 +106,7 @@ Registered across Phase 1 (P52100051790) and Phase 2 (P52100078925), 41 Zillenia
 Highlights: MahaRERA: P52100051790 (Ph 1) & P52100078925 (Ph 2) · Bordering the lush Punawale Forest Reserve · Tailored for modern Zillenial hybrid lifestyles · 100% Sold Out community
 Connectivity: Mumbai–Pune Expressway (05 mins), Tathawade & Wakad (10 mins), Hinjawadi Phase 1 (15 mins)
 
-## 41 Commune Wakad (Wakad, Pune)
+## 41 Commune Wakad (Wakad)
 - Status: Ongoing | Category: Commercial | Series: 41 Series • Commercial
 - Address: Wakad, Pune
 - Configurations: Studios, Retail & Co-Working | Carpet / Plot: 350 – 2,800 Sq. Ft.
@@ -107,7 +119,7 @@ Expanding the acclaimed 41 Commune format into prime Wakad, combining high-visib
 Highlights: Strategic commercial address in high-demand Wakad · Flexible retail, co-working & office configurations · Modern glass elevation & landscaped arrival plaza · Strong corporate & residential catchment
 Connectivity: Wakad Flyover (03 mins), Balewadi High Street (07 mins), Hinjawadi Phase 1 (10 mins)
 
-## 41 West World (Balewadi, Pune)
+## 41 West World (Balewadi)
 - Status: Sold Out | Category: Commercial | Series: 41 Series • Commercial
 - Address: Balewadi, Pune
 - Configurations: 1 RK & 1 BHK Furnished Studios | Carpet / Plot: 350 – 2,800 Sq. Ft.
@@ -120,7 +132,7 @@ Turnkey studio residences engineered for founders, consultants, and urban profes
 Highlights: Fully equipped 1 RK & 1 BHK studio suites · Dedicated co-working decks & social lounges · Prime Balewadi–Baner lifestyle corridor · 100% Sold Out commercial landmark
 Connectivity: Balewadi High Street (04 mins), Baner Corporate Belt (06 mins), NH-48 Highway (03 mins)
 
-## Krisala Shakai (Tathawade, Pune)
+## Krisala Shakai (Tathawade)
 - Status: Sold Out | Category: Commercial | Series: 41 Series • Commercial
 - Address: Tathawade, Pune
 - Configurations: Retail & Boutique Commercial | Carpet / Plot: 350 – 2,800 Sq. Ft.
@@ -133,7 +145,7 @@ Inspired by the Japanese ethos of community (‘shakai’), this high-visibility
 Highlights: High-visibility glass architectural elevation · Serves 2,500+ affluent nearby Krisala households · Thoughtful pedestrian plaza & visitor access · 100% Sold Out commercial venture
 Connectivity: NH-48 Bypass (04 mins), Wakad (07 mins), Hinjawadi IT Park (12 mins)
 
-## 41 Commune Hinjawadi (Hinjawadi, Pune)
+## 41 Commune Hinjawadi (Hinjawadi)
 - Status: Sold Out | Category: Commercial | Series: 41 Series • Commercial
 - Address: Hinjawadi Phase 2, Pune
 - Configurations: Studios, Co-Working & High-Street | Carpet / Plot: 350 – 2,800 Sq. Ft.
@@ -146,7 +158,7 @@ Surrounded by Fortune 500 tech campuses in Hinjawadi Phase 2, 41 Commune Hinjawa
 Highlights: Triple-engine live-work-shop destination · Steps from major Phase 2 IT campuses · Bronze-and-glass urban architecture · 100% Sold Out landmark
 Connectivity: Phase 2 Tech Parks (02 mins), Phase 1 Metro (08 mins), Wakad Junction (16 mins)
 
-## 41 CityHub (Hadapsar, Pune)
+## 41 CityHub (Hadapsar)
 - Status: Completed | Category: Commercial | Series: Commercial • Delivered
 - Address: Hadapsar, Pune East
 - Configurations: Retail & Commercial Offices | Carpet / Plot: 350 – 2,800 Sq. Ft.
@@ -159,7 +171,7 @@ Delivered commercial landmark along Hadapsar’s high-traffic corridor, serving 
 Highlights: Prime East Pune frontage · Catchment spanning Magarpatta & Kharadi · Delivered commercial community · Strong leasing demand
 Connectivity: Magarpatta Cybercity (08 mins), Solapur Highway (02 mins), Pune Airport (25 mins)
 
-## 41 Cosmo (Tathawade, Pune)
+## 41 Cosmo (Tathawade)
 - Status: Completed | Category: Residential | Series: 41 Series • Delivered
 - Address: Tathawade, Pune
 - Configurations: 2, 3 & 4 BHK (+0.25 Bed) | Carpet / Plot: 680 – 1,450 Sq. Ft.
@@ -172,7 +184,7 @@ A pioneering Tathawade milestone that introduced flexible '+0.25' living alcoves
 Highlights: India’s first +0.25 Bed Residences · Active delivered homeowner community · Rich podium amenities & clubhouse · Benchmark build precision
 Connectivity: Bhumkar Chowk (06 mins), Hinjawadi Phase 1 (12 mins), Wakad Flyover (08 mins)
 
-## 41 Cosmo NXT (Tathawade, Pune)
+## 41 Cosmo NXT (Tathawade)
 - Status: Completed | Category: Residential | Series: 41 Series • Delivered
 - Address: Tathawade, Pune
 - Configurations: 1 & 2 BHK (+0.25 Bed) | Carpet / Plot: 485 – 760 Sq. Ft.
@@ -185,7 +197,7 @@ Extending the iconic +0.25 Bed design philosophy for Neo Cosmopolitans in Tathaw
 Highlights: Signature +0.25 versatile nook design · Bright, cross-ventilated layouts · Delivered ahead of neighborhood curve · Prime Tathawade education hub
 Connectivity: D.Y. Patil Campus (05 mins), Wakad Chowk (09 mins), Hinjawadi IT Park (13 mins)
 
-## 41 Evoke (Ravet, Pune)
+## 41 Evoke (Ravet)
 - Status: Completed | Category: Commercial | Series: Mixed-Use • Delivered
 - Address: Mukai Chowk, Ravet
 - Configurations: Offices, Shops, Showrooms & Homes | Carpet / Plot: 720 – 1,040 Sq. Ft.
@@ -198,7 +210,7 @@ Delivered mixed-use landmark combining high-visibility retail, modern workspaces
 Highlights: Mixed-use residential + commercial destination · Direct Mukai Chowk BRTS access · Double-height retail bays · Strong Expressway connectivity
 Connectivity: Mukai Chowk (02 mins), Mumbai–Pune Expressway (06 mins), Akurdi Station (10 mins)
 
-## 41 Elite (Tathawade, Pune)
+## 41 Elite (Tathawade)
 - Status: Completed | Category: Residential | Series: Mixed-Use • Delivered
 - Address: Tathawade, Pune
 - Configurations: 2, 2.5 & 3 Bed Residences | Carpet / Plot: 680 – 1,450 Sq. Ft.
@@ -211,7 +223,7 @@ Cornerstone delivered project in Tathawade combining comfortable 2, 2.5 & 3 bed 
 Highlights: Ready delivered 2, 2.5 & 3 bed layouts · Secure gated residential podium · Expressway & school belt access · Enduring appreciation track record
 Connectivity: NH-48 Highway (04 mins), Education Belt (03 mins), Hinjawadi Phase 1 (13 mins)
 
-## 41 Estera (Punawale, Pune)
+## 41 Estera (Punawale)
 - Status: Completed | Category: Residential | Series: Award-Winning • Delivered
 - Address: Punawale, Pune
 - Configurations: 2 & 3 BHK Green Homes | Carpet / Plot: 680 – 1,450 Sq. Ft.
@@ -224,7 +236,7 @@ Spanning 4.5 lush acres across S+14 towers, 41 Estera stands as one of Punawale�
 Highlights: Award-winning green-homes community · 4.5-acre campus with S+14 towers · Mature landscaped avenues · Acclaimed resident satisfaction
 Connectivity: Mumbai–Pune Expressway (05 mins), Hinjawadi IT Park (15 mins), Wakad Hub (10 mins)
 
-## 41 Magia (Mamurdi, Pune)
+## 41 Magia (Mamurdi)
 - Status: Completed | Category: Residential | Series: 41 Series • Delivered
 - Address: Sai Nagar, Mamurdi, Pune
 - Configurations: 1 & 2 Bed Residences | Carpet / Plot: 680 – 1,450 Sq. Ft.
@@ -237,7 +249,7 @@ Intimate delivered community in Sai Nagar, Mamurdi offering serene 1 & 2 bed res
 Highlights: Delivered 1 & 2 bed boutique homes · Breezy green Mamurdi setting · Quick MCA Stadium & Expressway access · Curated family leisure spaces
 Connectivity: Mumbai–Pune Expressway (04 mins), MCA Stadium (06 mins), Ravet & Akurdi (10 mins)
 
-## 41 Adora (Tathawade, Pune)
+## 41 Adora (Tathawade)
 - Status: Completed | Category: Residential | Series: 41 Series • Delivered
 - Address: Tathawade, Pune
 - Configurations: 1 & 2 Bed Residences | Carpet / Plot: 680 – 1,450 Sq. Ft.
@@ -250,7 +262,7 @@ Successfully delivered 1 & 2 bed residential address anchored by Krisala’s tru
 Highlights: Delivered 1 & 2 bed residences · Harmonized architectural facade · Privacy-first layout planning · Convenient Pune West connectivity
 Connectivity: Bhumkar Chowk (07 mins), Punawale Bypass (06 mins), Hinjawadi Phase 1 (12 mins)
 
-## 41 Etasha (Punawale, Pune)
+## 41 Etasha (Punawale)
 - Status: Completed | Category: Residential | Series: 41 Series • Delivered
 - Address: Pune West Corridor
 - Configurations: Modern Residential Homes | Carpet / Plot: 680 – 1,450 Sq. Ft.
@@ -263,7 +275,7 @@ Part of Krisala’s foundational 41 Series portfolio, delivered with strong spat
 Highlights: Trusted 41 Series delivery · Well-ventilated home layouts · Seamless PCMC & IT hub access · Established family neighborhood
 Connectivity: Expressway Bypass (07 mins), Hinjawadi IT Park (15 mins), Wakad (11 mins)
 
-## 41 Earth (Punawale, Pune)
+## 41 Earth (Punawale)
 - Status: Completed | Category: Residential | Series: 41 Series • Delivered
 - Address: Pune West / PCMC
 - Configurations: Urban Residences | Carpet / Plot: 680 – 1,450 Sq. Ft.
@@ -276,7 +288,7 @@ A completed 41 Series community rooted in sustainable design principles, warm ma
 Highlights: Delivered residential community · Eco-conscious spatial planning · Abundant natural light & airflow · Reliable Krisala craftsmanship
 Connectivity: NH-48 Corridor (06 mins), Wakad (10 mins), Hinjawadi (14 mins)
 
-## 41 Presidency Tower (Wakad, Pune)
+## 41 Presidency Tower (Wakad)
 - Status: Completed | Category: Residential | Series: Serviced Studio • Delivered
 - Address: Wakad, Pune
 - Configurations: Furnished Studio Apartments | Carpet / Plot: 680 – 1,450 Sq. Ft.
@@ -289,7 +301,7 @@ Delivered executive studio tower in prime Wakad featuring a double-height arriva
 Highlights: Fully furnished studio apartments · Prime Central Wakad address · Concierge & business-friendly design · High corporate rental yield
 Connectivity: Wakad Flyover (03 mins), Hinjawadi IT Park (08 mins), Balewadi High St. (07 mins)
 
-## Krisala Palash (Tathawade, Pune)
+## Krisala Palash (Tathawade)
 - Status: Completed | Category: Residential | Series: Legacy Collection • Delivered
 - Address: Pune West / PCMC
 - Configurations: Family Residences | Carpet / Plot: 680 – 1,450 Sq. Ft.
@@ -302,7 +314,7 @@ Delivered residential development reflecting Krisala Developers’ founding etho
 Highlights: Foundational delivered community · People-first spatial layout · Strong local connectivity · Timeless architectural warmth
 Connectivity: NH-48 Bypass (05 mins), Wakad (09 mins), PCMC Hub (14 mins)
 
-## Krisala Padmaja (Tathawade, Pune)
+## Krisala Padmaja (Tathawade)
 - Status: Completed | Category: Residential | Series: Legacy Collection • Delivered
 - Address: Tathawade, Pune
 - Configurations: Residential Apartments | Carpet / Plot: 680 – 1,450 Sq. Ft.
@@ -315,7 +327,7 @@ A proud delivered landmark in Tathawade, celebrating the warmth of neighborhood 
 Highlights: Delivered Tathawade address · Family-centric planning · Access to reputed schools · Enduring homeowner goodwill
 Connectivity: Tathawade Hub (02 mins), Wakad (08 mins), Hinjawadi (12 mins)
 
-## Krisanta Skyline (Punawale, Pune)
+## Krisanta Skyline (Punawale)
 - Status: Completed | Category: Residential | Series: Legacy Collection • Delivered
 - Address: Pune West Corridor
 - Configurations: 1 & 2 Bed Residences | Carpet / Plot: 680 – 1,450 Sq. Ft.

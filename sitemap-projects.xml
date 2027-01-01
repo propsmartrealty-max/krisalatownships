@@ -34,6 +34,22 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://krisalatownships.com/projects/krisala-hiranandani-nagpur-township/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://krisalatownships.com/assets/land-of-dreams.jpg</image:loc>
+      <image:title>Krisala × Hiranandani Nagpur Township — Krisala Developers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://krisalatownships.com/projects/krisala-hiranandani-nagpur-township/feed.xml</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://krisalatownships.com/projects/krisala-land-of-dreams/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>

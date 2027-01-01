@@ -158,6 +158,39 @@ export const PROJECTS = [
     ],
   },
   {
+    id: "krisala-hiranandani-nagpur-township",
+    index: "26",
+    name: "Krisala × Hiranandani Nagpur Township",
+    series: "Central India’s First Golf-Themed Township",
+    category: "Township",
+    status: "New Launch",
+    corridor: "Nagpur",
+    location: "Ladgaon / Bid Borgaon Dam, Wardha Rd–MIHAN, Nagpur",
+    configs: "NA Residential Plots (1,200–2,400+ Sq. Ft.) & 3/4 BHK Villas",
+    scale: "97–105+ Acres • ~₹2,100 Cr Valuation • 16–20 Acre Golf Course",
+    image: "assets/land-of-dreams.jpg",
+    fallback: "assets/hero-township.jpg",
+    officialUrl: "https://krisala.com/",
+    featured: true,
+    year: "Pre-Launch (EOI Open)",
+    tagline: "Central India’s first ~105-acre golf & lakeside township overlooking Bid Borgaon Dam in New Nagpur / MIHAN.",
+    description:
+      "A monumental ₹2,100 Crore joint development between Pune-based Krisala Developers and Hiranandani Communities (associated with the Eleva by Hiranandani platform) bringing Central India’s first golf-themed integrated luxury township to Nagpur’s fastest-growing Wardha Road–MIHAN / New Nagpur International Business & Financial Corridor (IBFC). Overlooking the serene waters of Bid Borgaon Dam at Ladgaon, the master-planned 97–105+ acre enclave integrates a signature 16–20 acre championship golf course, custom residential villa plots (1,200 to 2,400+ sq. ft., indicative ₹75 Lakh+), neoclassical 3 & 4 BHK independent villas and townhouses (2,200–3,500+ sq. ft., indicative ₹2.5 Cr+), underground utility corridors, pedestrian-first tree-lined boulevards, and approx. 42,000 sq. ft. of grand clubhouse spaces.",
+    highlights: [
+      "97–105+ acre master-planned golf & lakeside township (~₹2,100 Cr project valuation)",
+      "Signature 16–20 acre championship golf course with waterfront views of Bid Borgaon Dam",
+      "Custom Residential Plots (1,200–2,400+ sq. ft., indicative ₹75L+) & Neoclassical 3/4 BHK Villas (₹2.5Cr+)",
+      "Approx. 42,000 sq. ft. grand clubhouses, sports arenas, underground utilities & tree-lined boulevards",
+      "Strategic New Nagpur / IBFC & Wardha Road–MIHAN location, ~10–12 km from Samruddhi Mahamarg",
+      "Minutes from AIIMS Nagpur, IIM Nagpur, MIHAN SEZ & Dr. Babasaheb Ambedkar International Airport",
+    ],
+    connectivity: [
+      { place: "Samruddhi Mahamarg Interchange", time: "10–12 km" },
+      { place: "MIHAN SEZ, AIIMS & IIM Nagpur", time: "15–20 mins" },
+      { place: "Nagpur International Airport", time: "20–25 mins" },
+    ],
+  },
+  {
     id: "krisala-land-of-dreams",
     index: "03",
     name: "Krisala Land of Dreams",
@@ -730,6 +763,7 @@ export const CORRIDOR_NODES = [
   { id: "Wakad", label: "Wakad", sub: "Central Wakad & Studios", x: 525, y: 325, count: 3 },
   { id: "Balewadi", label: "Balewadi", sub: "High Street Studios", x: 615, y: 375, count: 1 },
   { id: "Hadapsar", label: "Hadapsar", sub: "East Pune Flagship", x: 785, y: 395, count: 1 },
+  { id: "Nagpur", label: "Nagpur", sub: "105-Acre Golf Township", x: 825, y: 120, count: 1 },
 ];
 
 export const TIMELINE = [

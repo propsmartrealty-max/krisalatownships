@@ -14,6 +14,7 @@ export function getProjectBlueprintData(p) {
     "41-zillenia": "MahaRERA: P52100051790 / P52100078925",
     "krisala-zoy-plus": "MahaRERA: PR1260002500133",
     "krisala-hiranandani-township": "PR1260002602967 • PR1260002600818 • PR1260002502438",
+    "krisala-hiranandani-nagpur-township": "Pre-Launch / EOI (Phase-wise MahaRERA Compliant)",
   };
 
   const realCarpet = {
@@ -25,6 +26,7 @@ export function getProjectBlueprintData(p) {
     "41-evoke": "720 – 1,040 Sq. Ft.",
     "krisala-land-of-dreams": "1,600 – 5,000+ Sq. Ft. Plots",
     "krisala-hiranandani-township": "483 – 1,862 Sq. Ft. (All Phases)",
+    "krisala-hiranandani-nagpur-township": "1,200–2,400+ Sq. Ft. Plots | 2,200–3,500+ Sq. Ft. Villas",
   };
 
   const rera = realRera[p.id] || (p.status === "Completed" ? "Delivered Community" : "MahaRERA Registered");
@@ -62,6 +64,12 @@ export function getProjectBlueprintData(p) {
       { src: "https://krisala.com/projects/central-wakad/private-decks.webp", fallback: "assets/sky-balcony.jpg", caption: "Private River & City-Facing Decks" },
       { src: "https://krisala.com/projects/central-wakad/sky-clubhouse.webp", fallback: "assets/amenity-clubhouse.jpg", caption: "Sky Clubhouse & White Chambers Concierge" },
     ],
+    "krisala-hiranandani-nagpur-township": [
+      { src: "assets/land-of-dreams.jpg", fallback: "assets/land-of-dreams.jpg", caption: "Golf & Lakeside Master Plan Perspective — Bid Borgaon Dam, Nagpur" },
+      { src: "assets/amenity-clubhouse.jpg", fallback: "assets/amenity-clubhouse.jpg", caption: "42,000 Sq. Ft. Grand Clubhouse & Infinity Pool Concept" },
+      { src: "assets/hero-township.jpg", fallback: "assets/hero-township.jpg", caption: "97–105+ Acre Integrated Gated Boulevard & Green Spine" },
+      { src: "assets/interiors-signature.jpg", fallback: "assets/interiors-signature.jpg", caption: "Neoclassical 3 & 4 BHK Independent Villa Living Concept" },
+    ],
   };
 
   // Curated architectural gallery per category (fallback for projects without live gallery URLs)
@@ -94,7 +102,15 @@ export function getProjectBlueprintData(p) {
 
   // Master layout zones tailored by asset class
   const zones =
-    p.category === "Plotted"
+    p.id === "krisala-hiranandani-nagpur-township"
+      ? [
+          { id: "z1", name: "Championship Golf Course", pct: "20%", desc: "Signature 16–20 acre golf-themed fairway & green ecological spine.", x: 85, y: 95, w: 255, h: 125, color: "#5da678" },
+          { id: "z2", name: "Grand Clubhouses (42K sq. ft.)", pct: "10%", desc: "Approx. 42,000 sq. ft. multi-club leisure, wellness, dining & sports core.", x: 370, y: 115, w: 145, h: 105, color: "#5a9bd5" },
+          { id: "z3", name: "Neoclassical Villa Precinct", pct: "24%", desc: "Ultra-luxury 3 & 4 BHK independent villas & townhouses (2,200–3,500+ sq. ft.).", x: 540, y: 95, w: 135, h: 135, color: "#c4952d" },
+          { id: "z4", name: "Bid Borgaon Lakefront", pct: "16%", desc: "Scenic waterfront promenade overlooking Bid Borgaon Dam.", x: 85, y: 255, w: 255, h: 90, color: "#5a9bd5" },
+          { id: "z5", name: "Custom Residential Plots", pct: "30%", desc: "Premium custom land parcels (1,200–2,400+ sq. ft.) with underground utilities.", x: 370, y: 250, w: 305, h: 95, color: "#b58d46" },
+        ]
+      : p.category === "Plotted"
       ? [
           { id: "z1", name: "Astra Plots", pct: "24%", desc: "Boutique eastern garden villa plots near Club 41.", x: 95, y: 120, w: 165, h: 95, color: "#c4952d" },
           { id: "z2", name: "Club 41 Pavilion", pct: "12%", desc: "Bali-inspired tropical clubhouse, pool & wellness deck.", x: 300, y: 140, w: 150, h: 90, color: "#5a9bd5" },
@@ -119,7 +135,13 @@ export function getProjectBlueprintData(p) {
 
   // Floor plan variants
   const plans =
-    p.category === "Plotted"
+    p.id === "krisala-hiranandani-nagpur-township"
+      ? [
+          { id: "fp1", label: "Custom Villa Plot", area: "1,200 – 2,400+ Sq. Ft.", dim: "40' × 60'", facing: "Golf / East Facing", type: "plot-lg" },
+          { id: "fp2", label: "3 BHK Neoclassical Villa", area: "2,200+ Sq. Ft.", dim: "38' × 58'", facing: "Lakefront / Garden", type: "3bhk" },
+          { id: "fp3", label: "4 BHK Golf-View Villa", area: "3,500+ Sq. Ft.", dim: "46' × 76'", facing: "Fairway Facing", type: "3bhk" },
+        ]
+      : p.category === "Plotted"
       ? [
           { id: "fp1", label: "Astra Plot", area: "1,850 Sq. Ft.", dim: "37' × 50'", facing: "East Facing", type: "plot" },
           { id: "fp2", label: "Majesta Villa Plot", area: "3,200 Sq. Ft.", dim: "50' × 64'", facing: "North-East", type: "plot-lg" },

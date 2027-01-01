@@ -90,6 +90,73 @@ const GUIDES = [
       { q: "Is a +0.25 space included inside the RERA carpet area?", a: "Yes — it is a thoughtfully planned functional zone within the apartment’s overall usable layout. Always verify exact room dimensions on the sanctioned tower floor plan." },
     ],
   },
+  {
+    slug: "pune-nri-property-buying-guide",
+    title: "NRI Guide to Buying Luxury Property in Pune & PCMC (2027)",
+    eyebrow: "NRI Investment Guide",
+    readTime: "6 min read",
+    summary: "Complete FEMA, MahaRERA, NRE/NRO banking, Power of Attorney, and rental-yield guide for NRIs investing in West Pune townships, residences, and NA villa plots.",
+    body: `
+      <h2>Why Global Indians Choose Pune West in 2027</h2>
+      <p>With its resilient IT corridor, premier universities, green Sahyadri micro-climate, and rapid metro/expressway infrastructure, Pune consistently ranks among India’s strongest NRI real estate markets. Corridors like <a href="../../locations/wakad/">Wakad</a>, <a href="../../locations/hinjawadi/">Hinjawadi</a>, and <a href="../../locations/tathawade/">Tathawade</a> combine strong long-term appreciation with steady corporate leasing demand.</p>
+      <h3>Essential Legal &amp; Financial Steps</h3>
+      <ul>
+        <li><strong>FEMA Eligibility:</strong> NRIs and OCIs may freely purchase residential and commercial properties in India (including apartments, retail/office spaces, and collector-sanctioned NA villa plots like <a href="../../projects/krisala-land-of-dreams/">Krisala Land of Dreams</a>).</li>
+        <li><strong>Payment Channels:</strong> Fund bookings through authorized NRE, NRO, or FCNR accounts in India — never through informal transfers.</li>
+        <li><strong>MahaRERA Verification:</strong> Confirm exact phase registration numbers before remitting funds (see our <a href="../maharera-verification-checklist-pune/">MahaRERA Verification Checklist</a>).</li>
+        <li><strong>Power of Attorney (PoA):</strong> If unable to travel for registration, execute an apostilled/consular-attested Special PoA in favor of a trusted family member in India.</li>
+      </ul>
+      <h3>Top NRI-Ready Krisala Addresses</h3>
+      <p>Explore turnkey concierge luxury at <a href="../../projects/krisala-central-wakad/">Krisala Central Wakad</a> (designed by Padma Bhushan Ar. Hafeez Contractor with White Chambers hospitality), integrated scale at the 105+ acre <a href="../../projects/krisala-hiranandani-township/">Krisala × Hiranandani Township</a>, or high-connectivity urban homes at <a href="../../projects/krisala-zoy-plus/">Krisala ZOY⁺</a>. Plan financing with our <a href="../../emi-calculator/">EMI &amp; Stamp Duty Calculator</a>.</p>
+    `,
+    faqs: [
+      { q: "Can NRIs buy NA villa plots in Pune?", a: "Yes — NRIs and OCIs can purchase collector-sanctioned non-agricultural (NA) residential plots such as Krisala Land of Dreams, subject to applicable FEMA norms." },
+      { q: "Can NRIs get home loans from Indian banks?", a: "Yes. Major Indian banks offer NRI home loans up to 75–80% of agreement value based on overseas income documentation." },
+    ],
+  },
+  {
+    slug: "pune-ring-road-metro-impact-2027",
+    title: "How Pune Ring Road & Hinjawadi Metro Are Transforming West Pune Real Estate",
+    eyebrow: "Infrastructure Outlook",
+    readTime: "5 min read",
+    summary: "Track how Pune Metro Line 3 (Hinjawadi–Shivajinagar) and the Proposed Pune Ring Road are reshaping commute times, livability, and appreciation across Pune West.",
+    body: `
+      <h2>Transit-Led Growth Across Pune West</h2>
+      <p>Large-scale mobility infrastructure has historically driven the strongest real estate re-ratings across Indian metros. In Pune, two transformative corridors — <strong>Pune Metro Line 3</strong> (connecting Hinjawadi IT Park to Shivajinagar) and the <strong>Proposed Pune Ring Road</strong> — are directly uplifting connectivity across <a href="../../locations/hinjawadi/">Hinjawadi</a>, <a href="../../locations/tathawade/">Tathawade</a>, <a href="../../locations/wakad/">Wakad</a>, and <a href="../../locations/punawale/">Punawale</a>.</p>
+      <h3>What This Means for Homebuyers &amp; Investors</h3>
+      <ul>
+        <li><strong>Walk-to-Metro Value:</strong> Developments positioned directly opposite metro stations — such as <a href="../../projects/krisala-zoy-plus/">Krisala ZOY⁺</a> at Padmabhushan Chowk — benefit from lower commute fatigue and resilient tenant demand.</li>
+        <li><strong>Outer Corridor Expansion:</strong> The Ring Road unlocks faster airport, expressway, and industrial-belt access for large master-planned communities like the 105+ acre <a href="../../projects/krisala-hiranandani-township/">Krisala × Hiranandani Township</a> in North Hinjawadi.</li>
+        <li><strong>Weekend &amp; Second-Home Demand:</strong> Seamless Mumbai–Pune Expressway links continue strengthening plotted sanctuaries along the <a href="../../locations/vadgaon-lonavala/">Vadgaon–Lonavala Corridor</a>.</li>
+      </ul>
+      <p>Evaluate your preferred micro-market using our <a href="../../locations/">Locations Hub</a> or compare 3 projects side-by-side inside the <a href="../../compare/">Comparison Tool</a>.</p>
+    `,
+    faqs: [
+      { q: "Which Krisala project is directly opposite a Hinjawadi metro station?", a: "Krisala ZOY⁺ in Hinjawadi Phase 1 sits directly opposite Padmabhushan Chowk Metro Station and steps from Xion Mall." },
+      { q: "Which corridors benefit most from the Pune Ring Road?", a: "North Hinjawadi (Darumbre), Punawale, Tathawade, and the Vadgaon–Talegaon–Lonavala corridor see direct connectivity gains." },
+    ],
+  },
+  {
+    slug: "township-vs-standalone-apartment-pune",
+    title: "105-Acre Integrated Township vs Standalone Apartment: Which Suits You Better?",
+    eyebrow: "Buying Strategy",
+    readTime: "5 min read",
+    summary: "Compare security, open greens, amenities, community scale, maintenance, and long-term appreciation between integrated townships and standalone towers in Pune.",
+    body: `
+      <h2>Two Distinct Ways to Live in Pune</h2>
+      <p>When shortlisting a new home in West Pune, buyers frequently weigh the self-contained resort lifestyle of an <strong>integrated township</strong> against the intimacy and central positioning of a <strong>standalone boutique tower</strong>.</p>
+      <h3>When an Integrated Township Wins</h3>
+      <p>Master-planned townships like the 105+ acre <a href="../../projects/krisala-hiranandani-township/">Krisala × Hiranandani Township</a> in North Hinjawadi deliver scale that single-building plots simply cannot match: <strong>40 acres of hospitality &amp; leisure</strong>, an <strong>8-acre championship turf racecourse</strong>, <strong>300+ five-star resort keys</strong>, and <strong>100+ lifestyle amenities</strong> across green pedestrian boulevards.</p>
+      <h3>When a Standalone Landmark Wins</h3>
+      <p>If your priority is immediate proximity to existing malls, schools, offices, or a refined low-density enclave, standalone landmarks shine — such as <a href="../../projects/krisala-central-wakad/">Krisala Central Wakad</a> (Art Deco luxury with White Chambers concierge), <a href="../../projects/krisala-aventis/">Krisala Aventis</a> in Tathawade, or <a href="../../projects/krisala-zoy-plus/">Krisala ZOY⁺</a> right beside the metro.</p>
+      <h3>Compare Them Side-by-Side</h3>
+      <p>Not sure which format matches your lifestyle and budget? Open our interactive <a href="../../compare/">Project Comparison Matrix</a> or estimate monthly EMI &amp; stamp duty on the <a href="../../emi-calculator/">EMI Calculator</a>.</p>
+    `,
+    faqs: [
+      { q: "Are integrated townships better for families with children?", a: "Generally yes — larger vehicle-free green zones, dedicated sports arenas, internal walkways, and curated clubs offer safer, richer outdoor experiences." },
+      { q: "Which Krisala standalone project offers luxury concierge services?", a: "Krisala Central Wakad features White Chambers concierge hospitality with 360+ curated services and a 5-year Ease Promise." },
+    ],
+  },
 ];
 
 function buildGuidePage(g) {

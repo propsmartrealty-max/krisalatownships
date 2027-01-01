@@ -88,7 +88,7 @@ function buildFaqs(p, bp) {
       },
       {
         q: "How can I download the brochure, master layout, or schedule a Nagpur site visit?",
-        a: "Explore the interactive golf-course Master Layout and CAD villa/plot floor plans on this page, read our complete Nagpur Township Guide (/guides/krisala-hiranandani-nagpur-township-guide/), or contact +91 91721 74141 / info@krisalatownships.com to request the official brochure and book a private site visit at Ladgaon / Bid Borgaon Dam.",
+        a: "Explore the interactive golf-course Master Layout and CAD villa/plot floor plans on this page, read our complete Nagpur Township Guide (/guides/krisala-hiranandani-nagpur-township-guide/), or contact +91 77440 09295 / info@krisalatownships.com to request the official brochure and book a private site visit at Ladgaon / Bid Borgaon Dam.",
       },
     ];
   }
@@ -116,7 +116,7 @@ function buildFaqs(p, bp) {
     },
     {
       q: `How can I request the official brochure or schedule a site visit for ${p.name}?`,
-      a: `You can print this project dossier directly, visit the official listing${p.officialUrl ? ` at ${p.officialUrl}` : ""}, or connect with Krisala Developers’ private advisory desk at +91 91721 74141 / info@krisalatownships.com to arrange an in-person site visit or virtual walkthrough.`,
+      a: `You can print this project dossier directly, visit the official listing${p.officialUrl ? ` at ${p.officialUrl}` : ""}, or connect with Krisala Developers’ private advisory desk at +91 77440 09295 / info@krisalatownships.com to arrange an in-person site visit or virtual walkthrough.`,
     },
   ];
 }
@@ -253,7 +253,7 @@ function buildEntityJson(p, bp, faqs) {
           "@id": `${SITE_URL}/#organization`,
           name: "Krisala Developers",
           url: "https://krisalatownships.com/",
-          telephone: "+91-91721-74141",
+          telephone: "+91-77440-09295",
           email: "info@krisalatownships.com",
         },
       },
@@ -421,7 +421,7 @@ function buildProjectPage(p) {
         </ul>
       </nav>
       <div class="nav-actions">
-        <a href="tel:+919172174141" class="btn btn-outline btn-sm">+91 91721 74141</a>
+        <a href="tel:+917744009295" class="btn btn-outline btn-sm">+91 77440 09295</a>
       </div>
     </div>
   </header>
@@ -505,7 +505,7 @@ function buildProjectPage(p) {
             <div class="pp-side-card">
               <h3>Direct Advisory Desk</h3>
               <p style="font-size:0.88rem; color:#4a4d54; margin-bottom:16px;">Connect with Krisala Developers for current availability, verified pricing, and private site tours.</p>
-              <a href="tel:+919172174141" class="btn btn-dark" style="width:100%; margin-bottom:10px;">Call +91 91721 74141</a>
+              <a href="tel:+917744009295" class="btn btn-dark" style="width:100%; margin-bottom:10px;">Call +91 77440 09295</a>
               <a href="mailto:info@krisalatownships.com?subject=${encodeURIComponent(`Inquiry: ${p.name}`)}" class="btn btn-outline" style="width:100%; border-color:var(--gold-dark); color:var(--gold-dark);">Email Advisory</a>
             </div>
           </aside>

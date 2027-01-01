@@ -118,7 +118,7 @@ export async function onRequest(context) {
         "- **Under Development:** 25M+ Sq. Ft.",
         "- **Homeowners:** 10,000+ Happy Families",
         "- **Headquarters:** Amar Business Zone, Baner, Pune – 411045",
-        "- **Contact:** +91 91721 74141 | info@krisalatownships.com",
+        "- **Contact:** +91 77440 09295 | info@krisalatownships.com",
         "",
         `## All ${feed.items?.length || 25} Project Entities`,
         "",

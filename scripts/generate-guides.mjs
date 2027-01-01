@@ -273,7 +273,7 @@ const GUIDES = [
       { q: "What is the current launch and MahaRERA status?", a: "The project is officially announced and currently in its pre-launch / Expression of Interest (EOI) phase. Buyers should verify specific phase-wise MahaRERA approvals directly on the official MahaRERA portal before booking." },
       { q: "Is Eleva by Hiranandani associated with the Krisala Nagpur Township?", a: "Yes — the ~₹2,100 Crore joint development combines Krisala Developers and Hiranandani Communities under the Eleva by Hiranandani township platform in New Nagpur / MIHAN." },
       { q: "Are NA villa plots near Wardha Road & MIHAN good for long-term investment?", a: "Master-planned gated townships with golf-course frontage, underground utilities, and institutional proximity (MIHAN, AIIMS, IIM, Samruddhi Mahamarg) historically show stronger liquidity and end-user appreciation than unorganized plots." },
-      { q: "How can NRIs and local buyers book a site visit or request the cost sheet?", a: "Visit the dedicated Krisala × Hiranandani Nagpur Township project page (/projects/krisala-hiranandani-nagpur-township/) or contact +91 91721 74141 / info@krisalatownships.com for the latest EOI details and private Ladgaon / Bid Borgaon Dam site visits." },
+      { q: "How can NRIs and local buyers book a site visit or request the cost sheet?", a: "Visit the dedicated Krisala × Hiranandani Nagpur Township project page (/projects/krisala-hiranandani-nagpur-township/) or contact +91 77440 09295 / info@krisalatownships.com for the latest EOI details and private Ladgaon / Bid Borgaon Dam site visits." },
     ],
   },
   {

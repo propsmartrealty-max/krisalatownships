@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pune Home Loan EMI &amp; Stamp Duty Calculator | Krisala Developers</title>
+  <meta name="description" content="Calculate monthly home loan EMI, total interest, Maharashtra stamp duty (7% men / 6% women) and registration charges for Krisala Developers homes in Pune & PCMC.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://krisalatownships.com/emi-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pune Home Loan EMI &amp; Stamp Duty Calculator | Krisala Developers">
+  <meta property="og:url" content="https://krisalatownships.com/emi-calculator/">
+  <meta property="og:image" content="https://krisala.com/about-image.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="https://krisala.com/icon.svg?43c79a3c4fe2c209">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/project-page.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Krisala Pune Home Loan EMI & Stamp Duty Calculator",
+        "url": "https://krisalatownships.com/emi-calculator/",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Any",
+        "description": "Interactive EMI, total interest, and Maharashtra stamp duty estimator for Pune & PCMC property buyers."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://krisalatownships.com/" },
+          { "@type": "ListItem", "position": 2, "name": "EMI Calculator", "item": "https://krisalatownships.com/emi-calculator/" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    .calc-grid { display:grid; grid-template-columns:1.1fr 0.9fr; gap:32px; align-items:start; }
+    .calc-card { border:1px solid var(--line-dark); background:var(--obsidian-2); padding:32px; }
+    .calc-row { margin-bottom:22px; }
+    .calc-row label { display:flex; justify-content:space-between; font-size:0.86rem; color:var(--ink-light-muted); margin-bottom:8px; }
+    .calc-row label strong { color:var(--gold-light); font-family:var(--font-mono); }
+    .calc-row input[type="range"] { width:100%; accent-color:var(--gold); }
+    .calc-kpi { padding:18px 0; border-bottom:1px solid var(--line-dark-subtle); display:flex; justify-content:space-between; align-items:baseline; }
+    .calc-kpi:last-child { border-bottom:none; }
+    .calc-kpi span { color:var(--ink-light-muted); font-size:0.86rem; }
+    .calc-kpi strong { font-family:var(--font-display); font-size:2rem; color:var(--gold-light); }
+    .bar-split { height:10px; display:flex; overflow:hidden; margin-top:20px; border:1px solid var(--line-dark); }
+    .bar-p { background:var(--gold); }
+    .bar-i { background:#3a4a63; }
+    @media (max-width:860px) { .calc-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body style="background:var(--obsidian); color:var(--ink-light);">
+  <header class="site-header scrolled">
+    <div class="nav-inner">
+      <a href="../index.html" class="brand-logo"><img src="https://krisala.com/krisala-white-logo.webp" onerror="this.onerror=null;this.src='../assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="40" style="object-fit:contain;"></a>
+      <nav><ul class="nav-links"><li><a href="../index.html">Home</a></li><li><a href="../projects/index.html">All 25 Projects</a></li><li><a href="../compare/index.html">Compare</a></li><li><a href="../locations/index.html">Locations</a></li></ul></nav>
+    </div>
+  </header>
+
+  <section class="dir-hero">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="../index.html">Home</a><span class="sep">/</span><span>EMI &amp; Stamp Duty Calculator</span></nav>
+      <p class="eyebrow">Pune &amp; PCMC Financial Planner</p>
+      <h1 class="section-title">Home Loan EMI &amp; <em>Stamp Duty Calculator</em></h1>
+      <p class="section-lead">Estimate monthly EMI, interest breakup, and indicative Maharashtra stamp duty &amp; registration for your next Krisala home.</p>
+    </div>
+  </section>
+
+  <main class="section section-dark" style="padding-top:44px;">
+    <div class="container">
+      <div class="calc-grid">
+        <div class="calc-card">
+          <div class="calc-row">
+            <label>Property Agreement Value <strong id="priceLbl">₹ 1.15 Cr</strong></label>
+            <input type="range" id="price" min="35" max="500" step="5" value="115">
+          </div>
+          <div class="calc-row">
+            <label>Down Payment <strong id="dpLbl">20% (₹ 23 Lakh)</strong></label>
+            <input type="range" id="dp" min="10" max="60" step="5" value="20">
+          </div>
+          <div class="calc-row">
+            <label>Interest Rate (p.a.) <strong id="rateLbl">8.5%</strong></label>
+            <input type="range" id="rate" min="6.5" max="12" step="0.1" value="8.5">
+          </div>
+          <div class="calc-row">
+            <label>Loan Tenure <strong id="tenureLbl">20 Years</strong></label>
+            <input type="range" id="tenure" min="5" max="30" step="1" value="20">
+          </div>
+          <div class="calc-row">
+            <label>Buyer Profile (Maharashtra Stamp Duty)</label>
+            <select id="stampRate" class="form-control">
+              <option value="0.07">Male / Joint (Indicative 7%)</option>
+              <option value="0.06">Female Buyer (Indicative 6%)</option>
+            </select>
+          </div>
+          <div class="bar-split"><div class="bar-p" id="barP"></div><div class="bar-i" id="barI"></div></div>
+          <div style="display:flex; justify-content:space-between; font-family:var(--font-mono); font-size:0.66rem; color:var(--ink-light-muted); margin-top:8px;">
+            <span>■ Principal</span><span>■ Total Interest</span>
+          </div>
+        </div>
+
+        <div class="calc-card">
+          <div class="calc-kpi"><span>Monthly EMI</span><strong id="emiOut">₹ 79,849</strong></div>
+          <div class="calc-kpi"><span>Loan Principal</span><strong id="loanOut">₹ 92.0 Lakh</strong></div>
+          <div class="calc-kpi"><span>Total Interest</span><strong id="intOut">₹ 99.6 Lakh</strong></div>
+          <div class="calc-kpi"><span>Total Payable</span><strong id="totOut">₹ 1.92 Cr</strong></div>
+          <div class="calc-kpi"><span>Indicative Stamp Duty</span><strong id="stampOut">₹ 8.05 Lakh</strong></div>
+          <div class="calc-kpi"><span>Registration Cap</span><strong>₹ 30,000</strong></div>
+          <a href="../projects/index.html" class="btn btn-solid" style="width:100%; margin-top:20px;">Explore All 25 Projects &rarr;</a>
+        </div>
+      </div>
+      <p style="margin-top:22px; font-size:0.78rem; color:var(--ink-light-muted);">* All figures are indicative estimates for planning purposes. Confirm exact stamp duty, GST, and bank rates directly with Krisala Developers advisory (+91 91721 74141).</p>
+    </div>
+  </main>
+
+  <script>
+    const fmtINR = (v) => v >= 1e7 ? '₹ ' + (v / 1e7).toFixed(2) + ' Cr' : v >= 1e5 ? '₹ ' + (v / 1e5).toFixed(2) + ' Lakh' : '₹ ' + Math.round(v).toLocaleString('en-IN');
+    function calc() {
+      const price = +priceEl.value * 1e5;
+      const dpPct = +dpEl.value / 100;
+      const dp = price * dpPct;
+      const P = price - dp;
+      const annual = +rateEl.value;
+      const years = +tenureEl.value;
+      const r = annual / 12 / 100;
+      const n = years * 12;
+      const emi = (P * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+      const total = emi * n;
+      const interest = total - P;
+      const stamp = price * +stampEl.value;
+      priceLbl.textContent = fmtINR(price);
+      dpLbl.textContent = dpEl.value + '% (' + fmtINR(dp) + ')';
+      rateLbl.textContent = annual.toFixed(1) + '%';
+      tenureLbl.textContent = years + ' Years';
+      emiOut.textContent = '₹ ' + Math.round(emi).toLocaleString('en-IN');
+      loanOut.textContent = fmtINR(P);
+      intOut.textContent = fmtINR(interest);
+      totOut.textContent = fmtINR(total);
+      stampOut.textContent = fmtINR(stamp);
+      barP.style.width = ((P / total) * 100).toFixed(1) + '%';
+      barI.style.width = ((interest / total) * 100).toFixed(1) + '%';
+    }
+    const priceEl = document.getElementById('price');
+    const dpEl = document.getElementById('dp');
+    const rateEl = document.getElementById('rate');
+    const tenureEl = document.getElementById('tenure');
+    const stampEl = document.getElementById('stampRate');
+    [priceEl, dpEl, rateEl, tenureEl, stampEl].forEach(el => el.addEventListener('input', calc));
+    calc();
+  </script>
+</body>
+</html>

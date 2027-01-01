@@ -1,0 +1,27 @@
+{
+  "name": "Krisala Developers — Complete Architectural Portfolio",
+  "short_name": "Krisala",
+  "description": "Explore all 25 Krisala Developers projects across Pune & PCMC — townships, residential, commercial, and NA villa plots.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0c0f",
+  "theme_color": "#c4952d",
+  "icons": [
+    {
+      "src": "https://krisala.com/icon.svg?43c79a3c4fe2c209",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/assets/krisala-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "shortcuts": [
+    { "name": "All 25 Projects", "url": "/projects/" },
+    { "name": "Compare Projects", "url": "/compare/" },
+    { "name": "Pune Locations", "url": "/locations/" },
+    { "name": "EMI Calculator", "url": "/emi-calculator/" }
+  ]
+}

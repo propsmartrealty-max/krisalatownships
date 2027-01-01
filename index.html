@@ -24,6 +24,8 @@
   <meta name="twitter:image" content="https://krisala.com/about-image.webp">
   <link rel="icon" type="image/svg+xml" href="https://krisala.com/icon.svg?43c79a3c4fe2c209">
   <link rel="apple-touch-icon" href="https://krisala.com/apple-icon.png?58fb94a4a79d3397">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#c4952d">
   <link rel="alternate" type="application/rss+xml" title="Krisala Developers Portfolio Feed" href="feed.xml">
   <link rel="alternate" type="application/feed+json" title="Krisala Developers JSON Feed" href="projects-feed.json">
   <link rel="preload" as="image" href="assets/hero-township.jpg" fetchpriority="high">
@@ -436,6 +438,7 @@
             <li><a href="projects/index.html">All 25 Projects Directory</a></li>
             <li><a href="locations/index.html">Pune &amp; PCMC Locations (9)</a></li>
             <li><a href="compare/index.html">Compare Projects Side-by-Side</a></li>
+            <li><a href="emi-calculator/index.html">EMI &amp; Stamp Duty Calculator</a></li>
             <li><a href="#township">Krisala &times; Hiranandani</a></li>
             <li><a href="#corridors">Growth Corridors</a></li>
             <li><a href="sitemap.xml">XML Sitemap</a></li>
@@ -523,5 +526,10 @@
   </aside>
 
   <script type="module" src="js/app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator && location.protocol === 'https:') {
+      window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+    }
+  </script>
 </body>
 </html>

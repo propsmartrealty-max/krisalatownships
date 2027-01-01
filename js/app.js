@@ -12,6 +12,7 @@ import {
   LEADERSHIP,
 } from "./data.js";
 import { getProjectBlueprintData, renderFloorPlanSVG } from "./blueprints.js";
+import { initWebMCP } from "./webmcp.js";
 
 const state = {
   category: "All",
@@ -870,3 +871,28 @@ renderTimeline();
 renderLeadership();
 initDossierDialog();
 initDrawer();
+initWebMCP({
+  applyFilters: ({ category, status, corridor, search } = {}) => {
+    if (category) {
+      state.category = category;
+      $$(".cat-btn").forEach((b) => b.classList.toggle("active", b.dataset.cat === category));
+    }
+    if (status) {
+      state.status = status;
+      const el = $("#statusFilter");
+      if (el) el.value = status;
+    }
+    if (corridor) {
+      state.corridor = corridor;
+      const el = $("#corridorFilter");
+      if (el) el.value = corridor;
+    }
+    if (typeof search === "string") {
+      state.search = search;
+      const el = $("#searchInput");
+      if (el) el.value = search;
+    }
+    renderProjects();
+    return getFilteredProjects().length;
+  },
+});

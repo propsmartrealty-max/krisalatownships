@@ -58,7 +58,7 @@ const GUIDES = [
         <li><strong>Check completion dates &amp; quarterly updates:</strong> Review filed engineering and financial progress certificates.</li>
         <li><strong>Cross-check official developer documentation:</strong> Always confirm against the developer’s official listing and printed allotment agreement.</li>
       </ul>
-      <p>Browse all 25 Krisala project dossiers inside our <a href="../../projects/">Complete Projects Directory</a> or inspect machine-readable registration records via each project’s standalone <code>entity.json</code>.</p>
+      <p>Browse all 26 Krisala project dossiers inside our <a href="../../projects/">Complete Projects Directory</a> or inspect machine-readable registration records via each project’s standalone <code>entity.json</code>.</p>
     `,
     faqs: [
       { q: "Where can I check a MahaRERA number online?", a: "Visit the official Maharashtra Real Estate Regulatory Authority (MahaRERA) portal and search using the exact registration number or project name." },
@@ -453,7 +453,7 @@ function buildGuidePage(g) {
   <header class="site-header scrolled">
     <div class="nav-inner">
       <a href="../../index.html" class="brand-logo"><img src="/assets/krisala-logo.svg" onerror="this.onerror=null;this.src='/assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="40" style="object-fit:contain;"></a>
-      <nav><ul class="nav-links"><li><a href="../../index.html">Home</a></li><li><a href="../../projects/index.html">All 25 Projects</a></li><li><a href="../index.html">All Guides</a></li><li><a href="../../compare/index.html">Compare</a></li></ul></nav>
+      <nav><ul class="nav-links"><li><a href="../../index.html">Home</a></li><li><a href="../../projects/index.html">All 26 Projects</a></li><li><a href="../index.html">All Guides</a></li><li><a href="../../compare/index.html">Compare</a></li></ul></nav>
     </div>
   </header>
 
@@ -493,7 +493,7 @@ function buildGuidePage(g) {
     </div>
   </main>
   <footer style="background:#11100e; color:#cfc6b8; padding:22px 16px; text-align:center; font-size:0.82rem; line-height:1.6; border-top:1px solid rgba(196,149,45,0.22);">
-    <p style="max-width:1040px; margin:0 auto;"><strong>Disclaimer:</strong> krisalatownships.com is an independent informational real estate showcase portal and is <em>not</em> the official website of Krisala Developers or Hiranandani Communities. All images, master layouts, floor plans, pricing, and availability are indicative artistic impressions subject to change. Verify all phase-wise MahaRERA details at <a href="https://maharera.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" style="color:#d4a74a;">maharera.mahaonline.gov.in</a>. <a href="/disclaimer/" style="color:#d4a74a; text-decoration:underline;">Read Full Disclaimer</a></p>
+    <p style="max-width:1040px; margin:0 auto;"><strong>Disclaimer:</strong> krisalatownships.com is an independent informational real estate showcase portal and is <em>not</em> the official website of Krisala Developers or Hiranandani Communities. All images, master layouts, floor plans, pricing, and availability are indicative artistic impressions subject to change. Verify all phase-wise MahaRERA details at <a href="https://maharera.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" style="color:#d4a74a;">maharera.mahaonline.gov.in</a>. <a href="/disclaimer/" style="color:#d4a74a; text-decoration:underline;">Disclaimer</a> &bull; <a href="/privacy-policy/" style="color:#d4a74a; text-decoration:underline;">Privacy</a> &bull; <a href="/terms/" style="color:#d4a74a; text-decoration:underline;">Terms</a> &bull; <a href="/contact/" style="color:#d4a74a; text-decoration:underline;">Contact</a></p>
   </footer>
 </body>
 </html>`;
@@ -553,7 +553,7 @@ function buildGuidesHub() {
   <header class="site-header scrolled">
     <div class="nav-inner">
       <a href="../index.html" class="brand-logo"><img src="/assets/krisala-logo.svg" onerror="this.onerror=null;this.src='../assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="40" style="object-fit:contain;"></a>
-      <nav><ul class="nav-links"><li><a href="../index.html">Home</a></li><li><a href="../projects/index.html">All 25 Projects</a></li><li><a href="../locations/index.html">Locations</a></li><li><a href="../compare/index.html">Compare</a></li></ul></nav>
+      <nav><ul class="nav-links"><li><a href="../index.html">Home</a></li><li><a href="../projects/index.html">All 26 Projects</a></li><li><a href="../locations/index.html">Locations</a></li><li><a href="../compare/index.html">Compare</a></li></ul></nav>
     </div>
   </header>
   <section class="dir-hero">
@@ -579,7 +579,7 @@ function buildGuidesHub() {
     </div>
   </main>
   <footer style="background:#11100e; color:#cfc6b8; padding:22px 16px; text-align:center; font-size:0.82rem; line-height:1.6; border-top:1px solid rgba(196,149,45,0.22);">
-    <p style="max-width:1040px; margin:0 auto;"><strong>Disclaimer:</strong> krisalatownships.com is an independent informational real estate showcase portal and is <em>not</em> the official website of Krisala Developers or Hiranandani Communities. All images, master layouts, floor plans, pricing, and availability are indicative artistic impressions subject to change. Verify all phase-wise MahaRERA details at <a href="https://maharera.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" style="color:#d4a74a;">maharera.mahaonline.gov.in</a>. <a href="/disclaimer/" style="color:#d4a74a; text-decoration:underline;">Read Full Disclaimer</a></p>
+    <p style="max-width:1040px; margin:0 auto;"><strong>Disclaimer:</strong> krisalatownships.com is an independent informational real estate showcase portal and is <em>not</em> the official website of Krisala Developers or Hiranandani Communities. All images, master layouts, floor plans, pricing, and availability are indicative artistic impressions subject to change. Verify all phase-wise MahaRERA details at <a href="https://maharera.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" style="color:#d4a74a;">maharera.mahaonline.gov.in</a>. <a href="/disclaimer/" style="color:#d4a74a; text-decoration:underline;">Disclaimer</a> &bull; <a href="/privacy-policy/" style="color:#d4a74a; text-decoration:underline;">Privacy</a> &bull; <a href="/terms/" style="color:#d4a74a; text-decoration:underline;">Terms</a> &bull; <a href="/contact/" style="color:#d4a74a; text-decoration:underline;">Contact</a></p>
   </footer>
 </body>
 </html>`;

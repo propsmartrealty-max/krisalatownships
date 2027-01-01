@@ -197,7 +197,7 @@ function buildCorridorPage(node) {
     </div>
   </main>
   <footer style="background:#11100e; color:#cfc6b8; padding:22px 16px; text-align:center; font-size:0.82rem; line-height:1.6; border-top:1px solid rgba(196,149,45,0.22);">
-    <p style="max-width:1040px; margin:0 auto;"><strong>Disclaimer:</strong> krisalatownships.com is an independent informational real estate showcase portal and is <em>not</em> the official website of Krisala Developers or Hiranandani Communities. All images, master layouts, floor plans, pricing, and availability are indicative artistic impressions subject to change. Verify all phase-wise MahaRERA details at <a href="https://maharera.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" style="color:#d4a74a;">maharera.mahaonline.gov.in</a>. <a href="/disclaimer/" style="color:#d4a74a; text-decoration:underline;">Read Full Disclaimer</a></p>
+    <p style="max-width:1040px; margin:0 auto;"><strong>Disclaimer:</strong> krisalatownships.com is an independent informational real estate showcase portal and is <em>not</em> the official website of Krisala Developers or Hiranandani Communities. All images, master layouts, floor plans, pricing, and availability are indicative artistic impressions subject to change. Verify all phase-wise MahaRERA details at <a href="https://maharera.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" style="color:#d4a74a;">maharera.mahaonline.gov.in</a>. <a href="/disclaimer/" style="color:#d4a74a; text-decoration:underline;">Disclaimer</a> &bull; <a href="/privacy-policy/" style="color:#d4a74a; text-decoration:underline;">Privacy</a> &bull; <a href="/terms/" style="color:#d4a74a; text-decoration:underline;">Terms</a> &bull; <a href="/contact/" style="color:#d4a74a; text-decoration:underline;">Contact</a></p>
   </footer>
 </body>
 </html>`;
@@ -211,7 +211,7 @@ function buildLocationsHub() {
       {
         "@type": "CollectionPage",
         "@id": `${canonical}#hub`,
-        name: "Krisala Developers Pune & PCMC Locations",
+        name: "Krisala Developers Pune, PCMC & Nagpur Locations",
         url: canonical,
         mainEntity: {
           "@type": "ItemList",
@@ -239,12 +239,12 @@ function buildLocationsHub() {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Krisala Developers Locations — 9 Growth Corridors Across Pune &amp; PCMC</title>
-  <meta name="description" content="Explore Krisala Developers projects by locality across Pune & PCMC: Tathawade, Hinjawadi, Punawale, Wakad, Ravet, Balewadi, Mamurdi, Hadapsar & Vadgaon-Lonavala.">
+  <title>Krisala Developers Locations — 10 Growth Corridors Across Pune, PCMC &amp; Nagpur</title>
+  <meta name="description" content="Explore Krisala Developers projects by locality across Pune, PCMC & Nagpur: Tathawade, Hinjawadi, Punawale, Wakad, Ravet, Balewadi, Mamurdi, Hadapsar, Vadgaon-Lonavala & Nagpur.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="${canonical}">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Krisala Developers Locations — Pune &amp; PCMC">
+  <meta property="og:title" content="Krisala Developers Locations — Pune, PCMC &amp; Nagpur">
   <meta property="og:url" content="${canonical}">
   <meta property="og:image" content="https://krisalatownships.com/assets/hero-township.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -258,12 +258,12 @@ function buildLocationsHub() {
   <header class="site-header scrolled">
     <div class="nav-inner">
       <a href="../index.html" class="brand-logo"><img src="/assets/krisala-logo.svg" onerror="this.onerror=null;this.src='../assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="40" style="object-fit:contain;"></a>
-      <nav><ul class="nav-links"><li><a href="../index.html">Home</a></li><li><a href="../projects/index.html">All 25 Projects</a></li></ul></nav>
+      <nav><ul class="nav-links"><li><a href="../index.html">Home</a></li><li><a href="../projects/index.html">All 26 Projects</a></li></ul></nav>
     </div>
   </header>
   <section class="dir-hero">
     <div class="container">
-      <p class="eyebrow">9 Strategic Pune &amp; PCMC Micro-Markets</p>
+      <p class="eyebrow">10 Strategic Pune, PCMC &amp; Nagpur Micro-Markets</p>
       <h1 class="section-title">Explore by <em>Location</em></h1>
       <p class="section-lead">Dedicated local SEO landing pages grouping every Krisala Developers landmark across Pune’s highest-growth corridors.</p>
     </div>
@@ -284,7 +284,7 @@ function buildLocationsHub() {
     </div>
   </main>
   <footer style="background:#11100e; color:#cfc6b8; padding:22px 16px; text-align:center; font-size:0.82rem; line-height:1.6; border-top:1px solid rgba(196,149,45,0.22);">
-    <p style="max-width:1040px; margin:0 auto;"><strong>Disclaimer:</strong> krisalatownships.com is an independent informational real estate showcase portal and is <em>not</em> the official website of Krisala Developers or Hiranandani Communities. All images, master layouts, floor plans, pricing, and availability are indicative artistic impressions subject to change. Verify all phase-wise MahaRERA details at <a href="https://maharera.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" style="color:#d4a74a;">maharera.mahaonline.gov.in</a>. <a href="/disclaimer/" style="color:#d4a74a; text-decoration:underline;">Read Full Disclaimer</a></p>
+    <p style="max-width:1040px; margin:0 auto;"><strong>Disclaimer:</strong> krisalatownships.com is an independent informational real estate showcase portal and is <em>not</em> the official website of Krisala Developers or Hiranandani Communities. All images, master layouts, floor plans, pricing, and availability are indicative artistic impressions subject to change. Verify all phase-wise MahaRERA details at <a href="https://maharera.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" style="color:#d4a74a;">maharera.mahaonline.gov.in</a>. <a href="/disclaimer/" style="color:#d4a74a; text-decoration:underline;">Disclaimer</a> &bull; <a href="/privacy-policy/" style="color:#d4a74a; text-decoration:underline;">Privacy</a> &bull; <a href="/terms/" style="color:#d4a74a; text-decoration:underline;">Terms</a> &bull; <a href="/contact/" style="color:#d4a74a; text-decoration:underline;">Contact</a></p>
   </footer>
 </body>
 </html>`;

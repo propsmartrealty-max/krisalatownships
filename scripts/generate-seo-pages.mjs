@@ -415,7 +415,7 @@ function buildProjectPage(p) {
       <nav aria-label="Primary Navigation">
         <ul class="nav-links">
           <li><a href="../../index.html">Home</a></li>
-          <li><a href="../index.html">All 25 Projects</a></li>
+          <li><a href="../index.html">All 26 Projects</a></li>
           <li><a href="feed.xml">Project Feed</a></li>
           <li><a href="entity.json">Entity JSON</a></li>
         </ul>
@@ -668,7 +668,7 @@ function buildProjectPage(p) {
         <span>&copy; 2027 Krisala Developers Pvt. Ltd. — Standalone Entity: ${esc(p.name)}</span>
         <span>
           <a href="../../index.html">Home</a> &bull;
-          <a href="../index.html">All 25 Projects</a> &bull;
+          <a href="../index.html">All 26 Projects</a> &bull;
           <a href="feed.xml">Project RSS</a> &bull;
           <a href="entity.json">Entity JSON</a> &bull;
           <a href="../../sitemap.xml">Sitemap</a>
@@ -723,7 +723,7 @@ function buildProjectPage(p) {
     lb.addEventListener('click', (e) => { if (e.target === lb) lb.close(); });
   </script>
   <footer style="background:#11100e; color:#cfc6b8; padding:22px 16px; text-align:center; font-size:0.82rem; line-height:1.6; border-top:1px solid rgba(196,149,45,0.22);">
-    <p style="max-width:1040px; margin:0 auto;"><strong>Disclaimer:</strong> krisalatownships.com is an independent informational real estate showcase portal and is <em>not</em> the official website of Krisala Developers or Hiranandani Communities. All images, master layouts, floor plans, pricing, and availability are indicative artistic impressions subject to change. Verify all phase-wise MahaRERA details at <a href="https://maharera.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" style="color:#d4a74a;">maharera.mahaonline.gov.in</a>. <a href="/disclaimer/" style="color:#d4a74a; text-decoration:underline;">Read Full Disclaimer</a></p>
+    <p style="max-width:1040px; margin:0 auto;"><strong>Disclaimer:</strong> krisalatownships.com is an independent informational real estate showcase portal and is <em>not</em> the official website of Krisala Developers or Hiranandani Communities. All images, master layouts, floor plans, pricing, and availability are indicative artistic impressions subject to change. Verify all phase-wise MahaRERA details at <a href="https://maharera.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" style="color:#d4a74a;">maharera.mahaonline.gov.in</a>. <a href="/disclaimer/" style="color:#d4a74a; text-decoration:underline;">Disclaimer</a> &bull; <a href="/privacy-policy/" style="color:#d4a74a; text-decoration:underline;">Privacy</a> &bull; <a href="/terms/" style="color:#d4a74a; text-decoration:underline;">Terms</a> &bull; <a href="/contact/" style="color:#d4a74a; text-decoration:underline;">Contact</a></p>
   </footer>
 </body>
 </html>`;
@@ -764,9 +764,9 @@ function buildDirectoryPage() {
       {
         "@type": "CollectionPage",
         "@id": `${SITE_URL}/projects/#collection`,
-        name: "All 25 Krisala Developers Projects — Showcase Directory",
+        name: "All 26 Krisala Developers Projects — Showcase Directory",
         url: `${SITE_URL}/projects/`,
-        description: "Complete showcase directory of all 25 individual Krisala Developers project entities across Pune & PCMC.",
+        description: "Complete showcase directory of all 25 individual Krisala Developers project entities across Pune, PCMC & Nagpur.",
         inLanguage: "en-IN",
         mainEntity: {
           "@type": "ItemList",
@@ -794,8 +794,8 @@ function buildDirectoryPage() {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>All 25 Krisala Developers Projects — Showcase Directory &amp; Google Feed Hub</title>
-  <meta name="description" content="Complete showcase directory of all 25 individual Krisala Developers project entities across Pune & PCMC — each with its own HTML5 page, RSS feed, and JSON-LD schema.">
+  <title>All 26 Krisala Developers Projects — Showcase Directory &amp; Google Feed Hub</title>
+  <meta name="description" content="Complete showcase directory of all 25 individual Krisala Developers project entities across Pune, PCMC & Nagpur — each with its own HTML5 page, RSS feed, and JSON-LD schema.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="geo.region" content="IN-MH">
   <meta name="geo.placename" content="Pune, Maharashtra">
@@ -805,11 +805,11 @@ function buildDirectoryPage() {
   <meta property="og:site_name" content="Krisala Developers Portfolio">
   <meta property="og:locale" content="en_IN">
   <meta property="og:url" content="${SITE_URL}/projects/">
-  <meta property="og:title" content="All 25 Krisala Developers Projects — Pune &amp; PCMC">
-  <meta property="og:description" content="Complete showcase directory of all 25 Krisala Developers project entities across Pune &amp; PCMC.">
+  <meta property="og:title" content="All 26 Krisala Developers Projects — Pune &amp; PCMC">
+  <meta property="og:description" content="Complete showcase directory of all 26 Krisala Developers project entities across Pune, PCMC &amp; Nagpur.">
   <meta property="og:image" content="https://krisalatownships.com/assets/hero-township.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="All 25 Krisala Developers Projects — Pune &amp; PCMC">
+  <meta name="twitter:title" content="All 26 Krisala Developers Projects — Pune &amp; PCMC">
   <meta name="twitter:image" content="https://krisalatownships.com/assets/hero-township.jpg">
   <link rel="icon" type="image/svg+xml" href="/assets/krisala-logo.svg">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -840,7 +840,7 @@ function buildDirectoryPage() {
     <div class="container">${groups}</div>
   </main>
   <footer style="background:#11100e; color:#cfc6b8; padding:22px 16px; text-align:center; font-size:0.82rem; line-height:1.6; border-top:1px solid rgba(196,149,45,0.22);">
-    <p style="max-width:1040px; margin:0 auto;"><strong>Disclaimer:</strong> krisalatownships.com is an independent informational real estate showcase portal and is <em>not</em> the official website of Krisala Developers or Hiranandani Communities. All images, master layouts, floor plans, pricing, and availability are indicative artistic impressions subject to change. Verify all phase-wise MahaRERA details at <a href="https://maharera.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" style="color:#d4a74a;">maharera.mahaonline.gov.in</a>. <a href="/disclaimer/" style="color:#d4a74a; text-decoration:underline;">Read Full Disclaimer</a></p>
+    <p style="max-width:1040px; margin:0 auto;"><strong>Disclaimer:</strong> krisalatownships.com is an independent informational real estate showcase portal and is <em>not</em> the official website of Krisala Developers or Hiranandani Communities. All images, master layouts, floor plans, pricing, and availability are indicative artistic impressions subject to change. Verify all phase-wise MahaRERA details at <a href="https://maharera.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" style="color:#d4a74a;">maharera.mahaonline.gov.in</a>. <a href="/disclaimer/" style="color:#d4a74a; text-decoration:underline;">Disclaimer</a> &bull; <a href="/privacy-policy/" style="color:#d4a74a; text-decoration:underline;">Privacy</a> &bull; <a href="/terms/" style="color:#d4a74a; text-decoration:underline;">Terms</a> &bull; <a href="/contact/" style="color:#d4a74a; text-decoration:underline;">Contact</a></p>
   </footer>
 </body>
 </html>`;
@@ -853,7 +853,7 @@ function buildJsonFeed() {
       title: "Krisala Developers — Complete Project Entities Feed",
       home_page_url: `${SITE_URL}/`,
       feed_url: `${SITE_URL}/projects-feed.json`,
-      description: "25 independent Google-indexable project entities by Krisala Developers across Pune & PCMC.",
+      description: "25 independent Google-indexable project entities by Krisala Developers across Pune, PCMC & Nagpur.",
       items: PROJECTS.map((p) => ({
         id: `${SITE_URL}/projects/${p.id}/`,
         url: `${SITE_URL}/projects/${p.id}/`,
@@ -925,7 +925,7 @@ function buildRssFeed() {
   <channel>
     <title>Krisala Developers — Complete Project Portfolio &amp; Editorial Feed</title>
     <link>${SITE_URL}/</link>
-    <description>Master feed indexing all 25 separate Krisala Developers project entities across Pune &amp; PCMC.</description>
+    <description>Master feed indexing all 25 separate Krisala Developers project entities across Pune, PCMC &amp; Nagpur.</description>
     <language>en-IN</language>
     <lastBuildDate>${PUB_UTC}</lastBuildDate>
     <atom:link href="${SITE_URL}/feed.xml" rel="self" type="application/rss+xml"/>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Property Inquiry | krisalatownships.com</title>
+  <meta name="description" content="Request indicative brochures, floor plans, cost sheets, or site-visit coordination for Krisala projects across Pune, PCMC & Nagpur.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://krisalatownships.com/contact/">
+  <link rel="icon" type="image/svg+xml" href="/assets/krisala-logo.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/project-page.css">
+</head>
+<body style="background:var(--travertine);">
+  <header class="site-header scrolled">
+    <div class="nav-inner">
+      <a href="../index.html" class="brand-logo"><img src="/assets/krisala-logo.svg" alt="Krisala Townships Portal" width="160" height="40" style="object-fit:contain;"></a>
+      <nav><ul class="nav-links"><li><a href="../index.html">Home</a></li><li><a href="../projects/index.html">All 26 Projects</a></li><li><a href="../locations/index.html">Locations</a></li><li><a href="../guides/index.html">Guides</a></li><li><a href="../disclaimer/index.html">Disclaimer</a></li></ul></nav>
+    </div>
+  </header>
+
+  <section class="dir-hero">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="../index.html">Home</a><span class="sep">/</span><span>Contact</span></nav>
+      <p class="eyebrow">Advisory &amp; Information Desk</p>
+      <h1 class="section-title">Get in <em>Touch</em></h1>
+      <p class="section-lead">Request indicative brochures, master layouts, or site-visit coordination across Pune, PCMC &amp; Nagpur projects.</p>
+    </div>
+  </section>
+
+  <main class="section section-light" style="padding-top:48px; padding-bottom:72px;">
+    <div class="container" style="max-width:760px;">
+      <p style="margin-bottom:24px; color:#4b433a; line-height:1.7;">Email: <a href="mailto:info@krisalatownships.com" style="color:var(--gold-dark); font-weight:600;">info@krisalatownships.com</a> &nbsp;|&nbsp; Independent informational showcase covering 26 projects across 10 corridors in Pune, PCMC &amp; Nagpur.</p>
+      <form id="contact-form" style="display:grid; gap:14px; background:#fff; padding:28px; border:1px solid #e6dfd5; border-radius:8px;">
+        <input type="text" name="name" placeholder="Full Name *" required style="padding:12px 14px; border:1px solid #d7cfc2; border-radius:4px; font:inherit;">
+        <input type="tel" name="phone" placeholder="Phone / WhatsApp Number *" required style="padding:12px 14px; border:1px solid #d7cfc2; border-radius:4px; font:inherit;">
+        <input type="email" name="email" placeholder="Email Address" style="padding:12px 14px; border:1px solid #d7cfc2; border-radius:4px; font:inherit;">
+        <input type="text" name="project" placeholder="Project / Location of Interest (e.g., Nagpur Golf Township, Aventis)" style="padding:12px 14px; border:1px solid #d7cfc2; border-radius:4px; font:inherit;">
+        <textarea name="message" rows="4" placeholder="Tell us your preferred configuration or timeline..." style="padding:12px 14px; border:1px solid #d7cfc2; border-radius:4px; font:inherit;"></textarea>
+        <button type="submit" class="btn btn-primary" style="justify-self:start;">Submit Inquiry</button>
+        <p id="contact-status" style="margin:0; font-size:0.9rem; color:#4b433a;"></p>
+      </form>
+      <script>
+        document.getElementById("contact-form").addEventListener("submit", async (e) => {
+          e.preventDefault();
+          const st = document.getElementById("contact-status");
+          const data = Object.fromEntries(new FormData(e.target).entries());
+          st.textContent = "Submitting...";
+          try {
+            const res = await fetch("/api/lead", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ ...data, source: "contact-page" }),
+            });
+            if (res.ok) {
+              st.textContent = "Thank you — your inquiry has been received.";
+              e.target.reset();
+            } else {
+              st.textContent = "Could not submit right now. Please email info@krisalatownships.com.";
+            }
+          } catch {
+            st.textContent = "Network error. Please email info@krisalatownships.com.";
+          }
+        });
+      </script>
+    </div>
+  </main>
+
+  <footer style="background:#11100e; color:#cfc6b8; padding:22px 16px; text-align:center; font-size:0.82rem; line-height:1.6; border-top:1px solid rgba(196,149,45,0.22);">
+    <p style="max-width:1040px; margin:0 auto;"><strong>Disclaimer:</strong> krisalatownships.com is an independent informational real estate showcase portal and is <em>not</em> the official website of Krisala Developers or Hiranandani Communities. Verify MahaRERA details at <a href="https://maharera.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" style="color:#d4a74a;">maharera.mahaonline.gov.in</a>. &nbsp;|&nbsp; <a href="/disclaimer/" style="color:#d4a74a; text-decoration:underline;">Disclaimer</a> &bull; <a href="/privacy-policy/" style="color:#d4a74a; text-decoration:underline;">Privacy</a> &bull; <a href="/terms/" style="color:#d4a74a; text-decoration:underline;">Terms</a> &bull; <a href="/contact/" style="color:#d4a74a; text-decoration:underline;">Contact</a></p>
+  </footer>
+</body>
+</html>

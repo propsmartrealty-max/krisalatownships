@@ -12,4 +12,4 @@
   Access-Control-Allow-Origin: *
 
 /
-  Link: <https://krisalatownships.com/.well-known/api-catalog>; rel="api-catalog", <https://krisalatownships.com/sitemap.xml>; rel="sitemap"; type="application/xml", <https://krisalatownships.com/feed.xml>; rel="alternate"; type="application/rss+xml", <https://krisalatownships.com/projects-feed.json>; rel="alternate"; type="application/feed+json"
+  Link: </.well-known/api-catalog>; rel="api-catalog", </openapi.json>; rel="service-desc"; type="application/vnd.oai.openapi+json", </projects/>; rel="service-doc"; type="text/html", </projects-feed.json>; rel="describedby"; type="application/feed+json", </sitemap.xml>; rel="sitemap"; type="application/xml", </feed.xml>; rel="alternate"; type="application/rss+xml"

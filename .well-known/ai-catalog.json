@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "provider": {
+    "name": "Krisala Developers Pvt. Ltd.",
+    "url": "https://krisalatownships.com/"
+  },
+  "serverCards": [
+    {
+      "name": "krisala-developers-portfolio-mcp",
+      "url": "https://krisalatownships.com/.well-known/mcp/server-card.json",
+      "protocol": "mcp",
+      "endpoint": "https://krisalatownships.com/mcp"
+    }
+  ],
+  "agentCards": [
+    {
+      "name": "Krisala Developers Portfolio Discovery",
+      "url": "https://krisalatownships.com/.well-known/agent-card.json",
+      "protocol": "a2a"
+    }
+  ],
+  "apiCatalog": "https://krisalatownships.com/.well-known/api-catalog",
+  "agentSkills": "https://krisalatownships.com/.well-known/agent-skills/index.json",
+  "llmsTxt": "https://krisalatownships.com/llms.txt",
+  "llmsFullTxt": "https://krisalatownships.com/llms-full.txt"
+}

@@ -11,11 +11,50 @@ export async function onRequest(context) {
   const wantsMarkdown =
     accept.includes("text/markdown") || url.searchParams.get("format") === "markdown";
 
+  const pathname = url.pathname;
+
+  // Live Search for Agents: GET /.well-known/search?q=<term>
+  if (pathname === "/.well-known/search" && request.method === "GET") {
+    const q = (url.searchParams.get("q") || "").trim().toLowerCase();
+    const feedRes = await env.ASSETS.fetch(new Request(new URL("/projects-feed.json", url.origin).toString()));
+    const feed = feedRes.ok ? await feedRes.json() : { items: [] };
+    const matches = (feed.items || []).filter((item) => {
+      if (!q || q === "about" || q === "all") return true;
+      const hay = `${item.title} ${item.summary} ${item.content_text} ${(item.tags || []).join(" ")}`.toLowerCase();
+      return hay.includes(q);
+    });
+    if (accept.includes("application/json") && !accept.includes("text/markdown")) {
+      return new Response(JSON.stringify({ query: q, count: matches.length, results: matches }, null, 2), {
+        status: 200,
+        headers: {
+          "Content-Type": "application/json; charset=utf-8",
+          "Access-Control-Allow-Origin": "*",
+          "Accept-Query": "text/plain, application/json",
+        },
+      });
+    }
+    const mdLines = [
+      `# Search results${q ? ` for "${q}"` : ""}`,
+      "",
+      matches.length
+        ? matches.map((m) => `- **[${m.title}](${m.url})** — ${m.summary}`).join("\n")
+        : "No matching projects found.",
+      "",
+    ];
+    return new Response(mdLines.join("\n"), {
+      status: 200,
+      headers: {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "Access-Control-Allow-Origin": "*",
+        "Accept-Query": "text/plain, application/json",
+        "Vary": "Accept",
+      },
+    });
+  }
+
   if (!wantsMarkdown || request.method !== "GET") {
     return next();
   }
-
-  const pathname = url.pathname;
 
   // Individual project page: /projects/<slug>/ or /projects/<slug>/index.html
   const projectMatch = pathname.match(/^\/projects\/([^/]+)\/?(?:index\.html)?$/);

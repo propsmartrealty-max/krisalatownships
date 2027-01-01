@@ -218,11 +218,15 @@ function buildProjectPage(p) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${esc(p.name)} — ${esc(p.corridor)}, Pune | Showcase, Floor Plans, Master Layout &amp; FAQs | Krisala Developers</title>
   <meta name="description" content="${esc(`${p.name} at ${p.location}. ${p.configs} (${bp.carpet}). ${p.tagline} Explore master layout, interactive CAD floor plans, gallery, artifacts, MahaRERA & FAQs.`)}">
-  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="geo.region" content="IN-MH">
+  <meta name="geo.placename" content="${esc(p.corridor)}, Pune">
   <link rel="canonical" href="${canonical}">
   <link rel="alternate" type="application/rss+xml" title="${esc(p.name)} Feed" href="feed.xml">
   <link rel="alternate" type="application/ld+json" title="${esc(p.name)} Entity Graph" href="entity.json">
   <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Krisala Developers Portfolio">
+  <meta property="og:locale" content="en_IN">
   <meta property="og:title" content="${esc(p.name)} — ${esc(p.corridor)}, Pune | Krisala Developers">
   <meta property="og:description" content="${esc(p.tagline)}">
   <meta property="og:url" content="${canonical}">
@@ -588,6 +592,37 @@ function buildDirectoryPage() {
     })
     .join("");
 
+  const dirJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": `${SITE_URL}/projects/#collection`,
+        name: "All 25 Krisala Developers Projects — Showcase Directory",
+        url: `${SITE_URL}/projects/`,
+        description: "Complete showcase directory of all 25 individual Krisala Developers project entities across Pune & PCMC.",
+        inLanguage: "en-IN",
+        mainEntity: {
+          "@type": "ItemList",
+          numberOfItems: PROJECTS.length,
+          itemListElement: PROJECTS.map((p, i) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            name: p.name,
+            url: `${SITE_URL}/projects/${p.id}/`,
+          })),
+        },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+          { "@type": "ListItem", position: 2, name: "Projects", item: `${SITE_URL}/projects/` },
+        ],
+      },
+    ],
+  };
+
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -595,12 +630,26 @@ function buildDirectoryPage() {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>All 25 Krisala Developers Projects — Showcase Directory &amp; Google Feed Hub</title>
   <meta name="description" content="Complete showcase directory of all 25 individual Krisala Developers project entities across Pune & PCMC — each with its own HTML5 page, RSS feed, and JSON-LD schema.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="geo.region" content="IN-MH">
+  <meta name="geo.placename" content="Pune, Maharashtra">
   <link rel="canonical" href="${SITE_URL}/projects/">
   <link rel="alternate" type="application/feed+json" title="Krisala Projects JSON Feed" href="../projects-feed.json">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Krisala Developers Portfolio">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:url" content="${SITE_URL}/projects/">
+  <meta property="og:title" content="All 25 Krisala Developers Projects — Pune &amp; PCMC">
+  <meta property="og:description" content="Complete showcase directory of all 25 Krisala Developers project entities across Pune &amp; PCMC.">
+  <meta property="og:image" content="https://krisala.com/about-image.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="All 25 Krisala Developers Projects — Pune &amp; PCMC">
+  <meta name="twitter:image" content="https://krisala.com/about-image.webp">
   <link rel="icon" type="image/svg+xml" href="https://krisala.com/icon.svg?43c79a3c4fe2c209">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/styles.css">
   <link rel="stylesheet" href="../css/project-page.css">
+  <script type="application/ld+json">${JSON.stringify(dirJsonLd)}</script>
 </head>
 <body style="background:var(--travertine);">
   <header class="site-header scrolled">

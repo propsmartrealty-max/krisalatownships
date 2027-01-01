@@ -7,6 +7,27 @@
       "name": "Krisala Shakai",
       "description": "Harmonious commercial architecture serving Tathawade’s thriving families. Inspired by the Japanese ethos of community (‘shakai’), this high-visibility commercial landmark in Tathawade achieved complete sell-out absorption.",
       "url": "https://krisalatownships.com/projects/krisala-shakai/",
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/krisala-shakai/#webpage"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "name": "Project ID",
+          "value": "krisala-shakai"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "MahaRERA / Regulatory",
+          "value": "MahaRERA Registered"
+        }
+      ],
+      "subjectOf": {
+        "@type": "DataFeed",
+        "name": "Krisala Shakai Entity Feed",
+        "url": "https://krisalatownships.com/projects/krisala-shakai/feed.xml",
+        "encodingFormat": "application/rss+xml"
+      },
       "sameAs": [
         "https://krisala.com/projects/krisala-shakai/"
       ],
@@ -88,6 +109,11 @@
       "additionalProperty": [
         {
           "@type": "PropertyValue",
+          "name": "Category",
+          "value": "Commercial"
+        },
+        {
+          "@type": "PropertyValue",
           "name": "Status",
           "value": "Sold Out"
         },
@@ -109,6 +135,7 @@
       ],
       "brand": {
         "@type": "Organization",
+        "@id": "https://krisalatownships.com/#organization",
         "name": "Krisala Developers",
         "url": "https://krisala.com/",
         "telephone": "+91-91721-74141",
@@ -116,7 +143,43 @@
       }
     },
     {
+      "@type": "WebPage",
+      "@id": "https://krisalatownships.com/projects/krisala-shakai/#webpage",
+      "url": "https://krisalatownships.com/projects/krisala-shakai/",
+      "name": "Krisala Shakai (Tathawade, Pune)",
+      "description": "Harmonious commercial architecture serving Tathawade’s thriving families.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://krisalatownships.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://krisalatownships.com/projects/krisala-shakai/#project"
+      },
+      "about": {
+        "@id": "https://krisalatownships.com/projects/krisala-shakai/#project"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://krisala.com/uploads/projects/krisala-shakai/featured-600x600/1798635268751-shakai-600x600.webp"
+      },
+      "breadcrumb": {
+        "@id": "https://krisalatownships.com/projects/krisala-shakai/#breadcrumb"
+      }
+    },
+    {
+      "@type": "RealEstateListing",
+      "@id": "https://krisalatownships.com/projects/krisala-shakai/#listing",
+      "name": "Krisala Shakai — Sold Out Project in Tathawade, Pune",
+      "description": "Retail & Boutique Commercial | 350 – 2,800 Sq. Ft. | MahaRERA Registered",
+      "url": "https://krisalatownships.com/projects/krisala-shakai/",
+      "datePosted": "2027-01-01",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/krisala-shakai/#project"
+      }
+    },
+    {
       "@type": "BreadcrumbList",
+      "@id": "https://krisalatownships.com/projects/krisala-shakai/#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -141,7 +204,7 @@
     {
       "@type": "Article",
       "@id": "https://krisalatownships.com/projects/krisala-shakai/#article",
-      "headline": "Krisala Shakai (Tathawade, Pune) — Complete Project Dossier, Floor Plans, Master Layout & Guide",
+      "headline": "Krisala Shakai (Tathawade, Pune) — Floor Plans, Master Layout & Guide",
       "description": "Harmonious commercial architecture serving Tathawade’s thriving families.",
       "image": "https://krisala.com/uploads/projects/krisala-shakai/featured-600x600/1798635268751-shakai-600x600.webp",
       "datePublished": "2027-01-01",
@@ -158,10 +221,19 @@
           "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
-      "mainEntityOfPage": "https://krisalatownships.com/projects/krisala-shakai/"
+      "about": {
+        "@id": "https://krisalatownships.com/projects/krisala-shakai/#project"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/krisala-shakai/#webpage"
+      }
     },
     {
       "@type": "FAQPage",
+      "@id": "https://krisalatownships.com/projects/krisala-shakai/#faq",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/krisala-shakai/#project"
+      },
       "mainEntity": [
         {
           "@type": "Question",

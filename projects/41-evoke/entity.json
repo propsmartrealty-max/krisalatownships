@@ -7,6 +7,27 @@
       "name": "41 Evoke",
       "description": "Offices, shops, showrooms & elevated residences at Mukai Chowk. Delivered mixed-use landmark combining high-visibility retail, modern workspaces, and family homes at Ravet’s prized junction.",
       "url": "https://krisalatownships.com/projects/41-evoke/",
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/41-evoke/#webpage"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "name": "Project ID",
+          "value": "41-evoke"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "MahaRERA / Regulatory",
+          "value": "Delivered Community"
+        }
+      ],
+      "subjectOf": {
+        "@type": "DataFeed",
+        "name": "41 Evoke Entity Feed",
+        "url": "https://krisalatownships.com/projects/41-evoke/feed.xml",
+        "encodingFormat": "application/rss+xml"
+      },
       "sameAs": [
         "https://krisala.com/"
       ],
@@ -88,6 +109,11 @@
       "additionalProperty": [
         {
           "@type": "PropertyValue",
+          "name": "Category",
+          "value": "Commercial"
+        },
+        {
+          "@type": "PropertyValue",
           "name": "Status",
           "value": "Completed"
         },
@@ -109,6 +135,7 @@
       ],
       "brand": {
         "@type": "Organization",
+        "@id": "https://krisalatownships.com/#organization",
         "name": "Krisala Developers",
         "url": "https://krisala.com/",
         "telephone": "+91-91721-74141",
@@ -116,7 +143,43 @@
       }
     },
     {
+      "@type": "WebPage",
+      "@id": "https://krisalatownships.com/projects/41-evoke/#webpage",
+      "url": "https://krisalatownships.com/projects/41-evoke/",
+      "name": "41 Evoke (Ravet, Pune)",
+      "description": "Offices, shops, showrooms & elevated residences at Mukai Chowk.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://krisalatownships.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://krisalatownships.com/projects/41-evoke/#project"
+      },
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-evoke/#project"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://krisalatownships.com/assets/commercial-commune.jpg"
+      },
+      "breadcrumb": {
+        "@id": "https://krisalatownships.com/projects/41-evoke/#breadcrumb"
+      }
+    },
+    {
+      "@type": "RealEstateListing",
+      "@id": "https://krisalatownships.com/projects/41-evoke/#listing",
+      "name": "41 Evoke — Completed Project in Ravet, Pune",
+      "description": "Offices, Shops, Showrooms & Homes | 720 – 1,040 Sq. Ft. | Delivered Community",
+      "url": "https://krisalatownships.com/projects/41-evoke/",
+      "datePosted": "2027-01-01",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-evoke/#project"
+      }
+    },
+    {
       "@type": "BreadcrumbList",
+      "@id": "https://krisalatownships.com/projects/41-evoke/#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -141,7 +204,7 @@
     {
       "@type": "Article",
       "@id": "https://krisalatownships.com/projects/41-evoke/#article",
-      "headline": "41 Evoke (Ravet, Pune) — Complete Project Dossier, Floor Plans, Master Layout & Guide",
+      "headline": "41 Evoke (Ravet, Pune) — Floor Plans, Master Layout & Guide",
       "description": "Offices, shops, showrooms & elevated residences at Mukai Chowk.",
       "image": "https://krisalatownships.com/assets/commercial-commune.jpg",
       "datePublished": "2027-01-01",
@@ -158,10 +221,19 @@
           "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
-      "mainEntityOfPage": "https://krisalatownships.com/projects/41-evoke/"
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-evoke/#project"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/41-evoke/#webpage"
+      }
     },
     {
       "@type": "FAQPage",
+      "@id": "https://krisalatownships.com/projects/41-evoke/#faq",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-evoke/#project"
+      },
       "mainEntity": [
         {
           "@type": "Question",

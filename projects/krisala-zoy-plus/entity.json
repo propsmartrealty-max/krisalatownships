@@ -7,6 +7,27 @@
       "name": "Krisala ZOY⁺",
       "description": "Smart metropolitan living right in front of Padmabhushan Chowk Metro Station. Located in Hinjawadi Phase 1 directly opposite Padmabhushan Chowk Metro Station and steps from Xion Mall (and beside Grand Highstreet Mall experience center), Krisala ZOY⁺ is registered under MahaRERA PR1260002500133.",
       "url": "https://krisalatownships.com/projects/krisala-zoy-plus/",
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/krisala-zoy-plus/#webpage"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "name": "Project ID",
+          "value": "krisala-zoy-plus"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "MahaRERA / Regulatory",
+          "value": "MahaRERA: PR1260002500133"
+        }
+      ],
+      "subjectOf": {
+        "@type": "DataFeed",
+        "name": "Krisala ZOY⁺ Entity Feed",
+        "url": "https://krisalatownships.com/projects/krisala-zoy-plus/feed.xml",
+        "encodingFormat": "application/rss+xml"
+      },
       "sameAs": [
         "https://krisala.com/projects/krisala-zoy/"
       ],
@@ -88,6 +109,11 @@
       "additionalProperty": [
         {
           "@type": "PropertyValue",
+          "name": "Category",
+          "value": "Residential"
+        },
+        {
+          "@type": "PropertyValue",
           "name": "Status",
           "value": "Ongoing"
         },
@@ -109,6 +135,7 @@
       ],
       "brand": {
         "@type": "Organization",
+        "@id": "https://krisalatownships.com/#organization",
         "name": "Krisala Developers",
         "url": "https://krisala.com/",
         "telephone": "+91-91721-74141",
@@ -116,7 +143,43 @@
       }
     },
     {
+      "@type": "WebPage",
+      "@id": "https://krisalatownships.com/projects/krisala-zoy-plus/#webpage",
+      "url": "https://krisalatownships.com/projects/krisala-zoy-plus/",
+      "name": "Krisala ZOY⁺ (Hinjawadi, Pune)",
+      "description": "Smart metropolitan living right in front of Padmabhushan Chowk Metro Station.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://krisalatownships.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://krisalatownships.com/projects/krisala-zoy-plus/#project"
+      },
+      "about": {
+        "@id": "https://krisalatownships.com/projects/krisala-zoy-plus/#project"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://krisala.com/uploads/projects/krisala-zoy/featured-600x600/1798527796396-hero-banner-zoy-03.webp"
+      },
+      "breadcrumb": {
+        "@id": "https://krisalatownships.com/projects/krisala-zoy-plus/#breadcrumb"
+      }
+    },
+    {
+      "@type": "RealEstateListing",
+      "@id": "https://krisalatownships.com/projects/krisala-zoy-plus/#listing",
+      "name": "Krisala ZOY⁺ — Ongoing Project in Hinjawadi, Pune",
+      "description": "2 & 3 Bed Configurations | 740 – 1,120 Sq. Ft. | MahaRERA: PR1260002500133",
+      "url": "https://krisalatownships.com/projects/krisala-zoy-plus/",
+      "datePosted": "2027-01-01",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/krisala-zoy-plus/#project"
+      }
+    },
+    {
       "@type": "BreadcrumbList",
+      "@id": "https://krisalatownships.com/projects/krisala-zoy-plus/#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -141,7 +204,7 @@
     {
       "@type": "Article",
       "@id": "https://krisalatownships.com/projects/krisala-zoy-plus/#article",
-      "headline": "Krisala ZOY⁺ (Hinjawadi, Pune) — Complete Project Dossier, Floor Plans, Master Layout & Guide",
+      "headline": "Krisala ZOY⁺ (Hinjawadi, Pune) — Floor Plans, Master Layout & Guide",
       "description": "Smart metropolitan living right in front of Padmabhushan Chowk Metro Station.",
       "image": "https://krisala.com/uploads/projects/krisala-zoy/featured-600x600/1798527796396-hero-banner-zoy-03.webp",
       "datePublished": "2027-01-01",
@@ -158,10 +221,19 @@
           "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
-      "mainEntityOfPage": "https://krisalatownships.com/projects/krisala-zoy-plus/"
+      "about": {
+        "@id": "https://krisalatownships.com/projects/krisala-zoy-plus/#project"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/krisala-zoy-plus/#webpage"
+      }
     },
     {
       "@type": "FAQPage",
+      "@id": "https://krisalatownships.com/projects/krisala-zoy-plus/#faq",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/krisala-zoy-plus/#project"
+      },
       "mainEntity": [
         {
           "@type": "Question",

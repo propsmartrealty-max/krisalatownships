@@ -7,6 +7,27 @@
       "name": "41 Luxovert",
       "description": "A celebrated Krisala Classics luxury address in Tathawade — fully sold out. Flagship luxury residential enclave under Krisala Classics in Tathawade, featuring spacious 2, 3 & 4 BHK smart-automated residences and acclaimed bird’s-eye landscaped elevation.",
       "url": "https://krisalatownships.com/projects/41-luxovert/",
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/41-luxovert/#webpage"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "name": "Project ID",
+          "value": "41-luxovert"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "MahaRERA / Regulatory",
+          "value": "MahaRERA: P52100055641"
+        }
+      ],
+      "subjectOf": {
+        "@type": "DataFeed",
+        "name": "41 Luxovert Entity Feed",
+        "url": "https://krisalatownships.com/projects/41-luxovert/feed.xml",
+        "encodingFormat": "application/rss+xml"
+      },
       "sameAs": [
         "https://krisala.com/projects/41-luxovert-tathawade/"
       ],
@@ -88,6 +109,11 @@
       "additionalProperty": [
         {
           "@type": "PropertyValue",
+          "name": "Category",
+          "value": "Residential"
+        },
+        {
+          "@type": "PropertyValue",
           "name": "Status",
           "value": "Sold Out"
         },
@@ -109,6 +135,7 @@
       ],
       "brand": {
         "@type": "Organization",
+        "@id": "https://krisalatownships.com/#organization",
         "name": "Krisala Developers",
         "url": "https://krisala.com/",
         "telephone": "+91-91721-74141",
@@ -116,7 +143,43 @@
       }
     },
     {
+      "@type": "WebPage",
+      "@id": "https://krisalatownships.com/projects/41-luxovert/#webpage",
+      "url": "https://krisalatownships.com/projects/41-luxovert/",
+      "name": "41 Luxovert (Tathawade, Pune)",
+      "description": "A celebrated Krisala Classics luxury address in Tathawade — fully sold out.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://krisalatownships.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://krisalatownships.com/projects/41-luxovert/#project"
+      },
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-luxovert/#project"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://krisala.com/uploads/projects/41-luxovert-tathawade/featured-600x600/1798526641088-hero-banner-41-luxovert-03.webp"
+      },
+      "breadcrumb": {
+        "@id": "https://krisalatownships.com/projects/41-luxovert/#breadcrumb"
+      }
+    },
+    {
+      "@type": "RealEstateListing",
+      "@id": "https://krisalatownships.com/projects/41-luxovert/#listing",
+      "name": "41 Luxovert — Sold Out Project in Tathawade, Pune",
+      "description": "2, 3 & 4 BHK Luxury Homes | 817 – 1,520+ Sq. Ft. | MahaRERA: P52100055641",
+      "url": "https://krisalatownships.com/projects/41-luxovert/",
+      "datePosted": "2027-01-01",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-luxovert/#project"
+      }
+    },
+    {
       "@type": "BreadcrumbList",
+      "@id": "https://krisalatownships.com/projects/41-luxovert/#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -141,7 +204,7 @@
     {
       "@type": "Article",
       "@id": "https://krisalatownships.com/projects/41-luxovert/#article",
-      "headline": "41 Luxovert (Tathawade, Pune) — Complete Project Dossier, Floor Plans, Master Layout & Guide",
+      "headline": "41 Luxovert (Tathawade, Pune) — Floor Plans, Master Layout & Guide",
       "description": "A celebrated Krisala Classics luxury address in Tathawade — fully sold out.",
       "image": "https://krisala.com/uploads/projects/41-luxovert-tathawade/featured-600x600/1798526641088-hero-banner-41-luxovert-03.webp",
       "datePublished": "2027-01-01",
@@ -158,10 +221,19 @@
           "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
-      "mainEntityOfPage": "https://krisalatownships.com/projects/41-luxovert/"
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-luxovert/#project"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/41-luxovert/#webpage"
+      }
     },
     {
       "@type": "FAQPage",
+      "@id": "https://krisalatownships.com/projects/41-luxovert/#faq",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-luxovert/#project"
+      },
       "mainEntity": [
         {
           "@type": "Question",

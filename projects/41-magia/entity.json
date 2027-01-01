@@ -7,6 +7,27 @@
       "name": "41 Magia",
       "description": "1 & 2 Bed Residences framed by Mamurdi’s breezy green outskirts. Intimate delivered community in Sai Nagar, Mamurdi offering serene 1 & 2 bed residences minutes from the Mumbai–Pune Expressway and MCA Stadium.",
       "url": "https://krisalatownships.com/projects/41-magia/",
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/41-magia/#webpage"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "name": "Project ID",
+          "value": "41-magia"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "MahaRERA / Regulatory",
+          "value": "Delivered Community"
+        }
+      ],
+      "subjectOf": {
+        "@type": "DataFeed",
+        "name": "41 Magia Entity Feed",
+        "url": "https://krisalatownships.com/projects/41-magia/feed.xml",
+        "encodingFormat": "application/rss+xml"
+      },
       "sameAs": [
         "https://krisala.com/"
       ],
@@ -88,6 +109,11 @@
       "additionalProperty": [
         {
           "@type": "PropertyValue",
+          "name": "Category",
+          "value": "Residential"
+        },
+        {
+          "@type": "PropertyValue",
           "name": "Status",
           "value": "Completed"
         },
@@ -109,6 +135,7 @@
       ],
       "brand": {
         "@type": "Organization",
+        "@id": "https://krisalatownships.com/#organization",
         "name": "Krisala Developers",
         "url": "https://krisala.com/",
         "telephone": "+91-91721-74141",
@@ -116,7 +143,43 @@
       }
     },
     {
+      "@type": "WebPage",
+      "@id": "https://krisalatownships.com/projects/41-magia/#webpage",
+      "url": "https://krisalatownships.com/projects/41-magia/",
+      "name": "41 Magia (Mamurdi, Pune)",
+      "description": "1 & 2 Bed Residences framed by Mamurdi’s breezy green outskirts.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://krisalatownships.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://krisalatownships.com/projects/41-magia/#project"
+      },
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-magia/#project"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://krisalatownships.com/assets/land-of-dreams.jpg"
+      },
+      "breadcrumb": {
+        "@id": "https://krisalatownships.com/projects/41-magia/#breadcrumb"
+      }
+    },
+    {
+      "@type": "RealEstateListing",
+      "@id": "https://krisalatownships.com/projects/41-magia/#listing",
+      "name": "41 Magia — Completed Project in Mamurdi, Pune",
+      "description": "1 & 2 Bed Residences | 680 – 1,450 Sq. Ft. | Delivered Community",
+      "url": "https://krisalatownships.com/projects/41-magia/",
+      "datePosted": "2027-01-01",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-magia/#project"
+      }
+    },
+    {
       "@type": "BreadcrumbList",
+      "@id": "https://krisalatownships.com/projects/41-magia/#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -141,7 +204,7 @@
     {
       "@type": "Article",
       "@id": "https://krisalatownships.com/projects/41-magia/#article",
-      "headline": "41 Magia (Mamurdi, Pune) — Complete Project Dossier, Floor Plans, Master Layout & Guide",
+      "headline": "41 Magia (Mamurdi, Pune) — Floor Plans, Master Layout & Guide",
       "description": "1 & 2 Bed Residences framed by Mamurdi’s breezy green outskirts.",
       "image": "https://krisalatownships.com/assets/land-of-dreams.jpg",
       "datePublished": "2027-01-01",
@@ -158,10 +221,19 @@
           "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
-      "mainEntityOfPage": "https://krisalatownships.com/projects/41-magia/"
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-magia/#project"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/41-magia/#webpage"
+      }
     },
     {
       "@type": "FAQPage",
+      "@id": "https://krisalatownships.com/projects/41-magia/#faq",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-magia/#project"
+      },
       "mainEntity": [
         {
           "@type": "Question",

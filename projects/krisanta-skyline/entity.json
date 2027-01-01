@@ -7,6 +7,27 @@
       "name": "Krisanta Skyline",
       "description": "1 & 2 Bed Residences designed for bright, optimistic urban living. Delivered residential development offering well-proportioned 1 & 2 bed residences with open outlooks and convenient Pune West connectivity.",
       "url": "https://krisalatownships.com/projects/krisanta-skyline/",
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/krisanta-skyline/#webpage"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "name": "Project ID",
+          "value": "krisanta-skyline"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "MahaRERA / Regulatory",
+          "value": "Delivered Community"
+        }
+      ],
+      "subjectOf": {
+        "@type": "DataFeed",
+        "name": "Krisanta Skyline Entity Feed",
+        "url": "https://krisalatownships.com/projects/krisanta-skyline/feed.xml",
+        "encodingFormat": "application/rss+xml"
+      },
       "sameAs": [
         "https://krisala.com/"
       ],
@@ -88,6 +109,11 @@
       "additionalProperty": [
         {
           "@type": "PropertyValue",
+          "name": "Category",
+          "value": "Residential"
+        },
+        {
+          "@type": "PropertyValue",
           "name": "Status",
           "value": "Completed"
         },
@@ -109,6 +135,7 @@
       ],
       "brand": {
         "@type": "Organization",
+        "@id": "https://krisalatownships.com/#organization",
         "name": "Krisala Developers",
         "url": "https://krisala.com/",
         "telephone": "+91-91721-74141",
@@ -116,7 +143,43 @@
       }
     },
     {
+      "@type": "WebPage",
+      "@id": "https://krisalatownships.com/projects/krisanta-skyline/#webpage",
+      "url": "https://krisalatownships.com/projects/krisanta-skyline/",
+      "name": "Krisanta Skyline (Punawale, Pune)",
+      "description": "1 & 2 Bed Residences designed for bright, optimistic urban living.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://krisalatownships.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://krisalatownships.com/projects/krisanta-skyline/#project"
+      },
+      "about": {
+        "@id": "https://krisalatownships.com/projects/krisanta-skyline/#project"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://krisalatownships.com/assets/sky-balcony.jpg"
+      },
+      "breadcrumb": {
+        "@id": "https://krisalatownships.com/projects/krisanta-skyline/#breadcrumb"
+      }
+    },
+    {
+      "@type": "RealEstateListing",
+      "@id": "https://krisalatownships.com/projects/krisanta-skyline/#listing",
+      "name": "Krisanta Skyline — Completed Project in Punawale, Pune",
+      "description": "1 & 2 Bed Residences | 680 – 1,450 Sq. Ft. | Delivered Community",
+      "url": "https://krisalatownships.com/projects/krisanta-skyline/",
+      "datePosted": "2027-01-01",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/krisanta-skyline/#project"
+      }
+    },
+    {
       "@type": "BreadcrumbList",
+      "@id": "https://krisalatownships.com/projects/krisanta-skyline/#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -141,7 +204,7 @@
     {
       "@type": "Article",
       "@id": "https://krisalatownships.com/projects/krisanta-skyline/#article",
-      "headline": "Krisanta Skyline (Punawale, Pune) — Complete Project Dossier, Floor Plans, Master Layout & Guide",
+      "headline": "Krisanta Skyline (Punawale, Pune) — Floor Plans, Master Layout & Guide",
       "description": "1 & 2 Bed Residences designed for bright, optimistic urban living.",
       "image": "https://krisalatownships.com/assets/sky-balcony.jpg",
       "datePublished": "2027-01-01",
@@ -158,10 +221,19 @@
           "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
-      "mainEntityOfPage": "https://krisalatownships.com/projects/krisanta-skyline/"
+      "about": {
+        "@id": "https://krisalatownships.com/projects/krisanta-skyline/#project"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/krisanta-skyline/#webpage"
+      }
     },
     {
       "@type": "FAQPage",
+      "@id": "https://krisalatownships.com/projects/krisanta-skyline/#faq",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/krisanta-skyline/#project"
+      },
       "mainEntity": [
         {
           "@type": "Question",

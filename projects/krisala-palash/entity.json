@@ -7,6 +7,27 @@
       "name": "Krisala Palash",
       "description": "An enduring early chapter in Krisala’s legacy of homeowner trust. Delivered residential development reflecting Krisala Developers’ founding ethos of integrity, transparent dealings, and lasting build quality.",
       "url": "https://krisalatownships.com/projects/krisala-palash/",
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/krisala-palash/#webpage"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "name": "Project ID",
+          "value": "krisala-palash"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "MahaRERA / Regulatory",
+          "value": "Delivered Community"
+        }
+      ],
+      "subjectOf": {
+        "@type": "DataFeed",
+        "name": "Krisala Palash Entity Feed",
+        "url": "https://krisalatownships.com/projects/krisala-palash/feed.xml",
+        "encodingFormat": "application/rss+xml"
+      },
       "sameAs": [
         "https://krisala.com/"
       ],
@@ -88,6 +109,11 @@
       "additionalProperty": [
         {
           "@type": "PropertyValue",
+          "name": "Category",
+          "value": "Residential"
+        },
+        {
+          "@type": "PropertyValue",
           "name": "Status",
           "value": "Completed"
         },
@@ -109,6 +135,7 @@
       ],
       "brand": {
         "@type": "Organization",
+        "@id": "https://krisalatownships.com/#organization",
         "name": "Krisala Developers",
         "url": "https://krisala.com/",
         "telephone": "+91-91721-74141",
@@ -116,7 +143,43 @@
       }
     },
     {
+      "@type": "WebPage",
+      "@id": "https://krisalatownships.com/projects/krisala-palash/#webpage",
+      "url": "https://krisalatownships.com/projects/krisala-palash/",
+      "name": "Krisala Palash (Tathawade, Pune)",
+      "description": "An enduring early chapter in Krisala’s legacy of homeowner trust.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://krisalatownships.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://krisalatownships.com/projects/krisala-palash/#project"
+      },
+      "about": {
+        "@id": "https://krisalatownships.com/projects/krisala-palash/#project"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://krisalatownships.com/assets/aventis-luxovert.jpg"
+      },
+      "breadcrumb": {
+        "@id": "https://krisalatownships.com/projects/krisala-palash/#breadcrumb"
+      }
+    },
+    {
+      "@type": "RealEstateListing",
+      "@id": "https://krisalatownships.com/projects/krisala-palash/#listing",
+      "name": "Krisala Palash — Completed Project in Tathawade, Pune",
+      "description": "Family Residences | 680 – 1,450 Sq. Ft. | Delivered Community",
+      "url": "https://krisalatownships.com/projects/krisala-palash/",
+      "datePosted": "2027-01-01",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/krisala-palash/#project"
+      }
+    },
+    {
       "@type": "BreadcrumbList",
+      "@id": "https://krisalatownships.com/projects/krisala-palash/#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -141,7 +204,7 @@
     {
       "@type": "Article",
       "@id": "https://krisalatownships.com/projects/krisala-palash/#article",
-      "headline": "Krisala Palash (Tathawade, Pune) — Complete Project Dossier, Floor Plans, Master Layout & Guide",
+      "headline": "Krisala Palash (Tathawade, Pune) — Floor Plans, Master Layout & Guide",
       "description": "An enduring early chapter in Krisala’s legacy of homeowner trust.",
       "image": "https://krisalatownships.com/assets/aventis-luxovert.jpg",
       "datePublished": "2027-01-01",
@@ -158,10 +221,19 @@
           "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
-      "mainEntityOfPage": "https://krisalatownships.com/projects/krisala-palash/"
+      "about": {
+        "@id": "https://krisalatownships.com/projects/krisala-palash/#project"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/krisala-palash/#webpage"
+      }
     },
     {
       "@type": "FAQPage",
+      "@id": "https://krisalatownships.com/projects/krisala-palash/#faq",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/krisala-palash/#project"
+      },
       "mainEntity": [
         {
           "@type": "Question",

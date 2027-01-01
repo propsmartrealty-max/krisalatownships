@@ -7,6 +7,27 @@
       "name": "41 CityHub",
       "description": "Prime business destination in eastern Pune. Delivered commercial landmark along Hadapsar’s high-traffic corridor, serving flagship retail brands and boutique corporate offices.",
       "url": "https://krisalatownships.com/projects/41-cityhub/",
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/41-cityhub/#webpage"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "name": "Project ID",
+          "value": "41-cityhub"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "MahaRERA / Regulatory",
+          "value": "Delivered Community"
+        }
+      ],
+      "subjectOf": {
+        "@type": "DataFeed",
+        "name": "41 CityHub Entity Feed",
+        "url": "https://krisalatownships.com/projects/41-cityhub/feed.xml",
+        "encodingFormat": "application/rss+xml"
+      },
       "sameAs": [
         "https://krisala.com/"
       ],
@@ -88,6 +109,11 @@
       "additionalProperty": [
         {
           "@type": "PropertyValue",
+          "name": "Category",
+          "value": "Commercial"
+        },
+        {
+          "@type": "PropertyValue",
           "name": "Status",
           "value": "Completed"
         },
@@ -109,6 +135,7 @@
       ],
       "brand": {
         "@type": "Organization",
+        "@id": "https://krisalatownships.com/#organization",
         "name": "Krisala Developers",
         "url": "https://krisala.com/",
         "telephone": "+91-91721-74141",
@@ -116,7 +143,43 @@
       }
     },
     {
+      "@type": "WebPage",
+      "@id": "https://krisalatownships.com/projects/41-cityhub/#webpage",
+      "url": "https://krisalatownships.com/projects/41-cityhub/",
+      "name": "41 CityHub (Hadapsar, Pune)",
+      "description": "Prime business destination in eastern Pune.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://krisalatownships.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://krisalatownships.com/projects/41-cityhub/#project"
+      },
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-cityhub/#project"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://krisalatownships.com/assets/commercial-commune.jpg"
+      },
+      "breadcrumb": {
+        "@id": "https://krisalatownships.com/projects/41-cityhub/#breadcrumb"
+      }
+    },
+    {
+      "@type": "RealEstateListing",
+      "@id": "https://krisalatownships.com/projects/41-cityhub/#listing",
+      "name": "41 CityHub — Completed Project in Hadapsar, Pune",
+      "description": "Retail & Commercial Offices | 350 – 2,800 Sq. Ft. | Delivered Community",
+      "url": "https://krisalatownships.com/projects/41-cityhub/",
+      "datePosted": "2027-01-01",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-cityhub/#project"
+      }
+    },
+    {
       "@type": "BreadcrumbList",
+      "@id": "https://krisalatownships.com/projects/41-cityhub/#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -141,7 +204,7 @@
     {
       "@type": "Article",
       "@id": "https://krisalatownships.com/projects/41-cityhub/#article",
-      "headline": "41 CityHub (Hadapsar, Pune) — Complete Project Dossier, Floor Plans, Master Layout & Guide",
+      "headline": "41 CityHub (Hadapsar, Pune) — Floor Plans, Master Layout & Guide",
       "description": "Prime business destination in eastern Pune.",
       "image": "https://krisalatownships.com/assets/commercial-commune.jpg",
       "datePublished": "2027-01-01",
@@ -158,10 +221,19 @@
           "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
-      "mainEntityOfPage": "https://krisalatownships.com/projects/41-cityhub/"
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-cityhub/#project"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/41-cityhub/#webpage"
+      }
     },
     {
       "@type": "FAQPage",
+      "@id": "https://krisalatownships.com/projects/41-cityhub/#faq",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-cityhub/#project"
+      },
       "mainEntity": [
         {
           "@type": "Question",

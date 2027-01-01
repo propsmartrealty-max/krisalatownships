@@ -7,6 +7,27 @@
       "name": "41 Commune Hinjawadi",
       "description": "Where studio living, co-working, and high-street retail converge in Phase 2. Surrounded by Fortune 500 tech campuses in Hinjawadi Phase 2, 41 Commune Hinjawadi delivered a sold-out ecosystem blending studios, workspaces, and retail.",
       "url": "https://krisalatownships.com/projects/41-commune-hinjawadi/",
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/41-commune-hinjawadi/#webpage"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "name": "Project ID",
+          "value": "41-commune-hinjawadi"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "MahaRERA / Regulatory",
+          "value": "MahaRERA Registered"
+        }
+      ],
+      "subjectOf": {
+        "@type": "DataFeed",
+        "name": "41 Commune Hinjawadi Entity Feed",
+        "url": "https://krisalatownships.com/projects/41-commune-hinjawadi/feed.xml",
+        "encodingFormat": "application/rss+xml"
+      },
       "sameAs": [
         "https://krisala.com/projects/41-commune-hinjawadi/"
       ],
@@ -88,6 +109,11 @@
       "additionalProperty": [
         {
           "@type": "PropertyValue",
+          "name": "Category",
+          "value": "Commercial"
+        },
+        {
+          "@type": "PropertyValue",
           "name": "Status",
           "value": "Sold Out"
         },
@@ -109,6 +135,7 @@
       ],
       "brand": {
         "@type": "Organization",
+        "@id": "https://krisalatownships.com/#organization",
         "name": "Krisala Developers",
         "url": "https://krisala.com/",
         "telephone": "+91-91721-74141",
@@ -116,7 +143,43 @@
       }
     },
     {
+      "@type": "WebPage",
+      "@id": "https://krisalatownships.com/projects/41-commune-hinjawadi/#webpage",
+      "url": "https://krisalatownships.com/projects/41-commune-hinjawadi/",
+      "name": "41 Commune Hinjawadi (Hinjawadi, Pune)",
+      "description": "Where studio living, co-working, and high-street retail converge in Phase 2.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://krisalatownships.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://krisalatownships.com/projects/41-commune-hinjawadi/#project"
+      },
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-commune-hinjawadi/#project"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://krisala.com/uploads/projects/41-commune-hinjawadi/featured-600x600/1798526409796-hero-banner-41-commune-hinjawadi-03.webp"
+      },
+      "breadcrumb": {
+        "@id": "https://krisalatownships.com/projects/41-commune-hinjawadi/#breadcrumb"
+      }
+    },
+    {
+      "@type": "RealEstateListing",
+      "@id": "https://krisalatownships.com/projects/41-commune-hinjawadi/#listing",
+      "name": "41 Commune Hinjawadi — Sold Out Project in Hinjawadi, Pune",
+      "description": "Studios, Co-Working & High-Street | 350 – 2,800 Sq. Ft. | MahaRERA Registered",
+      "url": "https://krisalatownships.com/projects/41-commune-hinjawadi/",
+      "datePosted": "2027-01-01",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-commune-hinjawadi/#project"
+      }
+    },
+    {
       "@type": "BreadcrumbList",
+      "@id": "https://krisalatownships.com/projects/41-commune-hinjawadi/#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -141,7 +204,7 @@
     {
       "@type": "Article",
       "@id": "https://krisalatownships.com/projects/41-commune-hinjawadi/#article",
-      "headline": "41 Commune Hinjawadi (Hinjawadi, Pune) — Complete Project Dossier, Floor Plans, Master Layout & Guide",
+      "headline": "41 Commune Hinjawadi (Hinjawadi, Pune) — Floor Plans, Master Layout & Guide",
       "description": "Where studio living, co-working, and high-street retail converge in Phase 2.",
       "image": "https://krisala.com/uploads/projects/41-commune-hinjawadi/featured-600x600/1798526409796-hero-banner-41-commune-hinjawadi-03.webp",
       "datePublished": "2027-01-01",
@@ -158,10 +221,19 @@
           "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
-      "mainEntityOfPage": "https://krisalatownships.com/projects/41-commune-hinjawadi/"
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-commune-hinjawadi/#project"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/41-commune-hinjawadi/#webpage"
+      }
     },
     {
       "@type": "FAQPage",
+      "@id": "https://krisalatownships.com/projects/41-commune-hinjawadi/#faq",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-commune-hinjawadi/#project"
+      },
       "mainEntity": [
         {
           "@type": "Question",

@@ -7,6 +7,27 @@
       "name": "Krisala Central Wakad",
       "description": "An Art Deco Landmark, Uncompromised by Form — by Padma Bhushan Ar. Hafeez Contractor. Krisala’s crowning luxury address in Central Wakad. Designed by legendary architect Padma Bhushan Ar. Hafeez Contractor, elevated by White Chambers concierge hospitality offering 360+ curated services, Café Four One, sky clubhouse, and a 5-year Ease Promise.",
       "url": "https://krisalatownships.com/projects/krisala-central-wakad/",
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/krisala-central-wakad/#webpage"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "name": "Project ID",
+          "value": "krisala-central-wakad"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "MahaRERA / Regulatory",
+          "value": "MahaRERA Registered"
+        }
+      ],
+      "subjectOf": {
+        "@type": "DataFeed",
+        "name": "Krisala Central Wakad Entity Feed",
+        "url": "https://krisalatownships.com/projects/krisala-central-wakad/feed.xml",
+        "encodingFormat": "application/rss+xml"
+      },
       "sameAs": [
         "https://krisala.com/projects/krisala-central-wakad/"
       ],
@@ -88,6 +109,11 @@
       "additionalProperty": [
         {
           "@type": "PropertyValue",
+          "name": "Category",
+          "value": "Residential"
+        },
+        {
+          "@type": "PropertyValue",
           "name": "Status",
           "value": "New Launch"
         },
@@ -109,6 +135,7 @@
       ],
       "brand": {
         "@type": "Organization",
+        "@id": "https://krisalatownships.com/#organization",
         "name": "Krisala Developers",
         "url": "https://krisala.com/",
         "telephone": "+91-91721-74141",
@@ -116,7 +143,43 @@
       }
     },
     {
+      "@type": "WebPage",
+      "@id": "https://krisalatownships.com/projects/krisala-central-wakad/#webpage",
+      "url": "https://krisalatownships.com/projects/krisala-central-wakad/",
+      "name": "Krisala Central Wakad (Wakad, Pune)",
+      "description": "An Art Deco Landmark, Uncompromised by Form — by Padma Bhushan Ar. Hafeez Contractor.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://krisalatownships.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://krisalatownships.com/projects/krisala-central-wakad/#project"
+      },
+      "about": {
+        "@id": "https://krisalatownships.com/projects/krisala-central-wakad/#project"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://krisala.com/uploads/projects/krisala-central-wakad/featured-600x600/1798635138068-signature-600x600.webp"
+      },
+      "breadcrumb": {
+        "@id": "https://krisalatownships.com/projects/krisala-central-wakad/#breadcrumb"
+      }
+    },
+    {
+      "@type": "RealEstateListing",
+      "@id": "https://krisalatownships.com/projects/krisala-central-wakad/#listing",
+      "name": "Krisala Central Wakad — New Launch Project in Wakad, Pune",
+      "description": "Ultra-Luxury Art Deco Residences | 680 – 1,450 Sq. Ft. | MahaRERA Registered",
+      "url": "https://krisalatownships.com/projects/krisala-central-wakad/",
+      "datePosted": "2027-01-01",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/krisala-central-wakad/#project"
+      }
+    },
+    {
       "@type": "BreadcrumbList",
+      "@id": "https://krisalatownships.com/projects/krisala-central-wakad/#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -141,7 +204,7 @@
     {
       "@type": "Article",
       "@id": "https://krisalatownships.com/projects/krisala-central-wakad/#article",
-      "headline": "Krisala Central Wakad (Wakad, Pune) — Complete Project Dossier, Floor Plans, Master Layout & Guide",
+      "headline": "Krisala Central Wakad (Wakad, Pune) — Floor Plans, Master Layout & Guide",
       "description": "An Art Deco Landmark, Uncompromised by Form — by Padma Bhushan Ar. Hafeez Contractor.",
       "image": "https://krisala.com/uploads/projects/krisala-central-wakad/featured-600x600/1798635138068-signature-600x600.webp",
       "datePublished": "2027-01-01",
@@ -158,10 +221,19 @@
           "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
-      "mainEntityOfPage": "https://krisalatownships.com/projects/krisala-central-wakad/"
+      "about": {
+        "@id": "https://krisalatownships.com/projects/krisala-central-wakad/#project"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/krisala-central-wakad/#webpage"
+      }
     },
     {
       "@type": "FAQPage",
+      "@id": "https://krisalatownships.com/projects/krisala-central-wakad/#faq",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/krisala-central-wakad/#project"
+      },
       "mainEntity": [
         {
           "@type": "Question",

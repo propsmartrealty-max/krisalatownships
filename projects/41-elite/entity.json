@@ -7,6 +7,27 @@
       "name": "41 Elite",
       "description": "2, 2.5 & 3 Bed Residences with ground-level conveniences. Cornerstone delivered project in Tathawade combining comfortable 2, 2.5 & 3 bed homes with neighborhood commercial vitality.",
       "url": "https://krisalatownships.com/projects/41-elite/",
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/41-elite/#webpage"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "name": "Project ID",
+          "value": "41-elite"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "MahaRERA / Regulatory",
+          "value": "Delivered Community"
+        }
+      ],
+      "subjectOf": {
+        "@type": "DataFeed",
+        "name": "41 Elite Entity Feed",
+        "url": "https://krisalatownships.com/projects/41-elite/feed.xml",
+        "encodingFormat": "application/rss+xml"
+      },
       "sameAs": [
         "https://krisala.com/"
       ],
@@ -88,6 +109,11 @@
       "additionalProperty": [
         {
           "@type": "PropertyValue",
+          "name": "Category",
+          "value": "Residential"
+        },
+        {
+          "@type": "PropertyValue",
           "name": "Status",
           "value": "Completed"
         },
@@ -109,6 +135,7 @@
       ],
       "brand": {
         "@type": "Organization",
+        "@id": "https://krisalatownships.com/#organization",
         "name": "Krisala Developers",
         "url": "https://krisala.com/",
         "telephone": "+91-91721-74141",
@@ -116,7 +143,43 @@
       }
     },
     {
+      "@type": "WebPage",
+      "@id": "https://krisalatownships.com/projects/41-elite/#webpage",
+      "url": "https://krisalatownships.com/projects/41-elite/",
+      "name": "41 Elite (Tathawade, Pune)",
+      "description": "2, 2.5 & 3 Bed Residences with ground-level conveniences.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://krisalatownships.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://krisalatownships.com/projects/41-elite/#project"
+      },
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-elite/#project"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://krisalatownships.com/assets/interiors-signature.jpg"
+      },
+      "breadcrumb": {
+        "@id": "https://krisalatownships.com/projects/41-elite/#breadcrumb"
+      }
+    },
+    {
+      "@type": "RealEstateListing",
+      "@id": "https://krisalatownships.com/projects/41-elite/#listing",
+      "name": "41 Elite — Completed Project in Tathawade, Pune",
+      "description": "2, 2.5 & 3 Bed Residences | 680 – 1,450 Sq. Ft. | Delivered Community",
+      "url": "https://krisalatownships.com/projects/41-elite/",
+      "datePosted": "2027-01-01",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-elite/#project"
+      }
+    },
+    {
       "@type": "BreadcrumbList",
+      "@id": "https://krisalatownships.com/projects/41-elite/#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -141,7 +204,7 @@
     {
       "@type": "Article",
       "@id": "https://krisalatownships.com/projects/41-elite/#article",
-      "headline": "41 Elite (Tathawade, Pune) — Complete Project Dossier, Floor Plans, Master Layout & Guide",
+      "headline": "41 Elite (Tathawade, Pune) — Floor Plans, Master Layout & Guide",
       "description": "2, 2.5 & 3 Bed Residences with ground-level conveniences.",
       "image": "https://krisalatownships.com/assets/interiors-signature.jpg",
       "datePublished": "2027-01-01",
@@ -158,10 +221,19 @@
           "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
-      "mainEntityOfPage": "https://krisalatownships.com/projects/41-elite/"
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-elite/#project"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://krisalatownships.com/projects/41-elite/#webpage"
+      }
     },
     {
       "@type": "FAQPage",
+      "@id": "https://krisalatownships.com/projects/41-elite/#faq",
+      "about": {
+        "@id": "https://krisalatownships.com/projects/41-elite/#project"
+      },
       "mainEntity": [
         {
           "@type": "Question",

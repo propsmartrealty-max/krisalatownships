@@ -186,6 +186,7 @@ function buildArticleHTML(p, bp) {
 
 function buildEntityJson(p, bp, faqs) {
   const canonical = `${SITE_URL}/projects/${p.id}/`;
+  const cityLabel = p.corridor === "Nagpur" ? "Nagpur, Maharashtra" : `${p.corridor}, Pune`;
   const ogImg = p.image.startsWith("http") ? p.image : `${SITE_URL}/${p.image}`;
   return {
     "@context": "https://schema.org",
@@ -217,12 +218,23 @@ function buildEntityJson(p, bp, faqs) {
           : {}),
         description: `${p.tagline} ${p.description}`,
         url: canonical,
+        mainEntityOfPage: { "@id": `${canonical}#webpage` },
+        identifier: [
+          { "@type": "PropertyValue", name: "Project ID", value: p.id },
+          { "@type": "PropertyValue", name: "MahaRERA / Regulatory", value: bp.rera },
+        ],
+        subjectOf: {
+          "@type": "DataFeed",
+          name: `${p.name} Entity Feed`,
+          url: `${canonical}feed.xml`,
+          encodingFormat: "application/rss+xml",
+        },
         sameAs: p.officialUrl ? [p.officialUrl] : ["https://krisala.com/"],
         image: bp.gallery.map((g) => (g.src.startsWith("http") ? g.src : `${SITE_URL}/${g.src}`)),
         address: {
           "@type": "PostalAddress",
           streetAddress: p.location,
-          addressLocality: p.corridor,
+          addressLocality: p.corridor === "Nagpur" ? "Nagpur" : p.corridor,
           addressRegion: "Maharashtra",
           addressCountry: "IN",
         },
@@ -230,6 +242,7 @@ function buildEntityJson(p, bp, faqs) {
           ag.items.map((item) => ({ "@type": "LocationFeatureSpecification", name: item, value: true }))
         ),
         additionalProperty: [
+          { "@type": "PropertyValue", name: "Category", value: p.category },
           { "@type": "PropertyValue", name: "Status", value: p.status },
           { "@type": "PropertyValue", name: "Configurations", value: p.configs },
           { "@type": "PropertyValue", name: "Carpet / Plot Area", value: bp.carpet },
@@ -237,6 +250,7 @@ function buildEntityJson(p, bp, faqs) {
         ],
         brand: {
           "@type": "Organization",
+          "@id": `${SITE_URL}/#organization`,
           name: "Krisala Developers",
           url: "https://krisala.com/",
           telephone: "+91-91721-74141",
@@ -244,7 +258,30 @@ function buildEntityJson(p, bp, faqs) {
         },
       },
       {
+        "@type": "WebPage",
+        "@id": `${canonical}#webpage`,
+        url: canonical,
+        name: `${p.name} (${cityLabel})`,
+        description: p.tagline,
+        inLanguage: "en-IN",
+        isPartOf: { "@id": `${SITE_URL}/#website` },
+        mainEntity: { "@id": `${canonical}#project` },
+        about: { "@id": `${canonical}#project` },
+        primaryImageOfPage: { "@type": "ImageObject", url: ogImg },
+        breadcrumb: { "@id": `${canonical}#breadcrumb` },
+      },
+      {
+        "@type": "RealEstateListing",
+        "@id": `${canonical}#listing`,
+        name: `${p.name} — ${p.status} Project in ${cityLabel}`,
+        description: `${p.configs} | ${bp.carpet} | ${bp.rera}`,
+        url: canonical,
+        datePosted: TODAY,
+        about: { "@id": `${canonical}#project` },
+      },
+      {
         "@type": "BreadcrumbList",
+        "@id": `${canonical}#breadcrumb`,
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
           { "@type": "ListItem", position: 2, name: "Projects", item: `${SITE_URL}/projects/` },
@@ -254,7 +291,7 @@ function buildEntityJson(p, bp, faqs) {
       {
         "@type": "Article",
         "@id": `${canonical}#article`,
-        headline: `${p.name} (${p.corridor}, Pune) — Complete Project Dossier, Floor Plans, Master Layout & Guide`,
+        headline: `${p.name} (${cityLabel}) — Floor Plans, Master Layout & Guide`,
         description: p.tagline,
         image: ogImg,
         datePublished: TODAY,
@@ -265,10 +302,13 @@ function buildEntityJson(p, bp, faqs) {
           name: "Krisala Developers",
           logo: { "@type": "ImageObject", url: "https://krisala.com/krisala-white-logo.webp" },
         },
-        mainEntityOfPage: canonical,
+        about: { "@id": `${canonical}#project` },
+        mainEntityOfPage: { "@id": `${canonical}#webpage` },
       },
       {
         "@type": "FAQPage",
+        "@id": `${canonical}#faq`,
+        about: { "@id": `${canonical}#project` },
         mainEntity: faqs.map((f) => ({
           "@type": "Question",
           name: f.q,
@@ -281,13 +321,14 @@ function buildEntityJson(p, bp, faqs) {
 
 function buildProjectFeed(p, bp) {
   const canonical = `${SITE_URL}/projects/${p.id}/`;
+  const cityLabel = p.corridor === "Nagpur" ? "Nagpur, Maharashtra" : `${p.corridor}, Pune`;
   const feedUrl = `${canonical}feed.xml`;
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>${esc(p.name)} — Krisala Developers Dedicated Entity Feed</title>
+    <title>${esc(p.name)} (${esc(cityLabel)}) — Official Project Feed</title>
     <link>${canonical}</link>
-    <description>${esc(`${p.name} (${p.corridor}, Pune) — ${p.tagline} ${p.configs} | ${bp.carpet} | ${bp.rera}.`)}</description>
+    <description>${esc(`${p.name} (${cityLabel}) — ${p.tagline} ${p.configs} | ${bp.carpet} | ${bp.rera}.`)}</description>
     <language>en-IN</language>
     <lastBuildDate>${PUB_UTC}</lastBuildDate>
     <atom:link href="${feedUrl}" rel="self" type="application/rss+xml"/>
@@ -324,6 +365,7 @@ function buildProjectPage(p) {
   const faqs = buildFaqs(p, bp);
   const jsonLd = buildEntityJson(p, bp, faqs);
   const canonical = `${SITE_URL}/projects/${p.id}/`;
+  const cityLabel = p.corridor === "Nagpur" ? "Nagpur, Maharashtra" : `${p.corridor}, Pune`;
   const heroSrc = resolveImg(p.image, "../../");
   const heroFallback = resolveImg(p.fallback || "assets/hero-township.jpg", "../../");
   const ogImg = p.image.startsWith("http") ? p.image : `${SITE_URL}/${p.image}`;
@@ -337,18 +379,18 @@ function buildProjectPage(p) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${esc(p.name)} — ${esc(p.corridor)}, Pune | Showcase, Floor Plans, Master Layout &amp; FAQs | Krisala Developers</title>
+  <title>${esc(p.name)} — ${esc(cityLabel)} | Floor Plans &amp; Master Layout</title>
   <meta name="description" content="${esc(`${p.name} at ${p.location}. ${p.configs} (${bp.carpet}). ${p.tagline} Explore master layout, interactive CAD floor plans, gallery, artifacts, MahaRERA & FAQs.`)}">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="geo.region" content="IN-MH">
-  <meta name="geo.placename" content="${esc(p.corridor)}, Pune">
+  <meta name="geo.placename" content="${esc(cityLabel)}">
   <link rel="canonical" href="${canonical}">
   <link rel="alternate" type="application/rss+xml" title="${esc(p.name)} Feed" href="feed.xml">
   <link rel="alternate" type="application/ld+json" title="${esc(p.name)} Entity Graph" href="entity.json">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Krisala Developers Portfolio">
   <meta property="og:locale" content="en_IN">
-  <meta property="og:title" content="${esc(p.name)} — ${esc(p.corridor)}, Pune | Krisala Developers">
+  <meta property="og:title" content="${esc(p.name)} — ${esc(cityLabel)}">
   <meta property="og:description" content="${esc(p.tagline)}">
   <meta property="og:url" content="${canonical}">
   <meta property="og:image" content="${ogImg}">
@@ -409,7 +451,7 @@ function buildProjectPage(p) {
 
           <aside class="pp-snapshot-card" aria-label="Project Entity Snapshot">
             <div class="pp-snap-head">Executive Entity Snapshot • #${esc(p.index)}</div>
-            <div class="pp-snap-row"><span>Location</span><span>${esc(p.corridor)}, Pune</span></div>
+            <div class="pp-snap-row"><span>Location</span><span>${esc(cityLabel)}</span></div>
             <div class="pp-snap-row"><span>Typology</span><span>${esc(p.category)}</span></div>
             <div class="pp-snap-row"><span>Configurations</span><span>${esc(p.configs)}</span></div>
             <div class="pp-snap-row"><span>Carpet / Plot</span><span>${esc(bp.carpet)}</span></div>
@@ -482,7 +524,7 @@ function buildProjectPage(p) {
             <tr><th>Collection / Series</th><td>${esc(p.series)}</td></tr>
             <tr><th>Asset Category</th><td>${esc(p.category)}</td></tr>
             <tr><th>Project Status</th><td>${esc(p.status)} (${esc(p.year)})</td></tr>
-            <tr><th>Micro-Market Corridor</th><td>${esc(p.corridor)}, Pune, Maharashtra</td></tr>
+            <tr><th>Micro-Market Corridor</th><td>${esc(p.corridor === "Nagpur" ? "Nagpur, Maharashtra" : `${p.corridor}, Pune, Maharashtra`)}</td></tr>
             <tr><th>Full Address</th><td>${esc(p.location)}</td></tr>
             <tr><th>Configurations</th><td>${esc(p.configs)}</td></tr>
             <tr><th>Indicative Carpet / Plot Range</th><td>${esc(bp.carpet)}</td></tr>
@@ -809,7 +851,7 @@ function buildJsonFeed() {
       items: PROJECTS.map((p) => ({
         id: `${SITE_URL}/projects/${p.id}/`,
         url: `${SITE_URL}/projects/${p.id}/`,
-        title: `${p.name} — ${p.corridor}, Pune (${p.status})`,
+        title: `${p.name} — ${p.corridor === "Nagpur" ? "Nagpur, Maharashtra" : `${p.corridor}, Pune`} (${p.status})`,
         summary: p.tagline,
         content_text: p.description,
         image: p.image.startsWith("http") ? p.image : `${SITE_URL}/${p.image}`,
@@ -883,7 +925,7 @@ function buildRssFeed() {
     <atom:link href="${SITE_URL}/feed.xml" rel="self" type="application/rss+xml"/>
 ${PROJECTS.map(
   (p) => `    <item>
-      <title>${esc(`${p.name} (${p.corridor}, Pune) — ${p.status}`)}</title>
+      <title>${esc(`${p.name} (${p.corridor === "Nagpur" ? "Nagpur, Maharashtra" : `${p.corridor}, Pune`}) — ${p.status}`)}</title>
       <link>${SITE_URL}/projects/${p.id}/</link>
       <guid isPermaLink="true">${SITE_URL}/projects/${p.id}/</guid>
       <category>${esc(p.category)}</category>

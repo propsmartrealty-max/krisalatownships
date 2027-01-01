@@ -157,6 +157,75 @@ const GUIDES = [
       { q: "Which Krisala standalone project offers luxury concierge services?", a: "Krisala Central Wakad features White Chambers concierge hospitality with 360+ curated services and a 5-year Ease Promise." },
     ],
   },
+  {
+    slug: "pune-stamp-duty-registration-charges-2027",
+    title: "Pune & PCMC Stamp Duty & Registration Charges Guide (2027)",
+    eyebrow: "Cost Planning",
+    readTime: "4 min read",
+    summary: "Understand indicative Maharashtra stamp duty rates (7% male/joint, 6% female concession), registration fee caps, and total upfront closing costs in Pune & PCMC.",
+    body: `
+      <h2>Budgeting Beyond the Base Agreement Value</h2>
+      <p>When planning a home purchase in Pune or Pimpri-Chinchwad (PCMC), buyers should budget for statutory government levies in addition to the agreement value. Accounting for them upfront avoids last-minute financing surprises during registration.</p>
+      <h3>Indicative Maharashtra Stamp Duty &amp; Registration</h3>
+      <ul>
+        <li><strong>Male / Joint Ownership (indicative):</strong> 7% total (stamp duty + local body tax + metro cess where applicable).</li>
+        <li><strong>Female Homebuyer Concession (indicative):</strong> 6% (1% concession on stamp duty subject to Maharashtra government conditions and lock-in rules).</li>
+        <li><strong>Registration Charge:</strong> Typically 1% of market/agreement value, capped at ₹30,000 for properties valued above ₹30 Lakh.</li>
+        <li><strong>GST (Under-Construction):</strong> Applicable as per prevailing residential/commercial slabs; zero GST on completed properties with Occupancy Certificate (OC).</li>
+      </ul>
+      <p>Model your exact monthly EMI, down payment, and indicative stamp duty using our live <a href="../../emi-calculator/">Pune Home Loan EMI &amp; Stamp Duty Calculator</a>, then browse ready delivered and ongoing communities in the <a href="../../projects/">Complete Projects Directory</a>.</p>
+    `,
+    faqs: [
+      { q: "Is there a stamp duty discount for female homebuyers in Pune?", a: "Yes — Maharashtra provides an indicative 1% stamp duty concession when the property is registered solely in a woman's name, subject to prevailing state rules." },
+      { q: "What is the maximum registration fee in Pune?", a: "For residential properties valued above ₹30 Lakh, registration charges are generally capped at ₹30,000." },
+    ],
+  },
+  {
+    slug: "na-villa-plots-lonavala-vadgaon-checklist",
+    title: "Buying Collector-Sanctioned NA Villa Plots in Vadgaon–Lonavala: Checklist",
+    eyebrow: "Plotted Estates",
+    readTime: "5 min read",
+    summary: "Verify clear title, NA order, 7/12 extract, PMRDA/collector sanction, and infrastructure readiness before purchasing a gated villa plot near Lonavala.",
+    body: `
+      <h2>The Appeal of Plotted Living Near the Sahyadris</h2>
+      <p>Land ownership in the scenic <a href="../../locations/vadgaon-lonavala/">Vadgaon–Talegaon–Lonavala growth corridor</a> offers unmatched design freedom, low density, and weekend sanctuary appeal minutes from the Mumbai–Pune Expressway. Yet buying land demands disciplined legal verification.</p>
+      <h3>5-Point Plotted Estate Checklist</h3>
+      <ul>
+        <li><strong>Collector-Sanctioned NA Order:</strong> Ensure the land carries a valid Non-Agricultural (NA) residential order rather than agricultural zoning.</li>
+        <li><strong>Clear 7/12 Extract &amp; Title Chain:</strong> Verify an unencumbered 30-year title search report and separate individual plot demarcation.</li>
+        <li><strong>Gated Infrastructure:</strong> Look for completed internal concrete roads, underground electrical/water lines, boundary fencing, and storm drainage.</li>
+        <li><strong>Resort Clubhouse &amp; Lifestyle Core:</strong> Communities like the 63-acre Bali-inspired <a href="../../projects/krisala-land-of-dreams/">Krisala Land of Dreams</a> pair curated precincts (<em>Astra, Orbis, Majesta, Nivara Estate</em>) with <em>Club 41</em> and a serene river promenade.</li>
+        <li><strong>Future Appreciation Catalysts:</strong> Proximity to the Pune–Mumbai Expressway, Talegaon station, and proposed Ring Road drives sustained second-home demand.</li>
+      </ul>
+      <p>Explore more plotted developments in our <a href="../../collections/plotted/">Plotted Collection</a> or compare <a href="../../projects/krisala-land-of-dreams/">Krisala Land of Dreams</a> against township and residential options using the <a href="../../compare/">Comparison Tool</a>.</p>
+    `,
+    faqs: [
+      { q: "What is the difference between agricultural land and NA plots?", a: "Non-Agricultural (NA) plots are officially sanctioned for residential construction with clear demarcation and FSI norms, unlike agricultural land which restricts housing development." },
+      { q: "How large is Krisala Land of Dreams?", a: "Krisala Land of Dreams spans 63 acres in the Vadgaon–Lonavala growth corridor with four distinct plot typologies: Astra, Orbis, Majesta, and Nivara Estate." },
+    ],
+  },
+  {
+    slug: "commercial-property-investment-wakad-hinjawadi",
+    title: "Investing in Commercial Retail, Offices & Studios in Wakad & Hinjawadi",
+    eyebrow: "Commercial Strategy",
+    readTime: "5 min read",
+    summary: "Why high-street retail, boutique offices, and furnished executive studios in Wakad, Balewadi, Tathawade & Hinjawadi generate resilient rental yields.",
+    body: `
+      <h2>Capturing Pune West’s High-Spending Catchment</h2>
+      <p>Rapid residential expansion across <a href="../../locations/wakad/">Wakad</a>, <a href="../../locations/hinjawadi/">Hinjawadi</a>, <a href="../../locations/tathawade/">Tathawade</a>, and <a href="../../locations/balewadi/">Balewadi</a> has created deep demand for everyday retail, clinics, cafes, boutique offices, and flexible corporate studios.</p>
+      <h3>Key Formats in Krisala’s Commercial Portfolio</h3>
+      <ul>
+        <li><strong>Live-Work-Shop Hubs:</strong> <a href="../../projects/41-commune-wakad/">41 Commune Wakad</a> (ongoing) and <a href="../../projects/41-commune-hinjawadi/">41 Commune Hinjawadi</a> blend studio residences, co-working decks, and high-street retail.</li>
+        <li><strong>Executive Studio Suites:</strong> <a href="../../projects/41-west-world/">41 West World</a> near Balewadi High Street and <a href="../../projects/41-presidency-tower/">41 Presidency Tower</a> in Wakad cater to founders, consultants, and corporate travelers.</li>
+        <li><strong>Neighborhood &amp; East Pune Retail:</strong> <a href="../../projects/krisala-shakai/">Krisala Shakai</a> in Tathawade, <a href="../../projects/41-evoke/">41 Evoke</a> in Ravet, and <a href="../../projects/41-cityhub/">41 CityHub</a> in Hadapsar serve thriving residential catchments.</li>
+      </ul>
+      <p>Browse all 6 commercial addresses inside our <a href="../../collections/commercial/">Commercial Collection</a>.</p>
+    `,
+    faqs: [
+      { q: "Which Krisala commercial project is currently ongoing?", a: "41 Commune Wakad is currently ongoing in Wakad, Pune, offering flexible studios, retail, and co-working spaces." },
+      { q: "Why do studios perform well in Balewadi and Hinjawadi?", a: "Year-round corporate travel, IT consulting projects, and startup ecosystems support consistent occupancy and attractive rental yields." },
+    ],
+  },
 ];
 
 function buildGuidePage(g) {

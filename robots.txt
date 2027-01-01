@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://krisala-portfolio.example/sitemap.xml
+Sitemap: https://krisalatownships.pages.dev/sitemap.xml

@@ -3,10 +3,10 @@
   "@graph": [
     {
       "@type": "ApartmentComplex",
-      "@id": "https://krisala-portfolio.example/projects/krisala-central-wakad/#project",
+      "@id": "https://krisalatownships.pages.dev/projects/krisala-central-wakad/#project",
       "name": "Krisala Central Wakad",
       "description": "An Art Deco Landmark, Uncompromised by Form — by Padma Bhushan Ar. Hafeez Contractor. Krisala’s crowning luxury address in Central Wakad. Designed by legendary architect Padma Bhushan Ar. Hafeez Contractor, elevated by White Chambers concierge hospitality offering 360+ curated services, Café Four One, sky clubhouse, and a 5-year Ease Promise.",
-      "url": "https://krisala-portfolio.example/projects/krisala-central-wakad/",
+      "url": "https://krisalatownships.pages.dev/projects/krisala-central-wakad/",
       "sameAs": [
         "https://krisala.com/projects/krisala-central-wakad/"
       ],
@@ -122,25 +122,25 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://krisala-portfolio.example/"
+          "item": "https://krisalatownships.pages.dev/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Projects",
-          "item": "https://krisala-portfolio.example/projects/"
+          "item": "https://krisalatownships.pages.dev/projects/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Krisala Central Wakad",
-          "item": "https://krisala-portfolio.example/projects/krisala-central-wakad/"
+          "item": "https://krisalatownships.pages.dev/projects/krisala-central-wakad/"
         }
       ]
     },
     {
       "@type": "Article",
-      "@id": "https://krisala-portfolio.example/projects/krisala-central-wakad/#article",
+      "@id": "https://krisalatownships.pages.dev/projects/krisala-central-wakad/#article",
       "headline": "Krisala Central Wakad (Wakad, Pune) — Complete Project Dossier, Floor Plans, Master Layout & Guide",
       "description": "An Art Deco Landmark, Uncompromised by Form — by Padma Bhushan Ar. Hafeez Contractor.",
       "image": "https://krisala.com/uploads/projects/krisala-central-wakad/featured-600x600/1798635138068-signature-600x600.webp",
@@ -158,7 +158,7 @@
           "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
-      "mainEntityOfPage": "https://krisala-portfolio.example/projects/krisala-central-wakad/"
+      "mainEntityOfPage": "https://krisalatownships.pages.dev/projects/krisala-central-wakad/"
     },
     {
       "@type": "FAQPage",

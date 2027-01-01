@@ -3,18 +3,18 @@
   "@graph": [
     {
       "@type": "ApartmentComplex",
-      "@id": "https://krisala-portfolio.example/projects/41-elite/#project",
+      "@id": "https://krisalatownships.pages.dev/projects/41-elite/#project",
       "name": "41 Elite",
       "description": "2, 2.5 & 3 Bed Residences with ground-level conveniences. Cornerstone delivered project in Tathawade combining comfortable 2, 2.5 & 3 bed homes with neighborhood commercial vitality.",
-      "url": "https://krisala-portfolio.example/projects/41-elite/",
+      "url": "https://krisalatownships.pages.dev/projects/41-elite/",
       "sameAs": [
         "https://krisala.com/"
       ],
       "image": [
-        "https://krisala-portfolio.example/assets/interiors-signature.jpg",
-        "https://krisala-portfolio.example/assets/amenity-clubhouse.jpg",
-        "https://krisala-portfolio.example/assets/sky-balcony.jpg",
-        "https://krisala-portfolio.example/assets/interiors-signature.jpg"
+        "https://krisalatownships.pages.dev/assets/interiors-signature.jpg",
+        "https://krisalatownships.pages.dev/assets/amenity-clubhouse.jpg",
+        "https://krisalatownships.pages.dev/assets/sky-balcony.jpg",
+        "https://krisalatownships.pages.dev/assets/interiors-signature.jpg"
       ],
       "address": {
         "@type": "PostalAddress",
@@ -122,28 +122,28 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://krisala-portfolio.example/"
+          "item": "https://krisalatownships.pages.dev/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Projects",
-          "item": "https://krisala-portfolio.example/projects/"
+          "item": "https://krisalatownships.pages.dev/projects/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "41 Elite",
-          "item": "https://krisala-portfolio.example/projects/41-elite/"
+          "item": "https://krisalatownships.pages.dev/projects/41-elite/"
         }
       ]
     },
     {
       "@type": "Article",
-      "@id": "https://krisala-portfolio.example/projects/41-elite/#article",
+      "@id": "https://krisalatownships.pages.dev/projects/41-elite/#article",
       "headline": "41 Elite (Tathawade, Pune) — Complete Project Dossier, Floor Plans, Master Layout & Guide",
       "description": "2, 2.5 & 3 Bed Residences with ground-level conveniences.",
-      "image": "https://krisala-portfolio.example/assets/interiors-signature.jpg",
+      "image": "https://krisalatownships.pages.dev/assets/interiors-signature.jpg",
       "datePublished": "2027-01-01",
       "dateModified": "2027-01-01",
       "author": {
@@ -158,7 +158,7 @@
           "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
-      "mainEntityOfPage": "https://krisala-portfolio.example/projects/41-elite/"
+      "mainEntityOfPage": "https://krisalatownships.pages.dev/projects/41-elite/"
     },
     {
       "@type": "FAQPage",

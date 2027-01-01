@@ -2,31 +2,31 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>41 Zillenia — Krisala Developers Dedicated Entity Feed</title>
-    <link>https://krisala-portfolio.example/projects/41-zillenia/</link>
+    <link>https://krisalatownships.pages.dev/projects/41-zillenia/</link>
     <description>41 Zillenia (Punawale, Pune) — Built for the Zillenial generation bordering Punawale Forest Reserve. 2 &amp; 3 BHK Smart Homes | 663 – 980+ Sq. Ft. | MahaRERA: P52100051790 / P52100078925.</description>
     <language>en-IN</language>
     <lastBuildDate>Fri, 01 Jan 2027 13:30:00 GMT</lastBuildDate>
-    <atom:link href="https://krisala-portfolio.example/projects/41-zillenia/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://krisalatownships.pages.dev/projects/41-zillenia/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>41 Zillenia Overview &amp; Architectural Guide — Sold Out</title>
-      <link>https://krisala-portfolio.example/projects/41-zillenia/#article</link>
-      <guid isPermaLink="true">https://krisala-portfolio.example/projects/41-zillenia/#article</guid>
+      <link>https://krisalatownships.pages.dev/projects/41-zillenia/#article</link>
+      <guid isPermaLink="true">https://krisalatownships.pages.dev/projects/41-zillenia/#article</guid>
       <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
       <category>Residential</category>
       <description>Registered across Phase 1 (P52100051790) and Phase 2 (P52100078925), 41 Zillenia captured Punawale’s imagination with multi-tier lifestyle amenities and serene forest views — now completely sold out.</description>
     </item>
     <item>
       <title>41 Zillenia Floor Plans, Carpet Area &amp; Master Layout</title>
-      <link>https://krisala-portfolio.example/projects/41-zillenia/#plans</link>
-      <guid isPermaLink="true">https://krisala-portfolio.example/projects/41-zillenia/#plans</guid>
+      <link>https://krisalatownships.pages.dev/projects/41-zillenia/#plans</link>
+      <guid isPermaLink="true">https://krisalatownships.pages.dev/projects/41-zillenia/#plans</guid>
       <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
       <category>Floor Plans</category>
       <description>Configurations: 2 &amp; 3 BHK Smart Homes. Carpet / Plot range: 663 – 980+ Sq. Ft.. Precincts: Residential Towers, Central Clubhouse, Signature Wing, Botanical Podium, Grand Arrival &amp; Retail.</description>
     </item>
     <item>
       <title>41 Zillenia Technical Specs &amp; MahaRERA Artifacts</title>
-      <link>https://krisala-portfolio.example/projects/41-zillenia/#artifacts</link>
-      <guid isPermaLink="true">https://krisala-portfolio.example/projects/41-zillenia/#artifacts</guid>
+      <link>https://krisalatownships.pages.dev/projects/41-zillenia/#artifacts</link>
+      <guid isPermaLink="true">https://krisalatownships.pages.dev/projects/41-zillenia/#artifacts</guid>
       <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
       <category>Specifications</category>
       <description>Status: Sold Out. Registration: MahaRERA: P52100051790 / P52100078925. Location: Punawale, Pune.</description>

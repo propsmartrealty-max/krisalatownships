@@ -2,31 +2,31 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>41 CityHub — Krisala Developers Dedicated Entity Feed</title>
-    <link>https://krisala-portfolio.example/projects/41-cityhub/</link>
+    <link>https://krisalatownships.pages.dev/projects/41-cityhub/</link>
     <description>41 CityHub (Hadapsar, Pune) — Prime business destination in eastern Pune. Retail &amp; Commercial Offices | 350 – 2,800 Sq. Ft. | Delivered Community.</description>
     <language>en-IN</language>
     <lastBuildDate>Fri, 01 Jan 2027 13:30:00 GMT</lastBuildDate>
-    <atom:link href="https://krisala-portfolio.example/projects/41-cityhub/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://krisalatownships.pages.dev/projects/41-cityhub/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>41 CityHub Overview &amp; Architectural Guide — Completed</title>
-      <link>https://krisala-portfolio.example/projects/41-cityhub/#article</link>
-      <guid isPermaLink="true">https://krisala-portfolio.example/projects/41-cityhub/#article</guid>
+      <link>https://krisalatownships.pages.dev/projects/41-cityhub/#article</link>
+      <guid isPermaLink="true">https://krisalatownships.pages.dev/projects/41-cityhub/#article</guid>
       <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
       <category>Commercial</category>
       <description>Delivered commercial landmark along Hadapsar’s high-traffic corridor, serving flagship retail brands and boutique corporate offices.</description>
     </item>
     <item>
       <title>41 CityHub Floor Plans, Carpet Area &amp; Master Layout</title>
-      <link>https://krisala-portfolio.example/projects/41-cityhub/#plans</link>
-      <guid isPermaLink="true">https://krisala-portfolio.example/projects/41-cityhub/#plans</guid>
+      <link>https://krisalatownships.pages.dev/projects/41-cityhub/#plans</link>
+      <guid isPermaLink="true">https://krisalatownships.pages.dev/projects/41-cityhub/#plans</guid>
       <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
       <category>Floor Plans</category>
       <description>Configurations: Retail &amp; Commercial Offices. Carpet / Plot range: 350 – 2,800 Sq. Ft.. Precincts: High-Street Retail, Arrival Plaza, Boutique Office Spine, Sky Lounge &amp; Terrace.</description>
     </item>
     <item>
       <title>41 CityHub Technical Specs &amp; MahaRERA Artifacts</title>
-      <link>https://krisala-portfolio.example/projects/41-cityhub/#artifacts</link>
-      <guid isPermaLink="true">https://krisala-portfolio.example/projects/41-cityhub/#artifacts</guid>
+      <link>https://krisalatownships.pages.dev/projects/41-cityhub/#artifacts</link>
+      <guid isPermaLink="true">https://krisalatownships.pages.dev/projects/41-cityhub/#artifacts</guid>
       <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
       <category>Specifications</category>
       <description>Status: Completed. Registration: Delivered Community. Location: Hadapsar, Pune East.</description>

@@ -2,31 +2,31 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>41 Evoke — Krisala Developers Dedicated Entity Feed</title>
-    <link>https://krisala-portfolio.example/projects/41-evoke/</link>
+    <link>https://krisalatownships.pages.dev/projects/41-evoke/</link>
     <description>41 Evoke (Ravet, Pune) — Offices, shops, showrooms &amp; elevated residences at Mukai Chowk. Offices, Shops, Showrooms &amp; Homes | 720 – 1,040 Sq. Ft. | Delivered Community.</description>
     <language>en-IN</language>
     <lastBuildDate>Fri, 01 Jan 2027 13:30:00 GMT</lastBuildDate>
-    <atom:link href="https://krisala-portfolio.example/projects/41-evoke/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://krisalatownships.pages.dev/projects/41-evoke/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>41 Evoke Overview &amp; Architectural Guide — Completed</title>
-      <link>https://krisala-portfolio.example/projects/41-evoke/#article</link>
-      <guid isPermaLink="true">https://krisala-portfolio.example/projects/41-evoke/#article</guid>
+      <link>https://krisalatownships.pages.dev/projects/41-evoke/#article</link>
+      <guid isPermaLink="true">https://krisalatownships.pages.dev/projects/41-evoke/#article</guid>
       <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
       <category>Commercial</category>
       <description>Delivered mixed-use landmark combining high-visibility retail, modern workspaces, and family homes at Ravet’s prized junction.</description>
     </item>
     <item>
       <title>41 Evoke Floor Plans, Carpet Area &amp; Master Layout</title>
-      <link>https://krisala-portfolio.example/projects/41-evoke/#plans</link>
-      <guid isPermaLink="true">https://krisala-portfolio.example/projects/41-evoke/#plans</guid>
+      <link>https://krisalatownships.pages.dev/projects/41-evoke/#plans</link>
+      <guid isPermaLink="true">https://krisalatownships.pages.dev/projects/41-evoke/#plans</guid>
       <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
       <category>Floor Plans</category>
       <description>Configurations: Offices, Shops, Showrooms &amp; Homes. Carpet / Plot range: 720 – 1,040 Sq. Ft.. Precincts: High-Street Retail, Arrival Plaza, Boutique Office Spine, Sky Lounge &amp; Terrace.</description>
     </item>
     <item>
       <title>41 Evoke Technical Specs &amp; MahaRERA Artifacts</title>
-      <link>https://krisala-portfolio.example/projects/41-evoke/#artifacts</link>
-      <guid isPermaLink="true">https://krisala-portfolio.example/projects/41-evoke/#artifacts</guid>
+      <link>https://krisalatownships.pages.dev/projects/41-evoke/#artifacts</link>
+      <guid isPermaLink="true">https://krisalatownships.pages.dev/projects/41-evoke/#artifacts</guid>
       <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
       <category>Specifications</category>
       <description>Status: Completed. Registration: Delivered Community. Location: Mukai Chowk, Ravet.</description>

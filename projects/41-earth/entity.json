@@ -3,18 +3,18 @@
   "@graph": [
     {
       "@type": "ApartmentComplex",
-      "@id": "https://krisala-portfolio.example/projects/41-earth/#project",
+      "@id": "https://krisalatownships.pages.dev/projects/41-earth/#project",
       "name": "41 Earth",
       "description": "Grounded, nature-conscious living in Krisala’s delivered lineage. A completed 41 Series community rooted in sustainable design principles, warm materiality, and enduring neighborhood value.",
-      "url": "https://krisala-portfolio.example/projects/41-earth/",
+      "url": "https://krisalatownships.pages.dev/projects/41-earth/",
       "sameAs": [
         "https://krisala.com/"
       ],
       "image": [
-        "https://krisala-portfolio.example/assets/sky-balcony.jpg",
-        "https://krisala-portfolio.example/assets/amenity-clubhouse.jpg",
-        "https://krisala-portfolio.example/assets/sky-balcony.jpg",
-        "https://krisala-portfolio.example/assets/interiors-signature.jpg"
+        "https://krisalatownships.pages.dev/assets/sky-balcony.jpg",
+        "https://krisalatownships.pages.dev/assets/amenity-clubhouse.jpg",
+        "https://krisalatownships.pages.dev/assets/sky-balcony.jpg",
+        "https://krisalatownships.pages.dev/assets/interiors-signature.jpg"
       ],
       "address": {
         "@type": "PostalAddress",
@@ -122,28 +122,28 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://krisala-portfolio.example/"
+          "item": "https://krisalatownships.pages.dev/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Projects",
-          "item": "https://krisala-portfolio.example/projects/"
+          "item": "https://krisalatownships.pages.dev/projects/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "41 Earth",
-          "item": "https://krisala-portfolio.example/projects/41-earth/"
+          "item": "https://krisalatownships.pages.dev/projects/41-earth/"
         }
       ]
     },
     {
       "@type": "Article",
-      "@id": "https://krisala-portfolio.example/projects/41-earth/#article",
+      "@id": "https://krisalatownships.pages.dev/projects/41-earth/#article",
       "headline": "41 Earth (Punawale, Pune) — Complete Project Dossier, Floor Plans, Master Layout & Guide",
       "description": "Grounded, nature-conscious living in Krisala’s delivered lineage.",
-      "image": "https://krisala-portfolio.example/assets/sky-balcony.jpg",
+      "image": "https://krisalatownships.pages.dev/assets/sky-balcony.jpg",
       "datePublished": "2027-01-01",
       "dateModified": "2027-01-01",
       "author": {
@@ -158,7 +158,7 @@
           "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
-      "mainEntityOfPage": "https://krisala-portfolio.example/projects/41-earth/"
+      "mainEntityOfPage": "https://krisalatownships.pages.dev/projects/41-earth/"
     },
     {
       "@type": "FAQPage",

@@ -276,6 +276,115 @@ const GUIDES = [
       { q: "How can NRIs and local buyers book a site visit or request the cost sheet?", a: "Visit the dedicated Krisala × Hiranandani Nagpur Township project page (/projects/krisala-hiranandani-nagpur-township/) or contact +91 91721 74141 / connect@krisala.com for the latest EOI details and private Ladgaon / Bid Borgaon Dam site visits." },
     ],
   },
+  {
+    slug: "wardha-road-mihan-new-nagpur-ibfc-investment-guide",
+    title: "Wardha Road, MIHAN & New Nagpur IBFC: 2027 Real Estate Investment Guide",
+    eyebrow: "Nagpur Growth Corridor",
+    readTime: "7 min read",
+    summary: "Why Nagpur’s Wardha Road (NH-44), MIHAN SEZ, Samruddhi Mahamarg, and New Nagpur IBFC corridor is driving demand for gated villa plots, luxury homes, and integrated golf townships.",
+    body: `
+      <h2>Why Wardha Road–MIHAN Leads Nagpur’s Structural Real Estate Cycle</h2>
+      <p>Positioned at India’s geographic center, <strong>South–West Nagpur</strong> along <strong>Wardha Road (NH-44)</strong> and <strong>MIHAN SEZ</strong> has evolved from a suburban stretch into Central India’s premier institutional, aviation, and corporate corridor. With the planned <strong>New Nagpur International Business &amp; Financial Corridor (IBFC)</strong> and direct linkage to the <strong>Samruddhi Mahamarg</strong> expressway, land and lifestyle residential demand around <strong>Ladgaon</strong> and <strong>Bid Borgaon Dam</strong> has entered a multi-decade expansion phase.</p>
+      <h3>Key Growth Catalysts Anchoring Demand</h3>
+      <ul>
+        <li><strong>MIHAN SEZ Employment Engine:</strong> Major IT, aerospace, and logistics campuses including TCS, Infosys, HCL, and Tech Mahindra create durable executive housing demand.</li>
+        <li><strong>National Institutions:</strong> Proximity to <strong>AIIMS Nagpur</strong>, <strong>IIM Nagpur</strong>, and <strong>MNLU Nagpur</strong> anchors year-round end-user stability and rental resilience.</li>
+        <li><strong>Multi-Modal Connectivity:</strong> Direct access to <strong>Dr. Babasaheb Ambedkar International Airport</strong>, <strong>Nagpur Metro Orange Line</strong>, <strong>NH-44</strong>, and the <strong>Samruddhi Mahamarg</strong> (approx. 10–12 km from the Ladgaon / Bid Borgaon Dam belt).</li>
+        <li><strong>Sports &amp; Civic Infrastructure:</strong> <strong>VCA Stadium Jamtha</strong> and arterial expansion along Wardha Road continue to lift neighborhood livability and land values.</li>
+      </ul>
+      <h3>Why Integrated Branded Townships Outperform Unorganized Layouts</h3>
+      <p>When evaluating <strong>plots near MIHAN</strong> or <strong>property on Wardha Road Nagpur</strong>, discerning buyers increasingly differentiate between standalone unorganized layouts and master-planned gated communities. Developments such as the <a href="../../projects/krisala-hiranandani-nagpur-township/">Krisala × Hiranandani Nagpur Township</a> (~97–105+ acres, ~16–20 acre championship golf course, ~42,000 sq. ft. clubhouses, underground utilities) offer institutional governance, clear infrastructure delivery, and superior long-term resale liquidity.</p>
+      <p>Explore the <a href="../../locations/nagpur/">Nagpur (Wardha Rd–MIHAN) Corridor Hub</a>, read the complete <a href="../krisala-hiranandani-nagpur-township-guide/">2027 Nagpur Township Buyer Guide</a>, or estimate statutory stamp duty and financing via the <a href="../../emi-calculator/">EMI Calculator</a>.</p>
+    `,
+    faqs: [
+      { q: "Why is Wardha Road–MIHAN considered Nagpur’s top investment corridor?", a: "It combines MIHAN SEZ corporate campuses, AIIMS/IIM/MNLU national institutions, Nagpur International Airport, Nagpur Metro access, NH-44, and Samruddhi Mahamarg connectivity in one integrated growth belt." },
+      { q: "What is the New Nagpur IBFC corridor?", a: "The International Business & Financial Corridor (IBFC) is planned as New Nagpur’s marquee commercial, financial, and residential expansion axis connecting Wardha Road–MIHAN toward Samruddhi Mahamarg." },
+      { q: "How should investors compare plots near MIHAN and Wardha Road?", a: "Evaluate NA conversion and title clarity, master-planned underground utilities, gated security, clubhouse/green-space ratio, developer delivery track record, and phase-wise MahaRERA verification." },
+      { q: "Which branded golf township is planned in the Wardha Road–MIHAN belt?", a: "The ~₹2,100 Crore Krisala × Hiranandani Nagpur Township (associated with Eleva by Hiranandani) at Ladgaon / Bid Borgaon Dam spans ~97–105+ acres with a ~16–20 acre championship golf course." },
+    ],
+  },
+  {
+    slug: "luxury-plots-vs-villas-nagpur-buyer-guide",
+    title: "Luxury NA Villa Plots vs. Neoclassical Villas in Nagpur: Complete Buyer Guide",
+    eyebrow: "Nagpur Property Comparison",
+    readTime: "6 min read",
+    summary: "Should you buy a custom NA villa plot or a turnkey 3 & 4 BHK neoclassical villa at Wardha Road–MIHAN, Nagpur? Compare budget, possession, customization, rental yield & long-term ROI.",
+    body: `
+      <h2>Deciding Between Land Ownership and Turnkey Villa Living in New Nagpur</h2>
+      <p>Within gated luxury communities such as the <a href="../../projects/krisala-hiranandani-nagpur-township/">Krisala × Hiranandani Nagpur Township</a> at Ladgaon / Bid Borgaon Dam, buyers typically weigh two complementary asset classes: <strong>custom NA residential villa plots</strong> and <strong>turnkey neoclassical 3 &amp; 4 BHK villas &amp; townhouses</strong>. Both sit inside the same ~97–105+ acre golf &amp; lakeside master plan, yet serve distinct financial timelines and lifestyle goals.</p>
+      <h3>Side-by-Side Buyer Comparison</h3>
+      <ul>
+        <li><strong>Indicative Entry Ticket:</strong> Villa plots (1,200–2,400+ sq. ft.) start indicatively at <strong>₹75 Lakh+</strong>; 3 &amp; 4 BHK independent villas/townhouses (2,200–3,500+ sq. ft.) start indicatively at <strong>₹2.5 Crore+</strong>.</li>
+        <li><strong>Customization Freedom:</strong> Plots allow bespoke architectural planning, private setbacks, and phased construction timelines. Villas deliver cohesive neoclassical elevations with zero construction management overhead.</li>
+        <li><strong>Maintenance &amp; Carrying Cost:</strong> Unbuilt plots carry lower interim maintenance, making them attractive for NRIs and long-horizon land appreciation. Finished villas offer immediate family livability and executive rental potential once handed over.</li>
+        <li><strong>Exit Liquidity:</strong> Golf-course-facing and waterfront plots inside branded townships remain inherently scarce, while turnkey villas attract end-user families relocating for MIHAN, AIIMS, IIM, or aviation leadership roles.</li>
+      </ul>
+      <h3>Who Should Choose What?</h3>
+      <p><strong>Choose a Villa Plot</strong> if you want a lower initial entry outlay, long-term capital appreciation along Samruddhi Mahamarg / IBFC, or plan to design a custom multi-generational home over 3–7 years. <strong>Choose a Neoclassical Villa</strong> if you prioritize move-in architectural consistency, immediate lifestyle access to the ~42,000 sq. ft. clubhouses, and turnkey handover.</p>
+      <p>Review indicative blueprints on the <a href="../../projects/krisala-hiranandani-nagpur-township/">Nagpur Township Project Page</a> or model loan outflow on the <a href="../../emi-calculator/">EMI &amp; Stamp Duty Calculator</a>.</p>
+    `,
+    faqs: [
+      { q: "What is the price difference between plots and villas at Krisala Hiranandani Nagpur?", a: "Indicative pre-launch pricing starts at ₹75 Lakh+ for custom residential plots (1,200–2,400+ sq. ft.) and ₹2.5 Crore+ for neoclassical 3 & 4 BHK independent villas/townhouses (2,200–3,500+ sq. ft.)." },
+      { q: "Which gives better appreciation in Nagpur — villa plots or built villas?", a: "Plots typically offer lower holding costs and high land-value sensitivity during infrastructure growth phases, while turnkey villas provide both capital growth and eventual executive rental income." },
+      { q: "Are both options inside the same gated golf township master plan?", a: "Yes — both residential plots and neoclassical villas share the ~97–105+ acre Ladgaon / Bid Borgaon Dam master plan featuring the ~16–20 acre golf course, lakefront promenade, and ~42,000 sq. ft. clubhouses." },
+      { q: "Can NRIs purchase NA residential plots or villas in Nagpur?", a: "NRIs and OCIs may purchase residential plots and completed residential villas/apartments in India in compliance with FEMA guidelines and official MahaRERA documentation." },
+    ],
+  },
+  {
+    slug: "krisala-hiranandani-north-hinjawadi-vs-nagpur-township",
+    title: "Krisala × Hiranandani North Hinjawadi (Pune) vs. Nagpur Township: Side-by-Side Comparison",
+    eyebrow: "Flagship Township Showdown",
+    readTime: "7 min read",
+    summary: "Compare Krisala × Hiranandani’s two landmark ~105-acre integrated townships: North Hinjawadi (West Pune IT Hub) vs. Wardha Rd–MIHAN (New Nagpur Golf & Lakeside Township).",
+    body: `
+      <h2>Two Flagship ~105-Acre Townships, One Joint-Venture Pedigree</h2>
+      <p>The strategic partnership between <strong>Krisala Developers</strong> and <strong>Hiranandani Communities</strong> spans two of Maharashtra’s highest-conviction urban growth corridors: <a href="../../projects/krisala-hiranandani-township/">Krisala × Hiranandani North Hinjawadi Township</a> in West Pune and <a href="../../projects/krisala-hiranandani-nagpur-township/">Krisala × Hiranandani Nagpur Township</a> at Ladgaon / Bid Borgaon Dam, Wardha Rd–MIHAN.</p>
+      <h3>Strategic Comparison Overview</h3>
+      <ul>
+        <li><strong>Scale &amp; Master Planning:</strong> Both span ~97–105+ acres as integrated luxury townships with underground utilities, landscaped boulevards, and resort-grade destination clubhouses.</li>
+        <li><strong>Primary Economic Anchor:</strong> <em>North Hinjawadi (Pune)</em> is anchored by Rajiv Gandhi Infotech Park (Phases 1–3), Pune Metro Line 3, and the Mumbai–Pune Expressway. <em>Nagpur Township (Wardha Rd–MIHAN)</em> is anchored by MIHAN SEZ, New Nagpur IBFC, AIIMS/IIM/MNLU, Nagpur Airport, and Samruddhi Mahamarg.</li>
+        <li><strong>Signature Landscape Identity:</strong> <em>North Hinjawadi</em> focuses on urban-forest township living across residential towers, villas, and NA plots. <em>Nagpur</em> introduces Central India’s first ~16–20 acre championship golf course bordered by Bid Borgaon Dam.</li>
+        <li><strong>Buyer Horizon:</strong> Pune appeals strongly to IT/corporate families seeking immediate urban connectivity and established rental markets. Nagpur appeals to early-cycle township investors, Vidarbha/Central India luxury upgraders, and golf-lifestyle villa/plot buyers.</li>
+      </ul>
+      <p>Use our interactive <a href="../../compare/">3-Project Side-by-Side Comparison Tool</a> to inspect MahaRERA status, configurations, connectivity, and highlights directly across both townships plus any third Krisala development.</p>
+    `,
+    faqs: [
+      { q: "Are both North Hinjawadi and Nagpur townships joint ventures with Hiranandani Communities?", a: "Yes — both ~105-acre flagship developments unite Krisala Developers with Hiranandani Communities to deliver institutional-scale integrated townships in Maharashtra." },
+      { q: "Which township is better for immediate IT job proximity?", a: "Krisala × Hiranandani North Hinjawadi directly serves Pune’s Rajiv Gandhi Infotech Park IT corridor, making it ideal for Pune IT professionals and established rental demand." },
+      { q: "Which township features a championship golf course and lakeside frontage?", a: "The Krisala × Hiranandani Nagpur Township at Ladgaon / Bid Borgaon Dam features Central India’s first ~16–20 acre championship golf course paired with waterfront promenade views." },
+      { q: "Where can I compare both townships side by side?", a: "Open the interactive Comparison Tool at /compare/ to inspect specs, connectivity, configurations, and status side by side." },
+    ],
+  },
+  {
+    slug: "home-loan-emi-stamp-duty-guide-maharashtra-2027",
+    title: "Home Loan, EMI & Stamp Duty Planning Guide for Maharashtra Buyers (Pune & Nagpur 2027)",
+    eyebrow: "Finance & Statutory Costs",
+    readTime: "6 min read",
+    summary: "Plan your total property acquisition budget in Pune, PCMC & Nagpur: stamp duty (7% men / 6% women), ₹30,000 registration cap, down payment, EMI buffer & GST rules.",
+    body: `
+      <h2>Budgeting Beyond the Base Agreement Value in Maharashtra</h2>
+      <p>Whether you are purchasing a 2 or 3 BHK residence in Tathawade, Hinjawadi, or Wakad, or evaluating a pre-launch villa plot or neoclassical villa at Wardha Road–MIHAN, Nagpur, your true acquisition cost extends beyond the developer’s base price. Planning statutory charges and EMI buffers up front prevents last-minute liquidity surprises at registration.</p>
+      <h3>Core Statutory Charges in Pune, PCMC &amp; Nagpur</h3>
+      <ul>
+        <li><strong>Stamp Duty (Maharashtra):</strong> Generally <strong>7%</strong> for male/joint non-woman-only buyers (including local body tax &amp; metro cess where applicable) and <strong>6%</strong> under the 1% women homebuyer concession (subject to prevailing state notifications and resale/lock-in rules).</li>
+        <li><strong>Registration Fee:</strong> Typically 1% of agreement value, capped at <strong>₹30,000</strong> for properties valued above ₹30 Lakh.</li>
+        <li><strong>GST (Under-Construction Properties):</strong> Applicable on under-construction residential agreements as per current GST slabs; ready-to-move properties with OC and pure NA land plots follow distinct GST treatment — always confirm on the official cost sheet.</li>
+      </ul>
+      <h3>Healthy Home Loan &amp; EMI Planning Rules</h3>
+      <ul>
+        <li>Keep total monthly EMIs comfortably within <strong>35–40% of net household income</strong> so interest-rate fluctuations remain manageable.</li>
+        <li>Factor in <strong>15–20% down payment</strong> plus statutory stamp duty and registration charges in liquid savings before EOI or booking.</li>
+        <li>Compare milestone-linked payment plans against subvention or possession-linked offers only after verifying phase-wise MahaRERA approvals.</li>
+      </ul>
+      <p>Run instant loan, interest, and stamp-duty scenarios using our interactive <a href="../../emi-calculator/">Pune &amp; Nagpur EMI + Stamp Duty Calculator</a>, then compare shortlisted projects inside the <a href="../../compare/">Comparison Tool</a>.</p>
+    `,
+    faqs: [
+      { q: "What is the stamp duty rate in Pune and Nagpur in 2027?", a: "Maharashtra generally levies 7% total stamp duty (including local cesses where applicable) for male buyers and 6% with the 1% women homebuyer concession. Always verify the prevailing rate on the IGR Maharashtra portal at registration." },
+      { q: "What is the maximum registration fee in Maharashtra?", a: "For residential properties valued above ₹30 Lakh, the Maharashtra registration fee is capped at ₹30,000." },
+      { q: "Do completed properties or NA plots attract GST?", a: "Completed properties with an Occupancy Certificate (OC) and pure residential land plots generally have different GST treatment than under-construction apartments. Confirm exact applicability with your tax advisor and developer cost sheet." },
+      { q: "Where can I calculate EMI and stamp duty together?", a: "Use the interactive calculator at /emi-calculator/ to model principal, interest rate, tenure, monthly EMI, total interest, and Maharashtra stamp duty side by side." },
+    ],
+  },
 ];
 
 function buildGuidePage(g) {

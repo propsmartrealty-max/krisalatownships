@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Krisala Padmaja — Krisala Developers Dedicated Entity Feed</title>
+    <link>https://krisala-portfolio.example/projects/krisala-padmaja/</link>
+    <description>Krisala Padmaja (Tathawade, Pune) — Thoughtful family homes delivered in Tathawade’s thriving hub. Residential Apartments | 680 – 1,450 Sq. Ft. | Delivered Community.</description>
+    <language>en-IN</language>
+    <lastBuildDate>Fri, 01 Jan 2027 13:30:00 GMT</lastBuildDate>
+    <atom:link href="https://krisala-portfolio.example/projects/krisala-padmaja/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Krisala Padmaja Overview &amp; Architectural Guide — Completed</title>
+      <link>https://krisala-portfolio.example/projects/krisala-padmaja/#article</link>
+      <guid isPermaLink="true">https://krisala-portfolio.example/projects/krisala-padmaja/#article</guid>
+      <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
+      <category>Residential</category>
+      <description>A proud delivered landmark in Tathawade, celebrating the warmth of neighborhood living backed by Krisala’s transparent legacy.</description>
+    </item>
+    <item>
+      <title>Krisala Padmaja Floor Plans, Carpet Area &amp; Master Layout</title>
+      <link>https://krisala-portfolio.example/projects/krisala-padmaja/#plans</link>
+      <guid isPermaLink="true">https://krisala-portfolio.example/projects/krisala-padmaja/#plans</guid>
+      <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
+      <category>Floor Plans</category>
+      <description>Configurations: Residential Apartments. Carpet / Plot range: 680 – 1,450 Sq. Ft.. Precincts: Residential Towers, Central Clubhouse, Signature Wing, Botanical Podium, Grand Arrival &amp; Retail.</description>
+    </item>
+    <item>
+      <title>Krisala Padmaja Technical Specs &amp; MahaRERA Artifacts</title>
+      <link>https://krisala-portfolio.example/projects/krisala-padmaja/#artifacts</link>
+      <guid isPermaLink="true">https://krisala-portfolio.example/projects/krisala-padmaja/#artifacts</guid>
+      <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
+      <category>Specifications</category>
+      <description>Status: Completed. Registration: Delivered Community. Location: Tathawade, Pune.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Krisala Developers — Complete Architectural Portfolio | Pune &amp; PCMC</title>
+  <meta name="description" content="Explore the sweeping architectural portfolio of Krisala Developers across Pune &amp; PCMC: integrated townships, 41 Series luxury residences, commercial hubs, and Bali-inspired NA villa plots.">
+  <meta property="og:title" content="Krisala Developers — Architectural Portfolio">
+  <meta property="og:description" content="15+ years, 20+ delivered projects, 10.5M+ sq. ft. under development, and 9,000+ happy families across West Pune.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="https://krisala.com/icon.svg?43c79a3c4fe2c209">
+  <link rel="apple-touch-icon" href="https://krisala.com/apple-icon.png?58fb94a4a79d3397">
+  <link rel="alternate" type="application/rss+xml" title="Krisala Developers Portfolio Feed" href="feed.xml">
+  <link rel="alternate" type="application/feed+json" title="Krisala Developers JSON Feed" href="projects-feed.json">
+  <meta property="og:image" content="https://krisala.com/about-image.webp">
+  <link rel="preload" as="image" href="assets/hero-township.jpg" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Custom Architectural Cursor -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Reading Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Cinematic Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <img src="https://krisala.com/krisala-white-logo.webp" onerror="this.onerror=null;this.src='assets/krisala-logo.svg'" alt="Krisala Developers" style="width:220px; height:auto;">
+    <img src="https://krisala.com/krisala-tagline.svg" onerror="this.style.display='none'" alt="Innovating Lifespaces" style="width:180px; height:auto; opacity:0.85;">
+    <div class="preloader-bar"></div>
+    <div class="preloader-sub">Architectural Portfolio &bull; Pune</div>
+  </div>
+
+  <!-- Sticky Glass Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-inner">
+      <a href="#top" class="brand-logo" aria-label="Krisala Developers Home">
+        <img src="https://krisala.com/krisala-white-logo.webp" onerror="this.onerror=null;this.src='assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="42" style="display:block; object-fit:contain;">
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#township">Township</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#corridors">Corridors</a></li>
+          <li><a href="#legacy">Legacy</a></li>
+          <li><a href="#leadership">Leadership</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-outline btn-sm" id="openInquiryNav">Private Visit</button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="top">
+      <div class="hero-media">
+        <img src="assets/hero-township.jpg" alt="Aerial dusk view of Krisala x Hiranandani 105-acre integrated township in North Hinjawadi, Pune" fetchpriority="high" decoding="async" width="1920" height="1080">
+      </div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <canvas class="blueprint-canvas" id="blueprintCanvas" aria-hidden="true"></canvas>
+
+      <div class="hero-content">
+        <div class="container">
+          <div class="hero-grid">
+            <div>
+              <p class="eyebrow">Est. Pune &amp; PCMC &bull; The 41 Standard</p>
+              <h1 class="hero-title">
+                Sculpting Pune’s
+                <em>Most Enduring Skylines.</em>
+              </h1>
+              <p class="hero-subtitle">
+                From the 105-acre Krisala &times; Hiranandani resort-style township to the iconic 41 Series,
+                Bali-inspired NA villa plots, and high-street commercial landmarks — explore every chapter
+                of our 22-project architectural legacy.
+              </p>
+              <div class="hero-cta-row">
+                <a href="#portfolio" class="btn btn-solid">Explore All 25 Projects &rarr;</a>
+                <a href="#township" class="btn btn-outline">Flagship Township</a>
+              </div>
+            </div>
+
+            <aside class="hero-meta-card">
+              <div class="hero-meta-label">Flagship Collaboration</div>
+              <div class="hero-meta-title">Krisala &times; Hiranandani Township</div>
+              <p class="hero-meta-desc">
+                105 acres in North Hinjawadi with ~70% open greens, targeting IGBC Green Townships
+                Platinum certification. Precincts: Everland, Everlyn, Arcadia &amp; ICON, and The Colosseum.
+              </p>
+              <a href="#township" class="hero-meta-link">Inspect Master Plan &rarr;</a>
+            </aside>
+          </div>
+        </div>
+      </div>
+
+      <!-- Animated Stats Strip -->
+      <div class="stats-strip" id="statsStrip">
+        <div class="container">
+          <div class="stats-grid" id="statsGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gold Marquee Band -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Krisala &times; Hiranandani Township</span><span>&bull;</span>
+        <span>Krisala Aventis</span><span>&bull;</span>
+        <span>41 Luxovert</span><span>&bull;</span>
+        <span>Krisala ZOY&#8314;</span><span>&bull;</span>
+        <span>41 Zillenia</span><span>&bull;</span>
+        <span>Land of Dreams</span><span>&bull;</span>
+        <span>41 Cosmo NXT</span><span>&bull;</span>
+        <span>41 Evoke</span><span>&bull;</span>
+        <span>41 Commune</span><span>&bull;</span>
+        <span>41 West World</span><span>&bull;</span>
+        <span>41 CityHub</span><span>&bull;</span>
+        <span>41 Estera</span><span>&bull;</span>
+        <span>Krisala &times; Hiranandani Township</span><span>&bull;</span>
+        <span>Krisala Aventis</span><span>&bull;</span>
+        <span>41 Luxovert</span><span>&bull;</span>
+        <span>Krisala ZOY&#8314;</span><span>&bull;</span>
+        <span>41 Zillenia</span><span>&bull;</span>
+        <span>Land of Dreams</span><span>&bull;</span>
+        <span>41 Cosmo NXT</span><span>&bull;</span>
+        <span>41 Evoke</span><span>&bull;</span>
+        <span>41 Commune</span><span>&bull;</span>
+        <span>41 West World</span><span>&bull;</span>
+        <span>41 CityHub</span><span>&bull;</span>
+        <span>41 Estera</span><span>&bull;</span>
+      </div>
+    </div>
+
+    <!-- ==================== FLAGSHIP TOWNSHIP SPOTLIGHT ==================== -->
+    <section class="section section-dark" id="township">
+      <div class="container">
+        <div class="reveal">
+          <p class="eyebrow">Signature Joint Venture &bull; North Hinjawadi</p>
+          <h2 class="section-title">Krisala &times; Hiranandani <em>Township</em></h2>
+          <p class="section-lead">
+            A monumental 105-acre integrated, resort-style ecosystem crafted by two icons of Indian
+            real estate. Select any residential precinct below or on the schematic master plan to inspect its vision.
+          </p>
+        </div>
+
+        <div class="township-grid reveal reveal-delay-1">
+          <div>
+            <div class="phase-tabs" id="phaseTabs" role="tablist" aria-label="Township Phases"></div>
+            <article class="township-card" id="townshipCard"></article>
+          </div>
+
+          <div class="masterplan-panel">
+            <div class="mp-header">
+              <h3>Interactive Precinct Plan</h3>
+              <span>105 ACRES &bull; DARUMBRE</span>
+            </div>
+            <svg class="masterplan-svg" viewBox="0 0 760 440" role="img" aria-label="Schematic master plan of Krisala x Hiranandani Township precincts">
+              <!-- Outer Township Boundary -->
+              <path d="M 90 120 Q 220 45 450 58 Q 665 72 690 215 Q 685 365 490 392 Q 250 412 120 330 Q 42 250 90 120 Z"
+                    fill="rgba(90, 143, 111, 0.08)" stroke="rgba(200, 164, 107, 0.35)" stroke-width="1.5" stroke-dasharray="6 5" />
+              <!-- Internal Boulevard Spine -->
+              <path d="M 110 265 Q 290 225 460 220 T 680 205"
+                    fill="none" stroke="rgba(200, 164, 107, 0.35)" stroke-width="2" />
+              <path d="M 380 65 Q 395 190 420 388"
+                    fill="none" stroke="rgba(200, 164, 107, 0.25)" stroke-width="1.5" />
+              <!-- Green Ecological Zones -->
+              <ellipse cx="220" cy="300" rx="75" ry="42" fill="rgba(90, 143, 111, 0.16)" stroke="rgba(90, 143, 111, 0.4)" />
+              <text x="220" y="304" text-anchor="middle" fill="#9ae6b4" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="1.5">CENTRAL GREENS</text>
+              <ellipse cx="565" cy="115" rx="68" ry="30" fill="rgba(107, 165, 200, 0.14)" stroke="rgba(107, 165, 200, 0.35)" />
+              <text x="565" y="119" text-anchor="middle" fill="#bee3f8" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="1.5">LAKE &amp; PROMENADE</text>
+              <!-- Grid Reference Lines -->
+              <text x="135" y="100" fill="rgba(200,164,107,0.45)" font-family="JetBrains Mono, monospace" font-size="8">NORTH HINJAWADI &bull; 18.62&deg;N</text>
+              <g id="mpNodes"></g>
+            </svg>
+            <div class="mp-legend">
+              <div class="mp-legend-item"><span class="mp-dot"></span>Residential Precinct</div>
+              <div class="mp-legend-item"><span class="mp-dot green"></span>~70% Open &amp; Green Cover</div>
+              <div class="mp-legend-item"><span class="mp-dot blue"></span>Water &amp; Leisure Edge</div>
+              <div class="mp-legend-item"><span class="mp-dot" style="background:#e0c28f"></span>Click node to switch phase</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== COMPLETE PORTFOLIO EXPLORER ==================== -->
+    <section class="section section-light" id="portfolio">
+      <div class="container">
+        <div class="portfolio-head reveal">
+          <div>
+            <p class="eyebrow">The Complete Archive &bull; 2011–2032</p>
+            <h2 class="section-title">Master <em>Portfolio</em></h2>
+            <p class="section-lead">
+              Every residential enclave, commercial address, integrated township, and plotted sanctuary
+              spanning Pune &amp; PCMC. Click any project to open its complete architectural dossier.
+            </p>
+          </div>
+          <div class="portfolio-count-box">
+            <strong id="projectCount">22</strong> Projects Displayed
+          </div>
+        </div>
+
+        <!-- Interactive Filter Toolbar -->
+        <div class="filter-toolbar reveal reveal-delay-1">
+          <div class="filter-row">
+            <div class="category-tabs" id="categoryTabs" role="tablist" aria-label="Filter by category">
+              <button type="button" class="cat-btn active" data-cat="All">All</button>
+              <button type="button" class="cat-btn" data-cat="Township">Township</button>
+              <button type="button" class="cat-btn" data-cat="Residential">Residential</button>
+              <button type="button" class="cat-btn" data-cat="Commercial">Commercial</button>
+              <button type="button" class="cat-btn" data-cat="Plotted">Plotted</button>
+            </div>
+
+            <div class="toolbar-controls">
+              <select id="statusFilter" class="filter-select" aria-label="Filter by status">
+                <option value="All">All Statuses</option>
+                <option value="New Launch">New Launch</option>
+                <option value="Ongoing">Ongoing</option>
+                <option value="Completed">Delivered</option>
+                <option value="Sold Out">Sold Out</option>
+              </select>
+
+              <select id="corridorFilter" class="filter-select" aria-label="Filter by location corridor">
+                <option value="All">All Corridors</option>
+                <option value="Tathawade">Tathawade</option>
+                <option value="Hinjawadi">Hinjawadi</option>
+                <option value="Punawale">Punawale</option>
+                <option value="Wakad">Wakad</option>
+                <option value="Ravet">Ravet</option>
+                <option value="Balewadi">Balewadi</option>
+                <option value="Mamurdi">Mamurdi</option>
+                <option value="Hadapsar">Hadapsar</option>
+                <option value="Vadgaon-Lonavala">Vadgaon–Lonavala</option>
+              </select>
+
+              <input type="search" id="searchInput" class="filter-search" placeholder="Search project, config..." aria-label="Search projects">
+
+              <div class="view-toggle" role="group" aria-label="Switch layout view">
+                <button type="button" class="view-btn active" id="viewGridBtn" data-view="grid">Grid</button>
+                <button type="button" class="view-btn" id="viewListBtn" data-view="list">Index</button>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex; justify-content:space-between; align-items:center; min-height:20px;">
+            <span id="activeFilterSummary" style="font-family:var(--font-mono); font-size:0.66rem; letter-spacing:0.14em; color:var(--ink-dark-muted); text-transform:uppercase;">
+              Showing entire Krisala Developers collection
+            </span>
+            <button type="button" class="reset-btn" id="resetFiltersBtn">Reset Filters</button>
+          </div>
+        </div>
+
+        <!-- Dynamic Projects Grid -->
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE GROWTH CORRIDOR MAP ==================== -->
+    <section class="section section-dark-alt" id="corridors">
+      <div class="container">
+        <div class="reveal">
+          <p class="eyebrow">Geographic Footprint &bull; West to East Pune</p>
+          <h2 class="section-title">Strategic <em>Growth Corridors</em></h2>
+          <p class="section-lead">
+            Anchored along the Mumbai–Pune Expressway, NH-48 bypass, and Pune Metro spine.
+            Select any micro-market node to explore Krisala landmarks located there.
+          </p>
+        </div>
+
+        <div class="corridor-layout reveal reveal-delay-1">
+          <div class="map-frame">
+            <svg class="corridor-svg" viewBox="0 0 900 470" role="img" aria-label="Interactive vector map of Krisala Developers growth corridors across Pune">
+              <!-- Expressway Spine -->
+              <path d="M 40 70 Q 210 140 360 190 T 590 345 T 870 415"
+                    fill="none" stroke="rgba(200,164,107,0.45)" stroke-width="2.5" stroke-dasharray="10 6" />
+              <text x="65" y="55" fill="rgba(200,164,107,0.65)" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.8">MUMBAI–PUNE EXPRESSWAY &amp; NH-48 SPINE</text>
+              <!-- Proposed Ring Road Arc -->
+              <path d="M 160 350 Q 280 420 440 390 T 720 260"
+                    fill="none" stroke="rgba(107,165,200,0.3)" stroke-width="1.5" stroke-dasharray="4 6" />
+              <text x="200" y="425" fill="rgba(107,165,200,0.6)" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="1.5">IT PARK &amp; METRO TRANSIT AXIS</text>
+              <!-- Dynamic Corridor Nodes -->
+              <g id="corridorNodes"></g>
+            </svg>
+          </div>
+
+          <aside class="corridor-info-card" id="corridorInfoCard"></aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PHILOSOPHY & TIMELINE ==================== -->
+    <section class="section section-light-alt" id="legacy">
+      <div class="container">
+        <div class="reveal">
+          <p class="eyebrow">Philosophy &amp; Evolution</p>
+          <h2 class="section-title">Beyond Four Walls: <em>The 41 Ethos</em></h2>
+          <blockquote class="philosophy-quote">
+            “A home should be much more than just four walls — it should be the foundation of a life
+            well lived, thoughtfully designed, responsibly built, and created around the people who live in it.”
+          </blockquote>
+        </div>
+
+        <div class="timeline-list reveal reveal-delay-1" id="timelineList"></div>
+      </div>
+    </section>
+
+    <!-- ==================== LEADERSHIP ==================== -->
+    <section class="section section-dark" id="leadership">
+      <div class="container">
+        <div class="reveal">
+          <p class="eyebrow">Stewards of Vision</p>
+          <h2 class="section-title">The <em>Leadership</em></h2>
+          <p class="section-lead">
+            Guided by values of trust, integrity, innovation, and collaboration — carrying forward a
+            multi-generational commitment to Pune’s urban excellence.
+          </p>
+        </div>
+
+        <div class="leadership-grid reveal reveal-delay-1" id="leadershipGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#top" class="brand-logo" style="margin-bottom:20px; display:inline-block;">
+            <img src="https://krisala.com/krisala-white-logo.webp" onerror="this.onerror=null;this.src='assets/krisala-logo.svg'" alt="Krisala Developers" width="176" height="46" loading="lazy" style="object-fit:contain;">
+          </a>
+          <p style="font-size:0.88rem; color:var(--ink-light-muted); max-width:34ch;">
+            Shaping West Pune’s most admired residential, integrated township, commercial, and plotted
+            communities for over 15 years.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Portfolio</h3>
+          <ul class="footer-links">
+            <li><button type="button" data-footer-cat="Township">Integrated Townships</button></li>
+            <li><button type="button" data-footer-cat="Residential">41 Series Residential</button></li>
+            <li><button type="button" data-footer-cat="Commercial">Commercial &amp; Studios</button></li>
+            <li><button type="button" data-footer-cat="Plotted">Plotted Developments</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigate</h3>
+          <ul class="footer-links">
+            <li><a href="projects/index.html">All 25 Projects Directory</a></li>
+            <li><a href="#township">Krisala &times; Hiranandani</a></li>
+            <li><a href="#corridors">Growth Corridors</a></li>
+            <li><a href="sitemap.xml">XML Sitemap</a></li>
+            <li><a href="feed.xml">RSS Editorial Feed</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Corporate Headquarters</h3>
+          <div class="footer-contact-item">
+            <strong>Krisala Developers Pvt. Ltd.</strong>
+            Office No. B1001, B1002 &amp; B1003, Floor 10, Wing B,<br>
+            Amar Business Zone, Swati Park, Veerbhadra Nagar,<br>
+            Baner, Pune, Maharashtra – 411045
+          </div>
+          <div class="footer-contact-item">
+            <strong>Helpline &amp; Connect</strong>
+            <a href="tel:+919172174141">+91 91721 74141</a> &bull;
+            <a href="mailto:connect@krisala.com">connect@krisala.com</a>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" id="openInquiryFooter" style="margin-top:8px;">Schedule Private Consultation</button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2027 Krisala Developers Pvt. Ltd. Portfolio Showcase. Reference: krisala.com</span>
+        <span>All specifications &amp; renders are illustrative architectural representations.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT DOSSIER DIALOG ==================== -->
+  <dialog class="dossier-dialog" id="dossierDialog" aria-labelledby="dossierTitle">
+    <button type="button" class="dossier-close" id="dossierClose" aria-label="Close project dossier">&times;</button>
+    <div id="dossierContent"></div>
+  </dialog>
+
+  <!-- ==================== PRIVATE CONSULTATION DRAWER ==================== -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer-panel" id="drawerPanel" aria-label="Private Site Visit Inquiry">
+    <div class="drawer-top">
+      <div>
+        <div class="eyebrow" style="margin-bottom:6px;">Private Advisory</div>
+        <h2 style="font-family:var(--font-display); font-size:2rem; font-weight:400;">Book a Consultation</h2>
+      </div>
+      <button type="button" class="drawer-close" id="drawerClose" aria-label="Close inquiry drawer">&times;</button>
+    </div>
+
+    <form id="inquiryForm">
+      <div class="form-group">
+        <label for="inqProject">Project of Interest</label>
+        <select id="inqProject" class="form-control" required></select>
+      </div>
+      <div class="form-group">
+        <label for="inqName">Full Name</label>
+        <input type="text" id="inqName" class="form-control" placeholder="e.g., Aarav Deshmukh" required>
+      </div>
+      <div class="form-group">
+        <label for="inqPhone">Phone Number</label>
+        <input type="tel" id="inqPhone" class="form-control" placeholder="+91 98XXXXXXXX" required>
+      </div>
+      <div class="form-group">
+        <label for="inqEmail">Email Address</label>
+        <input type="email" id="inqEmail" class="form-control" placeholder="you@domain.com" required>
+      </div>
+      <div class="form-group">
+        <label for="inqSlot">Preferred Visit Mode</label>
+        <select id="inqSlot" class="form-control">
+          <option>Private Site Tour (In-Person)</option>
+          <option>Executive Experience Gallery Visit</option>
+          <option>Virtual Video Walkthrough</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-solid" style="width:100%; margin-top:8px;">Request Private Callback</button>
+      <p style="margin-top:14px; font-size:0.74rem; color:var(--ink-light-muted); text-align:center;">
+        Direct Desk: +91 91721 74141 &bull; connect@krisala.com
+      </p>
+    </form>
+
+    <div class="form-confirm" id="formConfirm">
+      <h3>Request Registered</h3>
+      <p style="color:var(--ink-light-muted); font-size:0.9rem;" id="confirmMessage"></p>
+      <button type="button" class="btn btn-outline btn-sm" id="confirmDoneBtn" style="margin-top:20px;">Return to Portfolio</button>
+    </div>
+  </aside>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

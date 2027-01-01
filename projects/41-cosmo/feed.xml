@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>41 Cosmo — Krisala Developers Dedicated Entity Feed</title>
+    <link>https://krisala-portfolio.example/projects/41-cosmo/</link>
+    <description>41 Cosmo (Tathawade, Pune) — India’s First +0.25 Bed Residences. 2, 3 &amp; 4 BHK (+0.25 Bed) | 680 – 1,450 Sq. Ft. | Delivered Community.</description>
+    <language>en-IN</language>
+    <lastBuildDate>Fri, 01 Jan 2027 13:30:00 GMT</lastBuildDate>
+    <atom:link href="https://krisala-portfolio.example/projects/41-cosmo/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>41 Cosmo Overview &amp; Architectural Guide — Completed</title>
+      <link>https://krisala-portfolio.example/projects/41-cosmo/#article</link>
+      <guid isPermaLink="true">https://krisala-portfolio.example/projects/41-cosmo/#article</guid>
+      <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
+      <category>Residential</category>
+      <description>A pioneering Tathawade milestone that introduced flexible '+0.25' living alcoves to Pune homeowners — now a thriving delivered community.</description>
+    </item>
+    <item>
+      <title>41 Cosmo Floor Plans, Carpet Area &amp; Master Layout</title>
+      <link>https://krisala-portfolio.example/projects/41-cosmo/#plans</link>
+      <guid isPermaLink="true">https://krisala-portfolio.example/projects/41-cosmo/#plans</guid>
+      <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
+      <category>Floor Plans</category>
+      <description>Configurations: 2, 3 &amp; 4 BHK (+0.25 Bed). Carpet / Plot range: 680 – 1,450 Sq. Ft.. Precincts: Residential Towers, Central Clubhouse, Signature Wing, Botanical Podium, Grand Arrival &amp; Retail.</description>
+    </item>
+    <item>
+      <title>41 Cosmo Technical Specs &amp; MahaRERA Artifacts</title>
+      <link>https://krisala-portfolio.example/projects/41-cosmo/#artifacts</link>
+      <guid isPermaLink="true">https://krisala-portfolio.example/projects/41-cosmo/#artifacts</guid>
+      <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
+      <category>Specifications</category>
+      <description>Status: Completed. Registration: Delivered Community. Location: Tathawade, Pune.</description>
+    </item>
+  </channel>
+</rss>

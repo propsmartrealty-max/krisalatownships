@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" role="img" aria-label="Krisala Developers Logo">
+  <defs>
+    <linearGradient id="kGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6C97A"/>
+      <stop offset="50%" stop-color="#C4952D"/>
+      <stop offset="100%" stop-color="#8F6A1A"/>
+    </linearGradient>
+  </defs>
+  <!-- Architectural Diamond-K Emblem -->
+  <g transform="translate(6, 5)">
+    <rect x="2" y="2" width="46" height="46" fill="none" stroke="url(#kGold)" stroke-width="1.6"/>
+    <rect x="7" y="7" width="36" height="36" fill="none" stroke="url(#kGold)" stroke-width="0.6" opacity="0.55"/>
+    <!-- Architectural 'K' / Skyline Pillar Monogram -->
+    <path d="M16 14 V36 M16 25 L32 14 M22 21 L34 36" fill="none" stroke="url(#kGold)" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"/>
+    <!-- Subtle Elevation Base Line -->
+    <line x1="12" y1="38.5" x2="38" y2="38.5" stroke="url(#kGold)" stroke-width="1" opacity="0.75"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="68" y="31" font-family="Cormorant Garamond, Georgia, serif" font-size="25" font-weight="600" letter-spacing="5.5" fill="#F5F2EB">KRISALA</text>
+  <text x="70" y="45" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="500" letter-spacing="3.6" fill="#C4952D">DEVELOPERS • PUNE</text>
+</svg>

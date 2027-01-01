@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Krisala Central Wakad — Krisala Developers Dedicated Entity Feed</title>
+    <link>https://krisala-portfolio.example/projects/krisala-central-wakad/</link>
+    <description>Krisala Central Wakad (Wakad, Pune) — An Art Deco Landmark, Uncompromised by Form — by Padma Bhushan Ar. Hafeez Contractor. Ultra-Luxury Art Deco Residences | 680 – 1,450 Sq. Ft. | MahaRERA Registered.</description>
+    <language>en-IN</language>
+    <lastBuildDate>Fri, 01 Jan 2027 13:30:00 GMT</lastBuildDate>
+    <atom:link href="https://krisala-portfolio.example/projects/krisala-central-wakad/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Krisala Central Wakad Overview &amp; Architectural Guide — New Launch</title>
+      <link>https://krisala-portfolio.example/projects/krisala-central-wakad/#article</link>
+      <guid isPermaLink="true">https://krisala-portfolio.example/projects/krisala-central-wakad/#article</guid>
+      <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
+      <category>Residential</category>
+      <description>Krisala’s crowning luxury address in Central Wakad. Designed by legendary architect Padma Bhushan Ar. Hafeez Contractor, elevated by White Chambers concierge hospitality offering 360+ curated services, Café Four One, sky clubhouse, and a 5-year Ease Promise.</description>
+    </item>
+    <item>
+      <title>Krisala Central Wakad Floor Plans, Carpet Area &amp; Master Layout</title>
+      <link>https://krisala-portfolio.example/projects/krisala-central-wakad/#plans</link>
+      <guid isPermaLink="true">https://krisala-portfolio.example/projects/krisala-central-wakad/#plans</guid>
+      <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
+      <category>Floor Plans</category>
+      <description>Configurations: Ultra-Luxury Art Deco Residences. Carpet / Plot range: 680 – 1,450 Sq. Ft.. Precincts: Residential Towers, Central Clubhouse, Signature Wing, Botanical Podium, Grand Arrival &amp; Retail.</description>
+    </item>
+    <item>
+      <title>Krisala Central Wakad Technical Specs &amp; MahaRERA Artifacts</title>
+      <link>https://krisala-portfolio.example/projects/krisala-central-wakad/#artifacts</link>
+      <guid isPermaLink="true">https://krisala-portfolio.example/projects/krisala-central-wakad/#artifacts</guid>
+      <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
+      <category>Specifications</category>
+      <description>Status: New Launch. Registration: MahaRERA Registered. Location: Central Wakad, Pune.</description>
+    </item>
+  </channel>
+</rss>

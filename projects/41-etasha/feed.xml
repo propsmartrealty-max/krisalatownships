@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>41 Etasha — Krisala Developers Dedicated Entity Feed</title>
+    <link>https://krisala-portfolio.example/projects/41-etasha/</link>
+    <description>41 Etasha (Punawale, Pune) — Balanced everyday living in West Pune’s growth corridor. Modern Residential Homes | 680 – 1,450 Sq. Ft. | Delivered Community.</description>
+    <language>en-IN</language>
+    <lastBuildDate>Fri, 01 Jan 2027 13:30:00 GMT</lastBuildDate>
+    <atom:link href="https://krisala-portfolio.example/projects/41-etasha/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>41 Etasha Overview &amp; Architectural Guide — Completed</title>
+      <link>https://krisala-portfolio.example/projects/41-etasha/#article</link>
+      <guid isPermaLink="true">https://krisala-portfolio.example/projects/41-etasha/#article</guid>
+      <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
+      <category>Residential</category>
+      <description>Part of Krisala’s foundational 41 Series portfolio, delivered with strong spatial efficiency, abundant daylight, and dependable quality.</description>
+    </item>
+    <item>
+      <title>41 Etasha Floor Plans, Carpet Area &amp; Master Layout</title>
+      <link>https://krisala-portfolio.example/projects/41-etasha/#plans</link>
+      <guid isPermaLink="true">https://krisala-portfolio.example/projects/41-etasha/#plans</guid>
+      <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
+      <category>Floor Plans</category>
+      <description>Configurations: Modern Residential Homes. Carpet / Plot range: 680 – 1,450 Sq. Ft.. Precincts: Residential Towers, Central Clubhouse, Signature Wing, Botanical Podium, Grand Arrival &amp; Retail.</description>
+    </item>
+    <item>
+      <title>41 Etasha Technical Specs &amp; MahaRERA Artifacts</title>
+      <link>https://krisala-portfolio.example/projects/41-etasha/#artifacts</link>
+      <guid isPermaLink="true">https://krisala-portfolio.example/projects/41-etasha/#artifacts</guid>
+      <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
+      <category>Specifications</category>
+      <description>Status: Completed. Registration: Delivered Community. Location: Pune West Corridor.</description>
+    </item>
+  </channel>
+</rss>

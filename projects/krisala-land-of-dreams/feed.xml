@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Krisala Land of Dreams — Krisala Developers Dedicated Entity Feed</title>
+    <link>https://krisala-portfolio.example/projects/krisala-land-of-dreams/</link>
+    <description>Krisala Land of Dreams (Vadgaon-Lonavala, Pune) — A 63-acre Bali-inspired sanctuary of clear-title NA villa plots near Lonavala. Collector-Sanctioned NA Villa Plots | 1,600 – 5,000+ Sq. Ft. Plots | MahaRERA Registered.</description>
+    <language>en-IN</language>
+    <lastBuildDate>Fri, 01 Jan 2027 13:30:00 GMT</lastBuildDate>
+    <atom:link href="https://krisala-portfolio.example/projects/krisala-land-of-dreams/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Krisala Land of Dreams Overview &amp; Architectural Guide — Ongoing</title>
+      <link>https://krisala-portfolio.example/projects/krisala-land-of-dreams/#article</link>
+      <guid isPermaLink="true">https://krisala-portfolio.example/projects/krisala-land-of-dreams/#article</guid>
+      <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
+      <category>Plotted</category>
+      <description>Nestled off the Pune–Mumbai Old Highway in the scenic Vadgaon–Lonavala growth corridor, Land of Dreams blends tropical clubhouse living (Club 41), a tranquil river promenade, and four distinct plot typologies.</description>
+    </item>
+    <item>
+      <title>Krisala Land of Dreams Floor Plans, Carpet Area &amp; Master Layout</title>
+      <link>https://krisala-portfolio.example/projects/krisala-land-of-dreams/#plans</link>
+      <guid isPermaLink="true">https://krisala-portfolio.example/projects/krisala-land-of-dreams/#plans</guid>
+      <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
+      <category>Floor Plans</category>
+      <description>Configurations: Collector-Sanctioned NA Villa Plots. Carpet / Plot range: 1,600 – 5,000+ Sq. Ft. Plots. Precincts: Astra Plots, Club 41 Pavilion, Majesta Estate, River Promenade, Orbis &amp; Nivara.</description>
+    </item>
+    <item>
+      <title>Krisala Land of Dreams Technical Specs &amp; MahaRERA Artifacts</title>
+      <link>https://krisala-portfolio.example/projects/krisala-land-of-dreams/#artifacts</link>
+      <guid isPermaLink="true">https://krisala-portfolio.example/projects/krisala-land-of-dreams/#artifacts</guid>
+      <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
+      <category>Specifications</category>
+      <description>Status: Ongoing. Registration: MahaRERA Registered. Location: Vadgaon–Lonavala Growth Corridor, Pune.</description>
+    </item>
+  </channel>
+</rss>

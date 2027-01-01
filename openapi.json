@@ -1,0 +1,92 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Krisala Developers Public Portfolio & Entity API",
+    "version": "1.0.0",
+    "description": "Read-only public JSON Feed, RSS feeds, Schema.org JSON-LD project entities, and sitemap for all 25 Krisala Developers projects in Pune & PCMC.",
+    "contact": {
+      "name": "Krisala Developers",
+      "url": "https://krisalatownships.com/",
+      "email": "connect@krisala.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://krisalatownships.com",
+      "description": "Production (Cloudflare Pages)"
+    }
+  ],
+  "paths": {
+    "/projects-feed.json": {
+      "get": {
+        "summary": "List all 25 Krisala Developers project entities (JSON Feed v1.1)",
+        "responses": {
+          "200": {
+            "description": "JSON Feed v1.1 listing all 25 standalone project entities",
+            "content": {
+              "application/json": {
+                "schema": { "type": "object" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/projects/{slug}/entity.json": {
+      "get": {
+        "summary": "Get Schema.org JSON-LD entity graph for a specific project",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Schema.org @graph JSON-LD entity",
+            "content": {
+              "application/ld+json": {
+                "schema": { "type": "object" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/projects/{slug}/feed.xml": {
+      "get": {
+        "summary": "Get dedicated RSS 2.0 feed for a specific project",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "RSS 2.0 feed for the project"
+          }
+        }
+      }
+    },
+    "/health.json": {
+      "get": {
+        "summary": "Service health and catalog metadata",
+        "responses": {
+          "200": {
+            "description": "Service operational status",
+            "content": {
+              "application/json": {
+                "schema": { "type": "object" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

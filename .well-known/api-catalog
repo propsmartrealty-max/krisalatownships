@@ -1,0 +1,46 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://krisalatownships.com/projects-feed.json",
+      "service-desc": [
+        {
+          "href": "https://krisalatownships.com/openapi.json",
+          "type": "application/vnd.oai.openapi+json;version=3.1"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://krisalatownships.com/projects/",
+          "type": "text/html"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://krisalatownships.com/health.json",
+          "type": "application/json"
+        }
+      ]
+    },
+    {
+      "anchor": "https://krisalatownships.com/feed.xml",
+      "service-desc": [
+        {
+          "href": "https://krisalatownships.com/openapi.json",
+          "type": "application/vnd.oai.openapi+json;version=3.1"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://krisalatownships.com/projects/",
+          "type": "text/html"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://krisalatownships.com/health.json",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}

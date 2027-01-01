@@ -1,0 +1,22 @@
+{
+  "serverInfo": {
+    "name": "krisala-developers-portfolio-mcp",
+    "version": "1.0.0"
+  },
+  "description": "Read-only Streamable HTTP MCP server providing live discovery, search, MahaRERA specs, Schema.org JSON-LD entities, and feeds for all 25 Krisala Developers projects in Pune & PCMC.",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://krisalatownships.com/mcp"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "listChanged": false
+    },
+    "prompts": {
+      "listChanged": false
+    }
+  }
+}

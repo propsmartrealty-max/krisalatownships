@@ -29,21 +29,43 @@ function buildCorridorPage(node) {
   const otherNodes = CORRIDOR_NODES.filter((n) => n.id !== node.id);
   const cover = items[0]?.image || "assets/hero-township.jpg";
   const ogImg = cover.startsWith("http") ? cover : `${SITE_URL}/${cover}`;
+  const isNagpur = node.id === "Nagpur";
+  const city = isNagpur ? "Maharashtra" : "Pune";
+  const displayPlace = isNagpur ? "Nagpur (Wardha Rd–MIHAN)" : `${node.label}, Pune`;
 
-  const faqs = [
-    {
-      q: `How many Krisala Developers projects are in ${node.label}, Pune?`,
-      a: `Krisala Developers has ${items.length} project${items.length === 1 ? "" : "s"} in ${node.label}, Pune: ${items.map((p) => p.name).join(", ")}.`,
-    },
-    {
-      q: `What property types does Krisala offer in ${node.label}?`,
-      a: `In ${node.label}, Krisala offers ${[...new Set(items.map((p) => p.category))].join(", ")} developments spanning ${items.map((p) => p.configs).slice(0, 3).join("; ")}.`,
-    },
-    {
-      q: `Are Krisala projects in ${node.label} RERA registered?`,
-      a: `Yes — active ongoing and new-launch projects in ${node.label} carry official MahaRERA registrations (including ${items.map((p) => getProjectBlueprintData(p).rera).filter((r) => r.includes("P")).slice(0, 2).join(", ") || "project-specific MahaRERA IDs listed on each project page"}).`,
-    },
-  ];
+  const faqs = isNagpur
+    ? [
+        {
+          q: "Where is Krisala × Hiranandani Nagpur Township located?",
+          a: "The township is located at Ladgaon / Bid Borgaon Dam in the New Nagpur / International Business & Financial Corridor (IBFC) near Wardha Road–MIHAN, Nagpur — approx. 10–12 km from the Samruddhi Mahamarg interchange.",
+        },
+        {
+          q: "What property types are offered at the Krisala Hiranandani Nagpur Township?",
+          a: "Central India’s first ~97–105+ acre golf & lakeside township offers custom NA residential villa plots (1,200–2,400+ sq. ft., indicative ₹75 Lakh+) and neoclassical 3 & 4 BHK independent villas and townhouses (2,200–3,500+ sq. ft., indicative ₹2.5 Cr+).",
+        },
+        {
+          q: "How far is the Nagpur township from MIHAN SEZ, AIIMS, IIM & Nagpur Airport?",
+          a: "MIHAN SEZ, AIIMS Nagpur, IIM Nagpur, and MNLU are approx. 15–20 minutes away, and Dr. Babasaheb Ambedkar International Airport is approx. 20–25 minutes away via Wardha Road (NH-44).",
+        },
+        {
+          q: "What is the current launch status and MahaRERA guidance for Nagpur?",
+          a: "The ~₹2,100 Crore joint development (associated with the Eleva by Hiranandani platform) is in its Pre-Launch / Expression of Interest (EOI) phase. Buyers should verify phase-wise MahaRERA registrations directly on the official MahaRERA portal before booking.",
+        },
+      ]
+    : [
+        {
+          q: `How many Krisala Developers projects are in ${node.label}, Pune?`,
+          a: `Krisala Developers has ${items.length} project${items.length === 1 ? "" : "s"} in ${node.label}, Pune: ${items.map((p) => p.name).join(", ")}.`,
+        },
+        {
+          q: `What property types does Krisala offer in ${node.label}?`,
+          a: `In ${node.label}, Krisala offers ${[...new Set(items.map((p) => p.category))].join(", ")} developments spanning ${items.map((p) => p.configs).slice(0, 3).join("; ")}.`,
+        },
+        {
+          q: `Are Krisala projects in ${node.label} RERA registered?`,
+          a: `Yes — active ongoing and new-launch projects in ${node.label} carry official MahaRERA registrations (including ${items.map((p) => getProjectBlueprintData(p).rera).filter((r) => r.includes("P")).slice(0, 2).join(", ") || "project-specific MahaRERA IDs listed on each project page"}).`,
+        },
+      ];
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -51,9 +73,11 @@ function buildCorridorPage(node) {
       {
         "@type": "CollectionPage",
         "@id": `${canonical}#collection`,
-        name: `Krisala Developers Projects in ${node.label}, Pune`,
+        name: `Krisala Developers Projects in ${displayPlace}`,
         url: canonical,
-        description: `Explore all ${items.length} Krisala Developers projects in ${node.label}, Pune (${node.sub}) — MahaRERA specs, floor plans, master layouts & FAQs.`,
+        description: isNagpur
+          ? "Explore Krisala × Hiranandani Nagpur Township (Eleva by Hiranandani): ~97–105+ acre golf & lakeside township at Ladgaon / Bid Borgaon Dam, Wardha Rd–MIHAN, New Nagpur IBFC. Villa plots, 3 & 4 BHK villas, connectivity, pricing & FAQs."
+          : `Explore all ${items.length} Krisala Developers projects in ${node.label}, Pune (${node.sub}) — MahaRERA specs, floor plans, master layouts & FAQs.`,
         inLanguage: "en-IN",
         mainEntity: {
           "@type": "ItemList",
@@ -71,7 +95,7 @@ function buildCorridorPage(node) {
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
           { "@type": "ListItem", position: 2, name: "Locations", item: `${SITE_URL}/locations/` },
-          { "@type": "ListItem", position: 3, name: `${node.label}, Pune`, item: canonical },
+          { "@type": "ListItem", position: 3, name: displayPlace, item: canonical },
         ],
       },
       {
@@ -90,21 +114,21 @@ function buildCorridorPage(node) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Krisala Developers Projects in ${esc(node.label)}, Pune (${items.length}) | Floor Plans, MahaRERA &amp; Guide</title>
-  <meta name="description" content="${esc(`Explore all ${items.length} Krisala Developers projects in ${node.label}, Pune (${node.sub}): ${items.map((p) => p.name).join(", ")}. Specs, MahaRERA, floor plans & FAQs.`)}">
+  <title>${isNagpur ? "Krisala × Hiranandani Nagpur Township | Wardha Rd–MIHAN, Plots, Villas & Golf Course" : `Krisala Developers Projects in ${esc(node.label)}, Pune (${items.length}) | Floor Plans, MahaRERA &amp; Guide`}</title>
+  <meta name="description" content="${esc(isNagpur ? "Complete guide to Krisala × Hiranandani Nagpur Township at Ladgaon / Bid Borgaon Dam, Wardha Rd–MIHAN, New Nagpur IBFC. 105-acre golf township, villa plots, 3 & 4 BHK neoclassical villas, Samruddhi Mahamarg & AIIMS/IIM connectivity." : `Explore all ${items.length} Krisala Developers projects in ${node.label}, Pune (${node.sub}): ${items.map((p) => p.name).join(", ")}. Specs, MahaRERA, floor plans & FAQs.`)}">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="geo.region" content="IN-MH">
-  <meta name="geo.placename" content="${esc(node.label)}, Pune">
+  <meta name="geo.placename" content="${esc(isNagpur ? "Nagpur, Maharashtra" : `${node.label}, Pune`)}">
   <link rel="canonical" href="${canonical}">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Krisala Developers Portfolio">
   <meta property="og:locale" content="en_IN">
   <meta property="og:url" content="${canonical}">
-  <meta property="og:title" content="Krisala Developers Projects in ${esc(node.label)}, Pune">
-  <meta property="og:description" content="${esc(`${items.length} Krisala projects in ${node.label}: ${items.map((p) => p.name).join(", ")}.`)}">
+  <meta property="og:title" content="Krisala Developers Projects in ${esc(displayPlace)}">
+  <meta property="og:description" content="${esc(isNagpur ? "Central India’s first ~105-acre golf & lakeside township at Wardha Rd–MIHAN, Nagpur." : `${items.length} Krisala projects in ${node.label}: ${items.map((p) => p.name).join(", ")}.`)}">
   <meta property="og:image" content="${ogImg}">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Krisala Projects in ${esc(node.label)}, Pune">
+  <meta name="twitter:title" content="Krisala Projects in ${esc(displayPlace)}">
   <meta name="twitter:image" content="${ogImg}">
   <link rel="icon" type="image/svg+xml" href="https://krisala.com/icon.svg?43c79a3c4fe2c209">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -118,7 +142,7 @@ function buildCorridorPage(node) {
       <a href="../../index.html" class="brand-logo">
         <img src="https://krisala.com/krisala-white-logo.webp" onerror="this.onerror=null;this.src='../../assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="40" style="object-fit:contain;">
       </a>
-      <nav><ul class="nav-links"><li><a href="../../index.html">Home</a></li><li><a href="../../projects/index.html">All 25 Projects</a></li><li><a href="../index.html">All Locations</a></li></ul></nav>
+      <nav><ul class="nav-links"><li><a href="../../index.html">Home</a></li><li><a href="../../projects/index.html">All ${PROJECTS.length} Projects</a></li><li><a href="../index.html">All Locations</a></li></ul></nav>
     </div>
   </header>
 
@@ -126,8 +150,8 @@ function buildCorridorPage(node) {
     <div class="container">
       <nav class="breadcrumbs"><a href="../../index.html">Home</a><span class="sep">/</span><a href="../index.html">Locations</a><span class="sep">/</span><span>${esc(node.label)}</span></nav>
       <p class="eyebrow">${esc(node.sub)} • ${items.length} ${items.length === 1 ? "Project" : "Projects"}</p>
-      <h1 class="section-title">Krisala Projects in <em>${esc(node.label)}, Pune</em></h1>
-      <p class="section-lead">Complete micro-market guide to every Krisala Developers township, residential enclave, commercial address, and plotted sanctuary in ${esc(node.label)}, Pune.</p>
+      <h1 class="section-title">Krisala Projects in <em>${esc(isNagpur ? "Nagpur, Maharashtra" : `${node.label}, ${city}`)}</em></h1>
+      <p class="section-lead">${isNagpur ? "Complete micro-market guide to New Nagpur’s International Business & Financial Corridor (IBFC) along Wardha Road–MIHAN, Ladgaon & Bid Borgaon Dam — home to Central India’s first ~105-acre Krisala × Hiranandani golf & lakeside township." : `Complete micro-market guide to every Krisala Developers township, residential enclave, commercial address, and plotted sanctuary in ${esc(node.label)}, Pune.`}</p>
     </div>
   </section>
 

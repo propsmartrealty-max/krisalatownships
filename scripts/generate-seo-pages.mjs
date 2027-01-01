@@ -48,6 +48,51 @@ function buildFaqs(p, bp) {
       ? `${p.name} is a delivered community. Resale and rental availability varies by individual homeowner listings.`
       : `${p.name} is currently ${p.status} (${p.year}). Contact Krisala’s official advisory desk for current inventory, cost sheet, and booking milestones.`;
 
+  if (p.id === "krisala-hiranandani-nagpur-township") {
+    return [
+      {
+        q: "Where is Krisala × Hiranandani Nagpur Township located?",
+        a: "The township is located at Ladgaon / Bid Borgaon Dam in the New Nagpur / International Business & Financial Corridor (IBFC) along Wardha Road–MIHAN, Nagpur — approx. 10–12 km from the Samruddhi Mahamarg interchange and smoothly connected to NH-44.",
+      },
+      {
+        q: "What is the connection between Krisala Hiranandani Nagpur Township and Eleva by Hiranandani?",
+        a: "The landmark ~₹2,100 Crore joint development brings together Pune-based Krisala Developers and Hiranandani Communities under the Eleva by Hiranandani township platform, introducing Central India’s first ~97–105+ acre golf & lakeside integrated luxury township.",
+      },
+      {
+        q: "What residential plots and villas are offered in the Nagpur township?",
+        a: "Indicative pre-launch offerings include custom NA residential villa plots (1,200–2,400+ sq. ft., indicative ₹75 Lakh+) and neoclassical 3 & 4 BHK independent villas and townhouses (2,200–3,500+ sq. ft., indicative ₹2.5 Crore+) overlooking the championship golf course and Bid Borgaon Dam.",
+      },
+      {
+        q: "What makes the 16–20 acre golf course and lakefront master plan unique in Nagpur?",
+        a: "Unlike standalone plotted layouts along Wardha Road, this master-planned gated community anchors ~16–20 acres of championship golf greens, Bid Borgaon Dam waterfront promenades, ~42,000 sq. ft. of destination clubhouses, underground utilities, and wide pedestrian-first tree-lined boulevards.",
+      },
+      {
+        q: "How far is the township from MIHAN SEZ, AIIMS Nagpur, IIM Nagpur, MNLU & Airport?",
+        a: "MIHAN SEZ (home to TCS, Infosys, HCL, Tech Mahindra), AIIMS Nagpur, IIM Nagpur, and MNLU Nagpur are approx. 15–20 minutes away, while Dr. Babasaheb Ambedkar International Airport is approx. 20–25 minutes away via the Wardha Road (NH-44) & Nagpur Metro corridor.",
+      },
+      {
+        q: "What is the indicative price list, EOI booking amount, and payment plan?",
+        a: "Indicative pre-launch pricing starts from ₹75 Lakh+ for residential villa plots and ₹2.5 Crore+ for 3 & 4 BHK neoclassical villas. Contact Krisala’s official advisory desk for current EOI registration windows, allotment priority, cost sheet, and milestone-linked payment plans.",
+      },
+      {
+        q: "What is the MahaRERA registration status of Krisala × Hiranandani Nagpur Township?",
+        a: "The project is currently in its announced Pre-Launch / Expression of Interest (EOI) phase. Buyers should independently verify phase-wise MahaRERA registration numbers, sanctioned master layouts, and completion timelines on the official MahaRERA portal prior to final allotment.",
+      },
+      {
+        q: "Why is New Nagpur (Wardha Road–MIHAN–IBFC) a high-growth real estate investment corridor?",
+        a: "Nagpur sits at India’s geographic zero-mile hub, boosted by the Samruddhi Mahamarg expressway, MIHAN SEZ IT/aviation expansion, multi-modal logistics, premier institutions (AIIMS, IIM, MNLU), and the planned New Nagpur International Business & Financial Corridor (IBFC).",
+      },
+      {
+        q: "Is Krisala × Hiranandani Nagpur Township suitable for NRIs and long-term investors?",
+        a: "Yes — branded integrated townships with golf-course frontage, clear land titles, and marquee joint-venture governance historically attract strong end-user demand, NRI second-home interest, and superior long-term resale liquidity compared to unorganized plots.",
+      },
+      {
+        q: "How can I download the brochure, master layout, or schedule a Nagpur site visit?",
+        a: "Explore the interactive golf-course Master Layout and CAD villa/plot floor plans on this page, read our complete Nagpur Township Guide (/guides/krisala-hiranandani-nagpur-township-guide/), or contact +91 91721 74141 / connect@krisala.com to request the official brochure and book a private site visit at Ladgaon / Bid Borgaon Dam.",
+      },
+    ];
+  }
+
   return [
     {
       q: `Where is ${p.name} located in ${p.corridor === "Nagpur" ? "Nagpur" : "Pune"}?`,
@@ -123,6 +168,17 @@ function buildArticleHTML(p, bp) {
     <p>Connectivity to IT hubs, highways, schools, hospitals, and retail anchors both lifestyle comfort and rental demand. Residents and stakeholders at ${esc(p.name)} benefit from seamless access to key urban lifelines:</p>
     <ul>${connText}</ul>
 
+    ${p.id === "krisala-hiranandani-nagpur-township" ? `
+    <h3>New Nagpur Micro-Market Coverage: Wardha Road, MIHAN, IBFC &amp; Samruddhi Mahamarg</h3>
+    <p>Homebuyers researching <strong>luxury plots in Nagpur</strong>, <strong>villa plots near Wardha Road &amp; MIHAN</strong>, <strong>NA plots near Samruddhi Mahamarg</strong>, or <strong>3 &amp; 4 BHK gated community villas in New Nagpur</strong> evaluate four decisive fundamentals: developer pedigree, master-planned scale, natural landscape frontage, and institutional connectivity. Positioned at <strong>Ladgaon / Bid Borgaon Dam</strong> within the <strong>New Nagpur International Business &amp; Financial Corridor (IBFC)</strong>, Krisala × Hiranandani Nagpur Township (<em>Eleva by Hiranandani</em>) delivers all four in a single ~97–105+ acre destination.</p>
+    <ul>
+      <li><strong>Golf &amp; Lakeside Living:</strong> Central India’s first ~16–20 acre championship golf-course township with Bid Borgaon Dam waterfront views.</li>
+      <li><strong>Employment &amp; Institutional Axis:</strong> Minutes from <strong>MIHAN SEZ</strong> (IT, aerospace &amp; logistics), <strong>AIIMS Nagpur</strong>, <strong>IIM Nagpur</strong>, <strong>MNLU</strong>, and <strong>VCA Stadium Jamtha</strong>.</li>
+      <li><strong>Expressway &amp; Transit Access:</strong> ~10–12 km from <strong>Samruddhi Mahamarg</strong> (Nagpur–Mumbai Expressway), smooth access to <strong>NH-44 (Wardha Road)</strong>, <strong>Nagpur Metro</strong> belt, and <strong>Dr. Babasaheb Ambedkar International Airport</strong>.</li>
+      <li><strong>Dedicated Nagpur Research:</strong> Read the full <a href="../../guides/krisala-hiranandani-nagpur-township-guide/" style="color:var(--gold-dark); text-decoration:underline;">2027 Nagpur Township Buyer Guide</a> or explore the <a href="../../locations/nagpur/" style="color:var(--gold-dark); text-decoration:underline;">Nagpur (Wardha Rd–MIHAN) Corridor Hub</a>.</li>
+    </ul>
+    ` : ""}
+
     <h3>Reviews, Resale, Investment &amp; Developer Legacy</h3>
     <p>With over <strong>15+ years</strong> of execution excellence, <strong>21+ delivered projects</strong> (3.15M+ sq. ft.), <strong>25M+ sq. ft. under development</strong>, and more than <strong>10,000+ happy homeowners</strong>, Krisala Developers brings institutional transparency and enduring trust to every micro-market it enters. ${esc(p.name)} stands as a distinct, independently indexed chapter in this legacy, backed by disciplined engineering and thoughtful community curation.</p>
   `;
@@ -138,6 +194,27 @@ function buildEntityJson(p, bp, faqs) {
         "@type": p.category === "Commercial" ? "Place" : "ApartmentComplex",
         "@id": `${canonical}#project`,
         name: p.name,
+        ...(p.id === "krisala-hiranandani-nagpur-township"
+          ? {
+              alternateName: [
+                "Eleva by Hiranandani Nagpur",
+                "Krisala Hiranandani Township Nagpur",
+                "New Nagpur Golf Township",
+                "Krisala Nagpur Township",
+              ],
+              areaServed: [
+                "Nagpur",
+                "Wardha Road",
+                "MIHAN",
+                "New Nagpur IBFC",
+                "Ladgaon",
+                "Bid Borgaon Dam",
+                "Samruddhi Mahamarg Corridor",
+              ],
+              keywords:
+                "Krisala Hiranandani Nagpur Township, Eleva by Hiranandani, golf township Nagpur, luxury villa plots Wardha Road, NA plots near MIHAN, 3 BHK villas Nagpur, 4 BHK villas Nagpur, Bid Borgaon Dam, Ladgaon, New Nagpur IBFC, Samruddhi Mahamarg plots",
+            }
+          : {}),
         description: `${p.tagline} ${p.description}`,
         url: canonical,
         sameAs: p.officialUrl ? [p.officialUrl] : ["https://krisala.com/"],

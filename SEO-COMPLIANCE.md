@@ -24,3 +24,12 @@ Google explicitly penalizes:
 - Valid JSON-LD `@graph` on every HTML page (matching visible on-page content 1:1)
 - Honest status labels (`New Launch`, `Ongoing`, `Delivered`, `Sold Out`) and phase-wise MahaRERA disclosures
 - `sitemap.xml` (82 URLs) & `sitemap-index.xml` (4 child sitemaps) verified `Success` in Google Search Console
+
+## Nagpur Township Keyword Intent Cluster Matrix (`krisala-hiranandani-nagpur-township`)
+
+| Nagpur Keyword Cluster | Canonical Target Page | Coverage |
+| --- | --- | --- |
+| **Brand & JV** (*Krisala Hiranandani Nagpur, Eleva by Hiranandani Nagpur, New Nagpur Golf Township, Krisala Developers Nagpur*) | `/projects/krisala-hiranandani-nagpur-township/` | H1/title, editorial overview, `alternateName` JSON-LD, 10 FAQs |
+| **Micro-Market & Connectivity** (*Ladgaon, Bid Borgaon Dam, Wardha Rd–MIHAN, New Nagpur IBFC, Samruddhi Mahamarg, NH-44, Nagpur Metro, AIIMS, IIM, MNLU, Airport, VCA Jamtha*) | `/locations/nagpur/` + `/projects/krisala-hiranandani-nagpur-township/` | Dedicated Nagpur corridor hub (corrected to `Nagpur, Maharashtra`), connectivity matrix, `areaServed` schema |
+| **Product & Configs** (*luxury villa plots Nagpur, NA plots Wardha Road, plots near MIHAN, golf-facing plots, 3 & 4 BHK villas Nagpur, neoclassical townhouses*) | `/projects/krisala-hiranandani-nagpur-township/` + `/guides/krisala-hiranandani-nagpur-township-guide/` | Interactive golf master layout, CAD blueprints, Plots vs. Villas buyer guide |
+| **Commercial & Research Intent** (*price list, cost sheet, EOI pre-launch booking, MahaRERA verification, brochure, NRI investment, ROI, site visit*) | `/projects/krisala-hiranandani-nagpur-township/` + `/guides/krisala-hiranandani-nagpur-township-guide/` + `/emi-calculator/` | 10-question `FAQPage` JSON-LD + 8-question guide FAQs + live EMI/Stamp Duty calculator |

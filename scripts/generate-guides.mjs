@@ -248,12 +248,18 @@ const GUIDES = [
         <li><strong>Neoclassical 3 &amp; 4 BHK Independent Villas &amp; Townhouses (2,200 – 3,500+ sq. ft.):</strong> Indicative pricing starting from <strong>₹2.5 Crore+</strong>, blending timeless neoclassical elevation with private gardens and golf/lake outlooks.</li>
       </ul>
       <p><em>Note: All pricing and inventory figures reflect indicative pre-launch / Expression of Interest (EOI) guidance. Always verify official cost sheets, payment plans, and phase-wise MahaRERA registration numbers directly with authorized representatives and the MahaRERA portal.</em></p>
-      <h3>Strategic Wardha Road–MIHAN &amp; Samruddhi Mahamarg Connectivity</h3>
+      <h3>Connectivity Matrix: MIHAN, AIIMS, IIM, Airport &amp; Samruddhi Mahamarg</h3>
       <ul>
-        <li><strong>Samruddhi Mahamarg Interchange:</strong> approx. 10–12 km</li>
-        <li><strong>MIHAN SEZ, AIIMS Nagpur &amp; IIM Nagpur:</strong> approx. 15–20 mins</li>
+        <li><strong>Samruddhi Mahamarg Interchange (Nagpur–Mumbai Expressway):</strong> approx. 10–12 km</li>
+        <li><strong>MIHAN SEZ (TCS, Infosys, HCL, Tech Mahindra), AIIMS Nagpur &amp; IIM Nagpur:</strong> approx. 15–20 mins</li>
+        <li><strong>MNLU Nagpur &amp; VCA Stadium Jamtha:</strong> approx. 15–20 mins</li>
         <li><strong>Dr. Babasaheb Ambedkar International Airport:</strong> approx. 20–25 mins</li>
-        <li><strong>Wardha Road (NH-44) &amp; Nagpur Metro Belt:</strong> seamless arterial access</li>
+        <li><strong>Wardha Road (NH-44) &amp; Nagpur Metro Orange Line Belt:</strong> seamless arterial access</li>
+      </ul>
+      <h3>Plots vs. Neoclassical Villas: Choosing Your Configuration</h3>
+      <ul>
+        <li><strong>Villa Plots (1,200–2,400+ sq. ft. | Indicative ₹75 Lakh+):</strong> Best for custom villa builders, long-term land investors, and NRIs seeking scarce golf-facing or lakeside gated plots in New Nagpur.</li>
+        <li><strong>3 &amp; 4 BHK Independent Villas &amp; Townhouses (2,200–3,500+ sq. ft. | Indicative ₹2.5 Cr+):</strong> Best for end-user families and executive buyers prioritizing turnkey neoclassical architecture, private gardens, and ~42,000 sq. ft. clubhouse living.</li>
       </ul>
       <h3>Why Nagpur’s IBFC &amp; MIHAN Corridor Is Surging</h3>
       <p>Positioned at the geographic center of India, Nagpur is undergoing a structural real estate transformation fueled by Samruddhi Mahamarg, MIHAN SEZ corporate expansion, premier national institutions (AIIMS, IIM, MNLU), and multi-modal logistics growth. Master-planned townships backed by marquee joint-venture brands historically command the strongest liquidity and end-user premium.</p>
@@ -265,6 +271,9 @@ const GUIDES = [
       { q: "What property types and indicative prices are offered?", a: "The pre-launch / EOI phase features custom residential plots (1,200–2,400+ sq. ft., indicative ₹75 Lakh+) and neoclassical 3 & 4 BHK independent villas & townhouses (2,200–3,500+ sq. ft., indicative ₹2.5 Cr+)." },
       { q: "How far is the township from Nagpur Airport, AIIMS, IIM & MIHAN?", a: "MIHAN SEZ, AIIMS Nagpur, and IIM Nagpur are approx. 15–20 minutes away, and Dr. Babasaheb Ambedkar International Airport is approx. 20–25 minutes away." },
       { q: "What is the current launch and MahaRERA status?", a: "The project is officially announced and currently in its pre-launch / Expression of Interest (EOI) phase. Buyers should verify specific phase-wise MahaRERA approvals directly on the official MahaRERA portal before booking." },
+      { q: "Is Eleva by Hiranandani associated with the Krisala Nagpur Township?", a: "Yes — the ~₹2,100 Crore joint development combines Krisala Developers and Hiranandani Communities under the Eleva by Hiranandani township platform in New Nagpur / MIHAN." },
+      { q: "Are NA villa plots near Wardha Road & MIHAN good for long-term investment?", a: "Master-planned gated townships with golf-course frontage, underground utilities, and institutional proximity (MIHAN, AIIMS, IIM, Samruddhi Mahamarg) historically show stronger liquidity and end-user appreciation than unorganized plots." },
+      { q: "How can NRIs and local buyers book a site visit or request the cost sheet?", a: "Visit the dedicated Krisala × Hiranandani Nagpur Township project page (/projects/krisala-hiranandani-nagpur-township/) or contact +91 91721 74141 / connect@krisala.com for the latest EOI details and private Ladgaon / Bid Borgaon Dam site visits." },
     ],
   },
 ];

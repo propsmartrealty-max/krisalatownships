@@ -740,6 +740,10 @@ fs.writeFileSync(path.join(ROOT, "projects", "index.html"), buildDirectoryPage()
 fs.writeFileSync(path.join(ROOT, "projects-feed.json"), buildJsonFeed(), "utf8");
 fs.writeFileSync(path.join(ROOT, "sitemap.xml"), buildSitemap(), "utf8");
 fs.writeFileSync(path.join(ROOT, "feed.xml"), buildRssFeed(), "utf8");
-fs.writeFileSync(path.join(ROOT, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${SITE_URL}/sitemap.xml\n`, "utf8");
+fs.writeFileSync(
+  path.join(ROOT, "robots.txt"),
+  `User-agent: *\nContent-Signal: ai-train=no, search=yes, ai-input=no\nAllow: /\nSitemap: ${SITE_URL}/sitemap.xml\n`,
+  "utf8"
+);
 
 console.log(`Generated ${PROJECTS.length} standalone pages, ${PROJECTS.length} per-project feed.xml files, ${PROJECTS.length} entity.json files, /projects/ hub, projects-feed.json, sitemap.xml, feed.xml, and robots.txt.`);

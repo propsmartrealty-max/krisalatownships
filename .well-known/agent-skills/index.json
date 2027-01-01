@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "krisala-portfolio-discovery",
+      "type": "skill-md",
+      "description": "Discover and query Krisala Developers 25 real estate projects across Pune & PCMC via JSON Feed v1.1, Schema.org JSON-LD entities, RSS 2.0 feeds, and Markdown content negotiation.",
+      "url": "https://krisalatownships.com/.well-known/agent-skills/krisala-portfolio-discovery/SKILL.md",
+      "digest": "sha256:80617b208da6224be629370274a18458cd6480c75fc61a9ae3c5b50fb800d850"
+    }
+  ]
+}

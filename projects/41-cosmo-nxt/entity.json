@@ -3,18 +3,18 @@
   "@graph": [
     {
       "@type": "ApartmentComplex",
-      "@id": "https://krisalatownships.pages.dev/projects/41-cosmo-nxt/#project",
+      "@id": "https://krisalatownships.com/projects/41-cosmo-nxt/#project",
       "name": "41 Cosmo NXT",
       "description": "India’s First +0.25 Bed Residences — Next-Gen Edition. Extending the iconic +0.25 Bed design philosophy for Neo Cosmopolitans in Tathawade, successfully delivered with strong community living.",
-      "url": "https://krisalatownships.pages.dev/projects/41-cosmo-nxt/",
+      "url": "https://krisalatownships.com/projects/41-cosmo-nxt/",
       "sameAs": [
         "https://krisala.com/"
       ],
       "image": [
-        "https://krisalatownships.pages.dev/assets/zoy-urban.jpg",
-        "https://krisalatownships.pages.dev/assets/amenity-clubhouse.jpg",
-        "https://krisalatownships.pages.dev/assets/sky-balcony.jpg",
-        "https://krisalatownships.pages.dev/assets/interiors-signature.jpg"
+        "https://krisalatownships.com/assets/zoy-urban.jpg",
+        "https://krisalatownships.com/assets/amenity-clubhouse.jpg",
+        "https://krisalatownships.com/assets/sky-balcony.jpg",
+        "https://krisalatownships.com/assets/interiors-signature.jpg"
       ],
       "address": {
         "@type": "PostalAddress",
@@ -122,28 +122,28 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://krisalatownships.pages.dev/"
+          "item": "https://krisalatownships.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Projects",
-          "item": "https://krisalatownships.pages.dev/projects/"
+          "item": "https://krisalatownships.com/projects/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "41 Cosmo NXT",
-          "item": "https://krisalatownships.pages.dev/projects/41-cosmo-nxt/"
+          "item": "https://krisalatownships.com/projects/41-cosmo-nxt/"
         }
       ]
     },
     {
       "@type": "Article",
-      "@id": "https://krisalatownships.pages.dev/projects/41-cosmo-nxt/#article",
+      "@id": "https://krisalatownships.com/projects/41-cosmo-nxt/#article",
       "headline": "41 Cosmo NXT (Tathawade, Pune) — Complete Project Dossier, Floor Plans, Master Layout & Guide",
       "description": "India’s First +0.25 Bed Residences — Next-Gen Edition.",
-      "image": "https://krisalatownships.pages.dev/assets/zoy-urban.jpg",
+      "image": "https://krisalatownships.com/assets/zoy-urban.jpg",
       "datePublished": "2027-01-01",
       "dateModified": "2027-01-01",
       "author": {
@@ -158,7 +158,7 @@
           "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
-      "mainEntityOfPage": "https://krisalatownships.pages.dev/projects/41-cosmo-nxt/"
+      "mainEntityOfPage": "https://krisalatownships.com/projects/41-cosmo-nxt/"
     },
     {
       "@type": "FAQPage",

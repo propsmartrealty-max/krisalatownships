@@ -3,10 +3,10 @@
   "@graph": [
     {
       "@type": "ApartmentComplex",
-      "@id": "https://krisalatownships.pages.dev/projects/krisala-hiranandani-township/#project",
+      "@id": "https://krisalatownships.com/projects/krisala-hiranandani-township/#project",
       "name": "Krisala × Hiranandani Township",
       "description": "105+ acre resort-style integrated ecosystem with 40 acres of hospitality & leisure. A landmark collaboration between Krisala Developers and Hiranandani Communities in North Hinjawadi. Features 40 acres of hospitality & leisure, an 8-acre championship turf racecourse, 300+ five-star resort keys, and residential precincts Everland, Everlyn, ICON, and Colosseum.",
-      "url": "https://krisalatownships.pages.dev/projects/krisala-hiranandani-township/",
+      "url": "https://krisalatownships.com/projects/krisala-hiranandani-township/",
       "sameAs": [
         "https://krisala.com/projects/krisala-hiranandani-township/"
       ],
@@ -122,25 +122,25 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://krisalatownships.pages.dev/"
+          "item": "https://krisalatownships.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Projects",
-          "item": "https://krisalatownships.pages.dev/projects/"
+          "item": "https://krisalatownships.com/projects/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Krisala × Hiranandani Township",
-          "item": "https://krisalatownships.pages.dev/projects/krisala-hiranandani-township/"
+          "item": "https://krisalatownships.com/projects/krisala-hiranandani-township/"
         }
       ]
     },
     {
       "@type": "Article",
-      "@id": "https://krisalatownships.pages.dev/projects/krisala-hiranandani-township/#article",
+      "@id": "https://krisalatownships.com/projects/krisala-hiranandani-township/#article",
       "headline": "Krisala × Hiranandani Township (Hinjawadi, Pune) — Complete Project Dossier, Floor Plans, Master Layout & Guide",
       "description": "105+ acre resort-style integrated ecosystem with 40 acres of hospitality & leisure.",
       "image": "https://krisala.com/uploads/projects/krisala-hiranandani-township/featured-600x600/1798632174893-hiranandani-600x600.webp",
@@ -158,7 +158,7 @@
           "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
-      "mainEntityOfPage": "https://krisalatownships.pages.dev/projects/krisala-hiranandani-township/"
+      "mainEntityOfPage": "https://krisalatownships.com/projects/krisala-hiranandani-township/"
     },
     {
       "@type": "FAQPage",

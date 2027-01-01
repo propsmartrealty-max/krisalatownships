@@ -3,18 +3,18 @@
   "@graph": [
     {
       "@type": "Place",
-      "@id": "https://krisalatownships.pages.dev/projects/41-evoke/#project",
+      "@id": "https://krisalatownships.com/projects/41-evoke/#project",
       "name": "41 Evoke",
       "description": "Offices, shops, showrooms & elevated residences at Mukai Chowk. Delivered mixed-use landmark combining high-visibility retail, modern workspaces, and family homes at Ravet’s prized junction.",
-      "url": "https://krisalatownships.pages.dev/projects/41-evoke/",
+      "url": "https://krisalatownships.com/projects/41-evoke/",
       "sameAs": [
         "https://krisala.com/"
       ],
       "image": [
-        "https://krisalatownships.pages.dev/assets/commercial-commune.jpg",
-        "https://krisalatownships.pages.dev/assets/zoy-urban.jpg",
-        "https://krisalatownships.pages.dev/assets/interiors-signature.jpg",
-        "https://krisalatownships.pages.dev/assets/amenity-clubhouse.jpg"
+        "https://krisalatownships.com/assets/commercial-commune.jpg",
+        "https://krisalatownships.com/assets/zoy-urban.jpg",
+        "https://krisalatownships.com/assets/interiors-signature.jpg",
+        "https://krisalatownships.com/assets/amenity-clubhouse.jpg"
       ],
       "address": {
         "@type": "PostalAddress",
@@ -122,28 +122,28 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://krisalatownships.pages.dev/"
+          "item": "https://krisalatownships.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Projects",
-          "item": "https://krisalatownships.pages.dev/projects/"
+          "item": "https://krisalatownships.com/projects/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "41 Evoke",
-          "item": "https://krisalatownships.pages.dev/projects/41-evoke/"
+          "item": "https://krisalatownships.com/projects/41-evoke/"
         }
       ]
     },
     {
       "@type": "Article",
-      "@id": "https://krisalatownships.pages.dev/projects/41-evoke/#article",
+      "@id": "https://krisalatownships.com/projects/41-evoke/#article",
       "headline": "41 Evoke (Ravet, Pune) — Complete Project Dossier, Floor Plans, Master Layout & Guide",
       "description": "Offices, shops, showrooms & elevated residences at Mukai Chowk.",
-      "image": "https://krisalatownships.pages.dev/assets/commercial-commune.jpg",
+      "image": "https://krisalatownships.com/assets/commercial-commune.jpg",
       "datePublished": "2027-01-01",
       "dateModified": "2027-01-01",
       "author": {
@@ -158,7 +158,7 @@
           "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
-      "mainEntityOfPage": "https://krisalatownships.pages.dev/projects/41-evoke/"
+      "mainEntityOfPage": "https://krisalatownships.com/projects/41-evoke/"
     },
     {
       "@type": "FAQPage",

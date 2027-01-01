@@ -3,10 +3,10 @@
   "@graph": [
     {
       "@type": "ApartmentComplex",
-      "@id": "https://krisalatownships.pages.dev/projects/krisala-zoy-plus/#project",
+      "@id": "https://krisalatownships.com/projects/krisala-zoy-plus/#project",
       "name": "Krisala ZOY⁺",
       "description": "Smart metropolitan living right in front of Padmabhushan Chowk Metro Station. Located in Hinjawadi Phase 1 directly opposite Padmabhushan Chowk Metro Station and steps from Xion Mall (and beside Grand Highstreet Mall experience center), Krisala ZOY⁺ is registered under MahaRERA PR1260002500133.",
-      "url": "https://krisalatownships.pages.dev/projects/krisala-zoy-plus/",
+      "url": "https://krisalatownships.com/projects/krisala-zoy-plus/",
       "sameAs": [
         "https://krisala.com/projects/krisala-zoy/"
       ],
@@ -122,25 +122,25 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://krisalatownships.pages.dev/"
+          "item": "https://krisalatownships.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Projects",
-          "item": "https://krisalatownships.pages.dev/projects/"
+          "item": "https://krisalatownships.com/projects/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Krisala ZOY⁺",
-          "item": "https://krisalatownships.pages.dev/projects/krisala-zoy-plus/"
+          "item": "https://krisalatownships.com/projects/krisala-zoy-plus/"
         }
       ]
     },
     {
       "@type": "Article",
-      "@id": "https://krisalatownships.pages.dev/projects/krisala-zoy-plus/#article",
+      "@id": "https://krisalatownships.com/projects/krisala-zoy-plus/#article",
       "headline": "Krisala ZOY⁺ (Hinjawadi, Pune) — Complete Project Dossier, Floor Plans, Master Layout & Guide",
       "description": "Smart metropolitan living right in front of Padmabhushan Chowk Metro Station.",
       "image": "https://krisala.com/uploads/projects/krisala-zoy/featured-600x600/1798527796396-hero-banner-zoy-03.webp",
@@ -158,7 +158,7 @@
           "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
-      "mainEntityOfPage": "https://krisalatownships.pages.dev/projects/krisala-zoy-plus/"
+      "mainEntityOfPage": "https://krisalatownships.com/projects/krisala-zoy-plus/"
     },
     {
       "@type": "FAQPage",

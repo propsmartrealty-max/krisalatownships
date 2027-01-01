@@ -3,18 +3,18 @@
   "@graph": [
     {
       "@type": "ApartmentComplex",
-      "@id": "https://krisalatownships.pages.dev/projects/krisala-land-of-dreams/#project",
+      "@id": "https://krisalatownships.com/projects/krisala-land-of-dreams/#project",
       "name": "Krisala Land of Dreams",
       "description": "A 63-acre Bali-inspired sanctuary of clear-title NA villa plots near Lonavala. Nestled off the Pune–Mumbai Old Highway in the scenic Vadgaon–Lonavala growth corridor, Land of Dreams blends tropical clubhouse living (Club 41), a tranquil river promenade, and four distinct plot typologies.",
-      "url": "https://krisalatownships.pages.dev/projects/krisala-land-of-dreams/",
+      "url": "https://krisalatownships.com/projects/krisala-land-of-dreams/",
       "sameAs": [
         "https://krisala.com/projects/krisala-land-of-dreams/"
       ],
       "image": [
-        "https://krisalatownships.pages.dev/assets/land-of-dreams.jpg",
-        "https://krisalatownships.pages.dev/assets/amenity-clubhouse.jpg",
-        "https://krisalatownships.pages.dev/assets/sky-balcony.jpg",
-        "https://krisalatownships.pages.dev/assets/hero-township.jpg"
+        "https://krisalatownships.com/assets/land-of-dreams.jpg",
+        "https://krisalatownships.com/assets/amenity-clubhouse.jpg",
+        "https://krisalatownships.com/assets/sky-balcony.jpg",
+        "https://krisalatownships.com/assets/hero-township.jpg"
       ],
       "address": {
         "@type": "PostalAddress",
@@ -122,25 +122,25 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://krisalatownships.pages.dev/"
+          "item": "https://krisalatownships.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Projects",
-          "item": "https://krisalatownships.pages.dev/projects/"
+          "item": "https://krisalatownships.com/projects/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Krisala Land of Dreams",
-          "item": "https://krisalatownships.pages.dev/projects/krisala-land-of-dreams/"
+          "item": "https://krisalatownships.com/projects/krisala-land-of-dreams/"
         }
       ]
     },
     {
       "@type": "Article",
-      "@id": "https://krisalatownships.pages.dev/projects/krisala-land-of-dreams/#article",
+      "@id": "https://krisalatownships.com/projects/krisala-land-of-dreams/#article",
       "headline": "Krisala Land of Dreams (Vadgaon-Lonavala, Pune) — Complete Project Dossier, Floor Plans, Master Layout & Guide",
       "description": "A 63-acre Bali-inspired sanctuary of clear-title NA villa plots near Lonavala.",
       "image": "https://krisala.com/uploads/projects/krisala-land-of-dreams/featured-600x600/1798632298721-lod-600x600.webp",
@@ -158,7 +158,7 @@
           "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
-      "mainEntityOfPage": "https://krisalatownships.pages.dev/projects/krisala-land-of-dreams/"
+      "mainEntityOfPage": "https://krisalatownships.com/projects/krisala-land-of-dreams/"
     },
     {
       "@type": "FAQPage",

@@ -3,10 +3,10 @@
   "@graph": [
     {
       "@type": "ApartmentComplex",
-      "@id": "https://krisalatownships.pages.dev/projects/krisala-aventis/#project",
+      "@id": "https://krisalatownships.com/projects/krisala-aventis/#project",
       "name": "Krisala Aventis",
       "description": "Mindful, guilt-free English-garden residences on Aundh–Ravet BRTS Road. Set across 4 residential towers in Tathawade, Krisala Aventis brings wellness-led living with 32+ lifestyle amenities, Club 41 rooftop experiences, and dedicated commercial frontage.",
-      "url": "https://krisalatownships.pages.dev/projects/krisala-aventis/",
+      "url": "https://krisalatownships.com/projects/krisala-aventis/",
       "sameAs": [
         "https://krisala.com/projects/krisala-aventis/"
       ],
@@ -122,25 +122,25 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://krisalatownships.pages.dev/"
+          "item": "https://krisalatownships.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Projects",
-          "item": "https://krisalatownships.pages.dev/projects/"
+          "item": "https://krisalatownships.com/projects/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Krisala Aventis",
-          "item": "https://krisalatownships.pages.dev/projects/krisala-aventis/"
+          "item": "https://krisalatownships.com/projects/krisala-aventis/"
         }
       ]
     },
     {
       "@type": "Article",
-      "@id": "https://krisalatownships.pages.dev/projects/krisala-aventis/#article",
+      "@id": "https://krisalatownships.com/projects/krisala-aventis/#article",
       "headline": "Krisala Aventis (Tathawade, Pune) — Complete Project Dossier, Floor Plans, Master Layout & Guide",
       "description": "Mindful, guilt-free English-garden residences on Aundh–Ravet BRTS Road.",
       "image": "https://krisala.com/uploads/projects/krisala-aventis/featured-600x600/1798527315946-hero-banner-aventis-03.webp",
@@ -158,7 +158,7 @@
           "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
-      "mainEntityOfPage": "https://krisalatownships.pages.dev/projects/krisala-aventis/"
+      "mainEntityOfPage": "https://krisalatownships.com/projects/krisala-aventis/"
     },
     {
       "@type": "FAQPage",

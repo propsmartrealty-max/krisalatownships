@@ -445,6 +445,7 @@ function buildProjectPage(p) {
             <p class="pp-tagline">${esc(p.tagline)}</p>
             <div class="pp-actions">
               <a href="#plans" class="btn btn-solid">Explore Floor Plans &amp; Layout</a>
+              <a href="https://wa.me/917744009295?text=${encodeURIComponent(`Hello, I am enquiring about ${p.name} (${cityLabel}).\nConfigurations: ${p.configs}\nMahaRERA / Reg: ${bp.rera}\nSource: ${canonical}\nPlease share indicative brochure, floor plans, pricing & site visit details.`)}" target="_blank" rel="noopener noreferrer" data-wa-enquiry data-wa-project="${esc(p.name)}" data-wa-location="${esc(cityLabel)}" data-wa-config="${esc(p.configs)}" class="btn btn-outline" style="border-color:#25d366; color:#25d366;">WhatsApp Enquiry</a>
               <button type="button" class="btn btn-outline" onclick="window.print()">Print Dossier</button>
             </div>
           </div>
@@ -725,6 +726,7 @@ function buildProjectPage(p) {
   <footer style="background:#11100e; color:#cfc6b8; padding:22px 16px; text-align:center; font-size:0.82rem; line-height:1.6; border-top:1px solid rgba(196,149,45,0.22);">
     <p style="max-width:1040px; margin:0 auto;"><strong>Disclaimer:</strong> krisalatownships.com is an independent informational real estate showcase portal and is <em>not</em> the official website of Krisala Developers or Hiranandani Communities. All images, master layouts, floor plans, pricing, and availability are indicative artistic impressions subject to change. Verify all phase-wise MahaRERA details at <a href="https://maharera.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" style="color:#d4a74a;">maharera.mahaonline.gov.in</a>. <a href="/disclaimer/" style="color:#d4a74a; text-decoration:underline;">Disclaimer</a> &bull; <a href="/privacy-policy/" style="color:#d4a74a; text-decoration:underline;">Privacy</a> &bull; <a href="/terms/" style="color:#d4a74a; text-decoration:underline;">Terms</a> &bull; <a href="/contact/" style="color:#d4a74a; text-decoration:underline;">Contact</a></p>
   </footer>
+  <script src="/js/whatsapp.js" defer></script>
 </body>
 </html>`;
 }
@@ -842,6 +844,7 @@ function buildDirectoryPage() {
   <footer style="background:#11100e; color:#cfc6b8; padding:22px 16px; text-align:center; font-size:0.82rem; line-height:1.6; border-top:1px solid rgba(196,149,45,0.22);">
     <p style="max-width:1040px; margin:0 auto;"><strong>Disclaimer:</strong> krisalatownships.com is an independent informational real estate showcase portal and is <em>not</em> the official website of Krisala Developers or Hiranandani Communities. All images, master layouts, floor plans, pricing, and availability are indicative artistic impressions subject to change. Verify all phase-wise MahaRERA details at <a href="https://maharera.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" style="color:#d4a74a;">maharera.mahaonline.gov.in</a>. <a href="/disclaimer/" style="color:#d4a74a; text-decoration:underline;">Disclaimer</a> &bull; <a href="/privacy-policy/" style="color:#d4a74a; text-decoration:underline;">Privacy</a> &bull; <a href="/terms/" style="color:#d4a74a; text-decoration:underline;">Terms</a> &bull; <a href="/contact/" style="color:#d4a74a; text-decoration:underline;">Contact</a></p>
   </footer>
+  <script src="/js/whatsapp.js" defer></script>
 </body>
 </html>`;
 }

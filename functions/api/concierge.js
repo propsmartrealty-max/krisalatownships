@@ -106,21 +106,38 @@ export async function onRequestPost(context) {
 
   // 3. Zero-key grounded fallback using canonical fact sheet
   const q = question.toLowerCase();
-  const matches = (facts?.projects || [])
-    .filter((p) =>
-      [p.name, p.corridor, p.location, p.category, p.status, p.configurations]
-        .join(" ")
-        .toLowerCase()
-        .includes(q.split(/\s+/)[0] || "")
-    )
-    .slice(0, 5);
+  const stop = new Set(["the","and","for","are","with","from","what","which","tell","about","show","how","does","this","that","near","in","of","to","is","on","a","i","me","my","you","do"]);
+  const terms = q.replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter((w) => w.length > 1 && !stop.has(w));
+  const scored = (facts?.projects || [])
+    .map((p) => {
+      const hay = [p.name, p.corridor, p.location, p.category, p.status, p.configurations, p.summary].join(" ").toLowerCase();
+      const score = terms.reduce((s, t) => s + (hay.includes(t) ? 1 : 0), 0);
+      return { p, score };
+    })
+    .filter((x) => x.score > 0)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 5)
+    .map((x) => x.p);
+
+  let answer;
+  if (q.includes("rera") || q.includes("maharera")) {
+    answer = "Every active/new-launch project page lists its MahaRERA/regulatory reference. Always verify phase-wise registrations independently on https://maharera.mahaonline.gov.in/. Read our 6-step guide: https://krisalatownships.com/guides/maharera-verification-checklist-pune/";
+  } else if (q.includes("emi") || q.includes("stamp duty") || q.includes("loan")) {
+    answer = "Model monthly EMI and Maharashtra stamp duty (7% male / 6% women concession) at https://krisalatownships.com/emi-calculator/ and read https://krisalatownships.com/guides/home-loan-emi-stamp-duty-guide-maharashtra-2027/";
+  } else if (q.includes("compare")) {
+    answer = "Compare any 3 projects side-by-side at https://krisalatownships.com/compare/ (e.g., North Hinjawadi vs. Nagpur Golf Township).";
+  } else if (scored.length) {
+    answer = `Here are the matching projects on krisalatownships.com:\n` +
+      scored.map((p) => `• ${p.name} — ${p.corridor} (${p.status})\n  Configs: ${p.configurations}\n  ${p.url}`).join("\n") +
+      `\n\nFor brochures, floor plans, or site visits, call/WhatsApp +91 77440 09295.`;
+  } else {
+    answer = "Explore all 26 standalone project entities at https://krisalatownships.com/projects/ or Nagpur Golf Township at https://krisalatownships.com/projects/krisala-hiranandani-nagpur-township/. For direct help, WhatsApp +91 77440 09295.";
+  }
 
   return json({
     ok: true,
     provider: "grounded-facts",
-    answer: matches.length
-      ? `Matching projects on krisalatownships.com: ${matches.map((p) => `${p.name} (${p.corridor}, ${p.status} — ${p.url})`).join("; ")}. For full details call/WhatsApp +91 77440 09295.`
-      : "Explore all 26 standalone project entities at https://krisalatownships.com/projects/ or WhatsApp +91 77440 09295.",
-    matches,
+    answer,
+    matches: scored,
   });
 }

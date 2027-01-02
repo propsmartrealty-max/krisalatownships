@@ -963,7 +963,48 @@ fs.writeFileSync(path.join(ROOT, "sitemap.xml"), buildSitemap(), "utf8");
 fs.writeFileSync(path.join(ROOT, "feed.xml"), buildRssFeed(), "utf8");
 fs.writeFileSync(
   path.join(ROOT, "robots.txt"),
-  `User-agent: *\nContent-Signal: ai-train=no, search=yes, ai-input=no\nAllow: /\nSitemap: ${SITE_URL}/sitemap.xml\nSitemap: ${SITE_URL}/sitemap-index.xml\n`,
+  `# robots.txt — ${SITE_URL}/
+# Explicitly welcomes Search & AI Citation crawlers while preserving Content-Signal preferences.
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: *
+Content-Signal: ai-train=no, search=yes, ai-input=no
+Allow: /
+
+Sitemap: ${SITE_URL}/sitemap.xml
+Sitemap: ${SITE_URL}/sitemap-index.xml
+
+# AI Discovery Indexes:
+# llms.txt: ${SITE_URL}/llms.txt
+# llms-full.txt: ${SITE_URL}/llms-full.txt
+# ai-facts.json: ${SITE_URL}/ai-facts.json
+`,
   "utf8"
 );
 

@@ -48,3 +48,4 @@
 - [Privacy Policy](https://krisalatownships.com/privacy-policy/)
 - [Terms of Use](https://krisalatownships.com/terms/)
 - [Contact & Inquiry Desk](https://krisalatownships.com/contact/)
+- [Canonical AI Citation Fact Sheet (JSON)](https://krisalatownships.com/ai-facts.json)

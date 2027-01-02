@@ -1,0 +1,433 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2027-01-02T07:38:00Z",
+  "site": "https://krisalatownships.com/",
+  "title": "Krisala Townships — Independent Real Estate Showcase (Pune, PCMC & Nagpur)",
+  "disclaimer": "Independent informational real estate showcase portal; not the official developer website. Verify all phase-wise MahaRERA details at https://maharera.mahaonline.gov.in/.",
+  "contact": {
+    "phone": "+91 77440 09295",
+    "whatsapp": "https://wa.me/917744009295",
+    "email": "info@krisalatownships.com",
+    "inquiryApi": "https://krisalatownships.com/api/lead"
+  },
+  "counts": {
+    "projects": 26,
+    "corridors": 10,
+    "guides": 14,
+    "sitemapUrls": 90
+  },
+  "discovery": {
+    "sitemap": "https://krisalatownships.com/sitemap.xml",
+    "sitemapIndex": "https://krisalatownships.com/sitemap-index.xml",
+    "rssFeed": "https://krisalatownships.com/feed.xml",
+    "jsonFeed": "https://krisalatownships.com/projects-feed.json",
+    "llmsTxt": "https://krisalatownships.com/llms.txt",
+    "llmsFullTxt": "https://krisalatownships.com/llms-full.txt",
+    "mcpServerCard": "https://krisalatownships.com/.well-known/mcp/server-card.json",
+    "agentCard": "https://krisalatownships.com/.well-known/agent-card.json",
+    "apiCatalog": "https://krisalatownships.com/.well-known/api-catalog",
+    "disclaimerPage": "https://krisalatownships.com/disclaimer/"
+  },
+  "corridors": [
+    {
+      "name": "Vadgaon–Lonavala",
+      "subtitle": "63-Acre Plotted Estate",
+      "projectCount": 1,
+      "url": "https://krisalatownships.com/locations/vadgaon-lonavala/"
+    },
+    {
+      "name": "Mamurdi",
+      "subtitle": "Boutique Living",
+      "projectCount": 1,
+      "url": "https://krisalatownships.com/locations/mamurdi/"
+    },
+    {
+      "name": "Ravet",
+      "subtitle": "Mukai Chowk Hub",
+      "projectCount": 1,
+      "url": "https://krisalatownships.com/locations/ravet/"
+    },
+    {
+      "name": "Punawale",
+      "subtitle": "Forest Reserve Belt",
+      "projectCount": 5,
+      "url": "https://krisalatownships.com/locations/punawale/"
+    },
+    {
+      "name": "Tathawade",
+      "subtitle": "3.5M+ Sq. Ft. Core",
+      "projectCount": 9,
+      "url": "https://krisalatownships.com/locations/tathawade/"
+    },
+    {
+      "name": "Hinjawadi",
+      "subtitle": "105-Acre Township & IT",
+      "projectCount": 3,
+      "url": "https://krisalatownships.com/locations/hinjawadi/"
+    },
+    {
+      "name": "Wakad",
+      "subtitle": "Central Wakad & Studios",
+      "projectCount": 3,
+      "url": "https://krisalatownships.com/locations/wakad/"
+    },
+    {
+      "name": "Balewadi",
+      "subtitle": "High Street Studios",
+      "projectCount": 1,
+      "url": "https://krisalatownships.com/locations/balewadi/"
+    },
+    {
+      "name": "Hadapsar",
+      "subtitle": "East Pune Flagship",
+      "projectCount": 1,
+      "url": "https://krisalatownships.com/locations/hadapsar/"
+    },
+    {
+      "name": "Nagpur",
+      "subtitle": "105-Acre Golf Township",
+      "projectCount": 1,
+      "url": "https://krisalatownships.com/locations/nagpur/"
+    }
+  ],
+  "projects": [
+    {
+      "id": "krisala-central-wakad",
+      "name": "Krisala Central Wakad",
+      "corridor": "Wakad",
+      "location": "Central Wakad, Pune",
+      "category": "Residential",
+      "status": "New Launch",
+      "configurations": "Ultra-Luxury Art Deco Residences",
+      "summary": "An Art Deco Landmark, Uncompromised by Form — by Padma Bhushan Ar. Hafeez Contractor.",
+      "url": "https://krisalatownships.com/projects/krisala-central-wakad/",
+      "entityJson": "https://krisalatownships.com/projects/krisala-central-wakad/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/krisala-central-wakad/feed.xml"
+    },
+    {
+      "id": "krisala-hiranandani-township",
+      "name": "Krisala × Hiranandani Township",
+      "corridor": "Hinjawadi",
+      "location": "North Hinjawadi, Pune",
+      "category": "Township",
+      "status": "Ongoing",
+      "configurations": "1, 2, 3 & 4 BHK / Duplexes",
+      "summary": "105+ acre resort-style integrated ecosystem with 40 acres of hospitality & leisure.",
+      "url": "https://krisalatownships.com/projects/krisala-hiranandani-township/",
+      "entityJson": "https://krisalatownships.com/projects/krisala-hiranandani-township/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/krisala-hiranandani-township/feed.xml"
+    },
+    {
+      "id": "krisala-hiranandani-nagpur-township",
+      "name": "Krisala × Hiranandani Nagpur Township",
+      "corridor": "Nagpur",
+      "location": "Ladgaon / Bid Borgaon Dam, Wardha Rd–MIHAN, Nagpur",
+      "category": "Township",
+      "status": "New Launch",
+      "configurations": "NA Residential Plots (1,200–2,400+ Sq. Ft.) & 3/4 BHK Villas",
+      "summary": "Central India’s first ~105-acre golf & lakeside township overlooking Bid Borgaon Dam in New Nagpur / MIHAN.",
+      "url": "https://krisalatownships.com/projects/krisala-hiranandani-nagpur-township/",
+      "entityJson": "https://krisalatownships.com/projects/krisala-hiranandani-nagpur-township/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/krisala-hiranandani-nagpur-township/feed.xml"
+    },
+    {
+      "id": "krisala-land-of-dreams",
+      "name": "Krisala Land of Dreams",
+      "corridor": "Vadgaon-Lonavala",
+      "location": "Vadgaon–Lonavala Growth Corridor, Pune",
+      "category": "Plotted",
+      "status": "Ongoing",
+      "configurations": "Collector-Sanctioned NA Villa Plots",
+      "summary": "A 63-acre Bali-inspired sanctuary of clear-title NA villa plots near Lonavala.",
+      "url": "https://krisalatownships.com/projects/krisala-land-of-dreams/",
+      "entityJson": "https://krisalatownships.com/projects/krisala-land-of-dreams/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/krisala-land-of-dreams/feed.xml"
+    },
+    {
+      "id": "krisala-aventis",
+      "name": "Krisala Aventis",
+      "corridor": "Tathawade",
+      "location": "Tathawade, Pune (Aundh–Ravet BRTS Rd)",
+      "category": "Residential",
+      "status": "Ongoing",
+      "configurations": "Premium 2 & 3 Bed Residences",
+      "summary": "Mindful, guilt-free English-garden residences on Aundh–Ravet BRTS Road.",
+      "url": "https://krisalatownships.com/projects/krisala-aventis/",
+      "entityJson": "https://krisalatownships.com/projects/krisala-aventis/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/krisala-aventis/feed.xml"
+    },
+    {
+      "id": "krisala-zoy-plus",
+      "name": "Krisala ZOY⁺",
+      "corridor": "Hinjawadi",
+      "location": "Hinjawadi Phase 1, Pune",
+      "category": "Residential",
+      "status": "Ongoing",
+      "configurations": "2 & 3 Bed Configurations",
+      "summary": "Smart metropolitan living right in front of Padmabhushan Chowk Metro Station.",
+      "url": "https://krisalatownships.com/projects/krisala-zoy-plus/",
+      "entityJson": "https://krisalatownships.com/projects/krisala-zoy-plus/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/krisala-zoy-plus/feed.xml"
+    },
+    {
+      "id": "41-luxovert",
+      "name": "41 Luxovert",
+      "corridor": "Tathawade",
+      "location": "Tathawade, Pune",
+      "category": "Residential",
+      "status": "Sold Out",
+      "configurations": "2, 3 & 4 BHK Luxury Homes",
+      "summary": "A celebrated Krisala Classics luxury address in Tathawade — fully sold out.",
+      "url": "https://krisalatownships.com/projects/41-luxovert/",
+      "entityJson": "https://krisalatownships.com/projects/41-luxovert/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/41-luxovert/feed.xml"
+    },
+    {
+      "id": "41-zillenia",
+      "name": "41 Zillenia",
+      "corridor": "Punawale",
+      "location": "Punawale, Pune",
+      "category": "Residential",
+      "status": "Sold Out",
+      "configurations": "2 & 3 BHK Smart Homes",
+      "summary": "Built for the Zillenial generation bordering Punawale Forest Reserve.",
+      "url": "https://krisalatownships.com/projects/41-zillenia/",
+      "entityJson": "https://krisalatownships.com/projects/41-zillenia/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/41-zillenia/feed.xml"
+    },
+    {
+      "id": "41-commune-wakad",
+      "name": "41 Commune Wakad",
+      "corridor": "Wakad",
+      "location": "Wakad, Pune",
+      "category": "Commercial",
+      "status": "Ongoing",
+      "configurations": "Studios, Retail & Co-Working",
+      "summary": "Wakad’s active commercial & studio destination built for high footfall.",
+      "url": "https://krisalatownships.com/projects/41-commune-wakad/",
+      "entityJson": "https://krisalatownships.com/projects/41-commune-wakad/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/41-commune-wakad/feed.xml"
+    },
+    {
+      "id": "41-west-world",
+      "name": "41 West World",
+      "corridor": "Balewadi",
+      "location": "Balewadi, Pune",
+      "category": "Commercial",
+      "status": "Sold Out",
+      "configurations": "1 RK & 1 BHK Furnished Studios",
+      "summary": "Contemporary studio living & co-working near Balewadi High Street.",
+      "url": "https://krisalatownships.com/projects/41-west-world/",
+      "entityJson": "https://krisalatownships.com/projects/41-west-world/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/41-west-world/feed.xml"
+    },
+    {
+      "id": "krisala-shakai",
+      "name": "Krisala Shakai",
+      "corridor": "Tathawade",
+      "location": "Tathawade, Pune",
+      "category": "Commercial",
+      "status": "Sold Out",
+      "configurations": "Retail & Boutique Commercial",
+      "summary": "Harmonious commercial architecture serving Tathawade’s thriving families.",
+      "url": "https://krisalatownships.com/projects/krisala-shakai/",
+      "entityJson": "https://krisalatownships.com/projects/krisala-shakai/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/krisala-shakai/feed.xml"
+    },
+    {
+      "id": "41-commune-hinjawadi",
+      "name": "41 Commune Hinjawadi",
+      "corridor": "Hinjawadi",
+      "location": "Hinjawadi Phase 2, Pune",
+      "category": "Commercial",
+      "status": "Sold Out",
+      "configurations": "Studios, Co-Working & High-Street",
+      "summary": "Where studio living, co-working, and high-street retail converge in Phase 2.",
+      "url": "https://krisalatownships.com/projects/41-commune-hinjawadi/",
+      "entityJson": "https://krisalatownships.com/projects/41-commune-hinjawadi/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/41-commune-hinjawadi/feed.xml"
+    },
+    {
+      "id": "41-cityhub",
+      "name": "41 CityHub",
+      "corridor": "Hadapsar",
+      "location": "Hadapsar, Pune East",
+      "category": "Commercial",
+      "status": "Completed",
+      "configurations": "Retail & Commercial Offices",
+      "summary": "Prime business destination in eastern Pune.",
+      "url": "https://krisalatownships.com/projects/41-cityhub/",
+      "entityJson": "https://krisalatownships.com/projects/41-cityhub/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/41-cityhub/feed.xml"
+    },
+    {
+      "id": "41-cosmo",
+      "name": "41 Cosmo",
+      "corridor": "Tathawade",
+      "location": "Tathawade, Pune",
+      "category": "Residential",
+      "status": "Completed",
+      "configurations": "2, 3 & 4 BHK (+0.25 Bed)",
+      "summary": "India’s First +0.25 Bed Residences.",
+      "url": "https://krisalatownships.com/projects/41-cosmo/",
+      "entityJson": "https://krisalatownships.com/projects/41-cosmo/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/41-cosmo/feed.xml"
+    },
+    {
+      "id": "41-cosmo-nxt",
+      "name": "41 Cosmo NXT",
+      "corridor": "Tathawade",
+      "location": "Tathawade, Pune",
+      "category": "Residential",
+      "status": "Completed",
+      "configurations": "1 & 2 BHK (+0.25 Bed)",
+      "summary": "India’s First +0.25 Bed Residences — Next-Gen Edition.",
+      "url": "https://krisalatownships.com/projects/41-cosmo-nxt/",
+      "entityJson": "https://krisalatownships.com/projects/41-cosmo-nxt/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/41-cosmo-nxt/feed.xml"
+    },
+    {
+      "id": "41-evoke",
+      "name": "41 Evoke",
+      "corridor": "Ravet",
+      "location": "Mukai Chowk, Ravet",
+      "category": "Commercial",
+      "status": "Completed",
+      "configurations": "Offices, Shops, Showrooms & Homes",
+      "summary": "Offices, shops, showrooms & elevated residences at Mukai Chowk.",
+      "url": "https://krisalatownships.com/projects/41-evoke/",
+      "entityJson": "https://krisalatownships.com/projects/41-evoke/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/41-evoke/feed.xml"
+    },
+    {
+      "id": "41-elite",
+      "name": "41 Elite",
+      "corridor": "Tathawade",
+      "location": "Tathawade, Pune",
+      "category": "Residential",
+      "status": "Completed",
+      "configurations": "2, 2.5 & 3 Bed Residences",
+      "summary": "2, 2.5 & 3 Bed Residences with ground-level conveniences.",
+      "url": "https://krisalatownships.com/projects/41-elite/",
+      "entityJson": "https://krisalatownships.com/projects/41-elite/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/41-elite/feed.xml"
+    },
+    {
+      "id": "41-estera",
+      "name": "41 Estera",
+      "corridor": "Punawale",
+      "location": "Punawale, Pune",
+      "category": "Residential",
+      "status": "Completed",
+      "configurations": "2 & 3 BHK Green Homes",
+      "summary": "Award-winning delivered community in Punawale.",
+      "url": "https://krisalatownships.com/projects/41-estera/",
+      "entityJson": "https://krisalatownships.com/projects/41-estera/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/41-estera/feed.xml"
+    },
+    {
+      "id": "41-magia",
+      "name": "41 Magia",
+      "corridor": "Mamurdi",
+      "location": "Sai Nagar, Mamurdi, Pune",
+      "category": "Residential",
+      "status": "Completed",
+      "configurations": "1 & 2 Bed Residences",
+      "summary": "1 & 2 Bed Residences framed by Mamurdi’s breezy green outskirts.",
+      "url": "https://krisalatownships.com/projects/41-magia/",
+      "entityJson": "https://krisalatownships.com/projects/41-magia/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/41-magia/feed.xml"
+    },
+    {
+      "id": "41-adora",
+      "name": "41 Adora",
+      "corridor": "Tathawade",
+      "location": "Tathawade, Pune",
+      "category": "Residential",
+      "status": "Completed",
+      "configurations": "1 & 2 Bed Residences",
+      "summary": "1 & 2 Bed Residences tailored for effortless urban warmth.",
+      "url": "https://krisalatownships.com/projects/41-adora/",
+      "entityJson": "https://krisalatownships.com/projects/41-adora/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/41-adora/feed.xml"
+    },
+    {
+      "id": "41-etasha",
+      "name": "41 Etasha",
+      "corridor": "Punawale",
+      "location": "Pune West Corridor",
+      "category": "Residential",
+      "status": "Completed",
+      "configurations": "Modern Residential Homes",
+      "summary": "Balanced everyday living in West Pune’s growth corridor.",
+      "url": "https://krisalatownships.com/projects/41-etasha/",
+      "entityJson": "https://krisalatownships.com/projects/41-etasha/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/41-etasha/feed.xml"
+    },
+    {
+      "id": "41-earth",
+      "name": "41 Earth",
+      "corridor": "Punawale",
+      "location": "Pune West / PCMC",
+      "category": "Residential",
+      "status": "Completed",
+      "configurations": "Urban Residences",
+      "summary": "Grounded, nature-conscious living in Krisala’s delivered lineage.",
+      "url": "https://krisalatownships.com/projects/41-earth/",
+      "entityJson": "https://krisalatownships.com/projects/41-earth/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/41-earth/feed.xml"
+    },
+    {
+      "id": "41-presidency-tower",
+      "name": "41 Presidency Tower",
+      "corridor": "Wakad",
+      "location": "Wakad, Pune",
+      "category": "Residential",
+      "status": "Completed",
+      "configurations": "Furnished Studio Apartments",
+      "summary": "Furnished studio apartments adjacent to Krisala Central Wakad.",
+      "url": "https://krisalatownships.com/projects/41-presidency-tower/",
+      "entityJson": "https://krisalatownships.com/projects/41-presidency-tower/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/41-presidency-tower/feed.xml"
+    },
+    {
+      "id": "krisala-palash",
+      "name": "Krisala Palash",
+      "corridor": "Tathawade",
+      "location": "Pune West / PCMC",
+      "category": "Residential",
+      "status": "Completed",
+      "configurations": "Family Residences",
+      "summary": "An enduring early chapter in Krisala’s legacy of homeowner trust.",
+      "url": "https://krisalatownships.com/projects/krisala-palash/",
+      "entityJson": "https://krisalatownships.com/projects/krisala-palash/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/krisala-palash/feed.xml"
+    },
+    {
+      "id": "krisala-padmaja",
+      "name": "Krisala Padmaja",
+      "corridor": "Tathawade",
+      "location": "Tathawade, Pune",
+      "category": "Residential",
+      "status": "Completed",
+      "configurations": "Residential Apartments",
+      "summary": "Thoughtful family homes delivered in Tathawade’s thriving hub.",
+      "url": "https://krisalatownships.com/projects/krisala-padmaja/",
+      "entityJson": "https://krisalatownships.com/projects/krisala-padmaja/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/krisala-padmaja/feed.xml"
+    },
+    {
+      "id": "krisanta-skyline",
+      "name": "Krisanta Skyline",
+      "corridor": "Punawale",
+      "location": "Pune West Corridor",
+      "category": "Residential",
+      "status": "Completed",
+      "configurations": "1 & 2 Bed Residences",
+      "summary": "1 & 2 Bed Residences designed for bright, optimistic urban living.",
+      "url": "https://krisalatownships.com/projects/krisanta-skyline/",
+      "entityJson": "https://krisalatownships.com/projects/krisanta-skyline/entity.json",
+      "feedXml": "https://krisalatownships.com/projects/krisanta-skyline/feed.xml"
+    }
+  ]
+}

@@ -63,6 +63,11 @@
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=3600
 
+/ai-facts.json
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
+
 /openapi.json
   Content-Type: application/vnd.oai.openapi+json; charset=utf-8
   Access-Control-Allow-Origin: *
@@ -72,4 +77,4 @@
   Access-Control-Allow-Origin: *
 
 /
-  Link: </.well-known/api-catalog>; rel="api-catalog", </openapi.json>; rel="service-desc"; type="application/vnd.oai.openapi+json", </projects/>; rel="service-doc"; type="text/html", </projects-feed.json>; rel="describedby"; type="application/feed+json", </sitemap.xml>; rel="sitemap"; type="application/xml", </feed.xml>; rel="alternate"; type="application/rss+xml"
+  Link: </.well-known/api-catalog>; rel="api-catalog", </openapi.json>; rel="service-desc"; type="application/vnd.oai.openapi+json", </projects/>; rel="service-doc"; type="text/html", </projects-feed.json>; rel="describedby"; type="application/feed+json", </ai-facts.json>; rel="describedby"; type="application/json", </llms.txt>; rel="alternate"; type="text/plain", </sitemap.xml>; rel="sitemap"; type="application/xml", </feed.xml>; rel="alternate"; type="application/rss+xml"

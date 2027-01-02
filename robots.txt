@@ -1,5 +1,41 @@
+# robots.txt — https://krisalatownships.com/
+# Explicitly welcomes Search & AI Citation crawlers while preserving Content-Signal preferences.
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
 User-agent: *
 Content-Signal: ai-train=no, search=yes, ai-input=no
 Allow: /
+
 Sitemap: https://krisalatownships.com/sitemap.xml
 Sitemap: https://krisalatownships.com/sitemap-index.xml
+
+# AI Discovery Indexes:
+# llms.txt: https://krisalatownships.com/llms.txt
+# llms-full.txt: https://krisalatownships.com/llms-full.txt
+# ai-facts.json: https://krisalatownships.com/ai-facts.json

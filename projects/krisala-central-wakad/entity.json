@@ -32,10 +32,10 @@
         "https://krisalatownships.com/projects/krisala-central-wakad/"
       ],
       "image": [
-        "https://krisalatownships.com/assets/interiors-signature.jpg",
-        "https://krisalatownships.com/assets/aventis-luxovert.jpg",
-        "https://krisalatownships.com/assets/sky-balcony.jpg",
-        "https://krisalatownships.com/assets/amenity-clubhouse.jpg"
+        "https://krisala.com/uploads/projects/krisala-central-wakad/featured-1920x1080/1798527804184-the-grand-soiree-deck.webp",
+        "https://krisala.com/projects/central-wakad/arrival.webp",
+        "https://krisala.com/projects/central-wakad/private-decks.webp",
+        "https://krisala.com/projects/central-wakad/sky-clubhouse.webp"
       ],
       "address": {
         "@type": "PostalAddress",
@@ -160,7 +160,7 @@
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://krisalatownships.com/assets/interiors-signature.jpg"
+        "url": "https://krisala.com/uploads/projects/krisala-central-wakad/featured-600x600/1798635138068-signature-600x600.webp"
       },
       "breadcrumb": {
         "@id": "https://krisalatownships.com/projects/krisala-central-wakad/#breadcrumb"
@@ -206,7 +206,7 @@
       "@id": "https://krisalatownships.com/projects/krisala-central-wakad/#article",
       "headline": "Krisala Central Wakad (Wakad, Pune) — Floor Plans, Master Layout & Guide",
       "description": "An Art Deco Landmark, Uncompromised by Form — by Padma Bhushan Ar. Hafeez Contractor.",
-      "image": "https://krisalatownships.com/assets/interiors-signature.jpg",
+      "image": "https://krisala.com/uploads/projects/krisala-central-wakad/featured-600x600/1798635138068-signature-600x600.webp",
       "datePublished": "2027-01-01",
       "dateModified": "2027-01-01",
       "author": {
@@ -218,7 +218,7 @@
         "name": "Krisala Developers",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://krisalatownships.com/assets/krisala-logo.svg"
+          "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
       "about": {

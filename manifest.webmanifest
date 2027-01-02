@@ -8,12 +8,12 @@
   "theme_color": "#c4952d",
   "icons": [
     {
-      "src": "/assets/krisala-logo.svg",
+      "src": "https://krisala.com/icon.svg?43c79a3c4fe2c209",
       "sizes": "any",
       "type": "image/svg+xml"
     },
     {
-      "src": "/assets/krisala-logo.svg",
+      "src": "https://krisala.com/icon.svg?43c79a3c4fe2c209",
       "sizes": "any",
       "type": "image/svg+xml"
     }

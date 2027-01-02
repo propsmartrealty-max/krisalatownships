@@ -160,7 +160,7 @@
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://krisalatownships.com/assets/commercial-commune.jpg"
+        "url": "https://krisala.com/uploads/projects/krisala-shakai/featured-600x600/1798635268751-shakai-600x600.webp"
       },
       "breadcrumb": {
         "@id": "https://krisalatownships.com/projects/krisala-shakai/#breadcrumb"
@@ -206,7 +206,7 @@
       "@id": "https://krisalatownships.com/projects/krisala-shakai/#article",
       "headline": "Krisala Shakai (Tathawade, Pune) — Floor Plans, Master Layout & Guide",
       "description": "Harmonious commercial architecture serving Tathawade’s thriving families.",
-      "image": "https://krisalatownships.com/assets/commercial-commune.jpg",
+      "image": "https://krisala.com/uploads/projects/krisala-shakai/featured-600x600/1798635268751-shakai-600x600.webp",
       "datePublished": "2027-01-01",
       "dateModified": "2027-01-01",
       "author": {
@@ -218,7 +218,7 @@
         "name": "Krisala Developers",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://krisalatownships.com/assets/krisala-logo.svg"
+          "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
       "about": {

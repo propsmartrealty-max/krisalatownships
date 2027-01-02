@@ -405,7 +405,7 @@ function buildGuidePage(g) {
         publisher: {
           "@type": "Organization",
           name: "Krisala Developers",
-          logo: { "@type": "ImageObject", url: "https://krisalatownships.com/assets/krisala-logo.svg" },
+          logo: { "@type": "ImageObject", url: "https://krisala.com/krisala-white-logo.webp" },
         },
         mainEntityOfPage: canonical,
       },
@@ -443,7 +443,7 @@ function buildGuidePage(g) {
   <meta property="og:url" content="${canonical}">
   <meta property="og:image" content="https://krisalatownships.com/assets/hero-township.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/svg+xml" href="/assets/krisala-logo.svg">
+  <link rel="icon" type="image/svg+xml" href="https://krisala.com/icon.svg?43c79a3c4fe2c209">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../css/styles.css">
   <link rel="stylesheet" href="../../css/project-page.css">
@@ -452,7 +452,7 @@ function buildGuidePage(g) {
 <body style="background:var(--travertine);">
   <header class="site-header scrolled">
     <div class="nav-inner">
-      <a href="../../index.html" class="brand-logo"><img src="/assets/krisala-logo.svg" onerror="this.onerror=null;this.src='/assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="40" style="object-fit:contain;"></a>
+      <a href="../../index.html" class="brand-logo"><img src="https://krisala.com/krisala-white-logo.webp" onerror="this.onerror=null;this.src='/assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="40" style="object-fit:contain;"></a>
       <nav><ul class="nav-links"><li><a href="../../index.html">Home</a></li><li><a href="../../projects/index.html">All 26 Projects</a></li><li><a href="../index.html">All Guides</a></li><li><a href="../../compare/index.html">Compare</a></li></ul></nav>
     </div>
   </header>
@@ -544,7 +544,7 @@ function buildGuidesHub() {
   <meta property="og:url" content="${canonical}">
   <meta property="og:image" content="https://krisalatownships.com/assets/hero-township.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/svg+xml" href="/assets/krisala-logo.svg">
+  <link rel="icon" type="image/svg+xml" href="https://krisala.com/icon.svg?43c79a3c4fe2c209">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/styles.css">
   <link rel="stylesheet" href="../css/project-page.css">
@@ -553,7 +553,7 @@ function buildGuidesHub() {
 <body style="background:var(--travertine);">
   <header class="site-header scrolled">
     <div class="nav-inner">
-      <a href="../index.html" class="brand-logo"><img src="/assets/krisala-logo.svg" onerror="this.onerror=null;this.src='../assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="40" style="object-fit:contain;"></a>
+      <a href="../index.html" class="brand-logo"><img src="https://krisala.com/krisala-white-logo.webp" onerror="this.onerror=null;this.src='/assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="40" style="object-fit:contain;"></a>
       <nav><ul class="nav-links"><li><a href="../index.html">Home</a></li><li><a href="../projects/index.html">All 26 Projects</a></li><li><a href="../locations/index.html">Locations</a></li><li><a href="../compare/index.html">Compare</a></li></ul></nav>
     </div>
   </header>

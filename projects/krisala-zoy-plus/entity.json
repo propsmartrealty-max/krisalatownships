@@ -32,10 +32,10 @@
         "https://krisalatownships.com/projects/krisala-zoy-plus/"
       ],
       "image": [
-        "https://krisalatownships.com/assets/zoy-urban.jpg",
-        "https://krisalatownships.com/assets/aventis-luxovert.jpg",
-        "https://krisalatownships.com/assets/amenity-clubhouse.jpg",
-        "https://krisalatownships.com/assets/interiors-signature.jpg"
+        "https://krisala.com/uploads/projects/krisala-zoy/gallery-1200x600/1798721646039-3789-krisala-zoy-gate-view-09-01-copy.webp",
+        "https://krisala.com/uploads/projects/krisala-zoy/gallery-1200x600/1798721650659-3789-krisala-zoy-image-02.webp",
+        "https://krisala.com/uploads/projects/krisala-zoy/gallery-1200x600/1798721653782-3789-krisala-zoy-image-03.webp",
+        "https://krisala.com/uploads/projects/krisala-zoy/gallery-1200x600/1798721656840-3789-krisala-zoy-image-04.webp"
       ],
       "address": {
         "@type": "PostalAddress",
@@ -160,7 +160,7 @@
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://krisalatownships.com/assets/zoy-urban.jpg"
+        "url": "https://krisala.com/uploads/projects/krisala-zoy/featured-600x600/1798527796396-hero-banner-zoy-03.webp"
       },
       "breadcrumb": {
         "@id": "https://krisalatownships.com/projects/krisala-zoy-plus/#breadcrumb"
@@ -206,7 +206,7 @@
       "@id": "https://krisalatownships.com/projects/krisala-zoy-plus/#article",
       "headline": "Krisala ZOY⁺ (Hinjawadi, Pune) — Floor Plans, Master Layout & Guide",
       "description": "Smart metropolitan living right in front of Padmabhushan Chowk Metro Station.",
-      "image": "https://krisalatownships.com/assets/zoy-urban.jpg",
+      "image": "https://krisala.com/uploads/projects/krisala-zoy/featured-600x600/1798527796396-hero-banner-zoy-03.webp",
       "datePublished": "2027-01-01",
       "dateModified": "2027-01-01",
       "author": {
@@ -218,7 +218,7 @@
         "name": "Krisala Developers",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://krisalatownships.com/assets/krisala-logo.svg"
+          "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
       "about": {

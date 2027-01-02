@@ -160,7 +160,7 @@
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://krisalatownships.com/assets/commercial-commune.jpg"
+        "url": "https://krisala.com/uploads/projects/41-commune-hinjawadi/featured-600x600/1798526409796-hero-banner-41-commune-hinjawadi-03.webp"
       },
       "breadcrumb": {
         "@id": "https://krisalatownships.com/projects/41-commune-hinjawadi/#breadcrumb"
@@ -206,7 +206,7 @@
       "@id": "https://krisalatownships.com/projects/41-commune-hinjawadi/#article",
       "headline": "41 Commune Hinjawadi (Hinjawadi, Pune) — Floor Plans, Master Layout & Guide",
       "description": "Where studio living, co-working, and high-street retail converge in Phase 2.",
-      "image": "https://krisalatownships.com/assets/commercial-commune.jpg",
+      "image": "https://krisala.com/uploads/projects/41-commune-hinjawadi/featured-600x600/1798526409796-hero-banner-41-commune-hinjawadi-03.webp",
       "datePublished": "2027-01-01",
       "dateModified": "2027-01-01",
       "author": {
@@ -218,7 +218,7 @@
         "name": "Krisala Developers",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://krisalatownships.com/assets/krisala-logo.svg"
+          "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
       "about": {

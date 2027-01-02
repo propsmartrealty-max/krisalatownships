@@ -300,7 +300,7 @@ function buildEntityJson(p, bp, faqs) {
         publisher: {
           "@type": "Organization",
           name: "Krisala Developers",
-          logo: { "@type": "ImageObject", url: "https://krisalatownships.com/assets/krisala-logo.svg" },
+          logo: { "@type": "ImageObject", url: "https://krisala.com/krisala-white-logo.webp" },
         },
         about: { "@id": `${canonical}#project` },
         mainEntityOfPage: { "@id": `${canonical}#webpage` },
@@ -398,7 +398,7 @@ function buildProjectPage(p) {
   <meta name="twitter:title" content="${esc(p.name)} — Krisala Developers">
   <meta name="twitter:description" content="${esc(p.tagline)}">
   <meta name="twitter:image" content="${ogImg}">
-  <link rel="icon" type="image/svg+xml" href="/assets/krisala-logo.svg">
+  <link rel="icon" type="image/svg+xml" href="https://krisala.com/icon.svg?43c79a3c4fe2c209">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -410,7 +410,7 @@ function buildProjectPage(p) {
   <header class="site-header scrolled">
     <div class="nav-inner">
       <a href="../../index.html" class="brand-logo" aria-label="Krisala Developers Home">
-        <img src="/assets/krisala-logo.svg" onerror="this.onerror=null;this.src='/assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="40" style="object-fit:contain;">
+        <img src="https://krisala.com/krisala-white-logo.webp" onerror="this.onerror=null;this.src='/assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="40" style="object-fit:contain;">
       </a>
       <nav aria-label="Primary Navigation">
         <ul class="nav-links">
@@ -813,7 +813,7 @@ function buildDirectoryPage() {
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="All 26 Krisala Developers Projects — Pune &amp; PCMC">
   <meta name="twitter:image" content="https://krisalatownships.com/assets/hero-township.jpg">
-  <link rel="icon" type="image/svg+xml" href="/assets/krisala-logo.svg">
+  <link rel="icon" type="image/svg+xml" href="https://krisala.com/icon.svg?43c79a3c4fe2c209">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/styles.css">
   <link rel="stylesheet" href="../css/project-page.css">
@@ -823,7 +823,7 @@ function buildDirectoryPage() {
   <header class="site-header scrolled">
     <div class="nav-inner">
       <a href="../index.html" class="brand-logo">
-        <img src="/assets/krisala-logo.svg" onerror="this.onerror=null;this.src='../assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="40" style="object-fit:contain;">
+        <img src="https://krisala.com/krisala-white-logo.webp" onerror="this.onerror=null;this.src='/assets/krisala-logo.svg'" alt="Krisala Developers" width="160" height="40" style="object-fit:contain;">
       </a>
       <nav><ul class="nav-links"><li><a href="../index.html">Home</a></li><li><a href="../sitemap.xml">Sitemap</a></li><li><a href="../feed.xml">Master RSS</a></li><li><a href="../projects-feed.json">JSON Feed</a></li></ul></nav>
     </div>

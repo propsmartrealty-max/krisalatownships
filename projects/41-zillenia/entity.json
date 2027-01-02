@@ -32,7 +32,7 @@
         "https://krisalatownships.com/projects/41-zillenia/"
       ],
       "image": [
-        "https://krisalatownships.com/assets/sky-balcony.jpg",
+        "https://krisala.com/uploads/projects/41-zillenia-punawale/featured-600x600/1798527199606-hero-banner-41-zillenia-punawale-03.webp",
         "https://krisalatownships.com/assets/amenity-clubhouse.jpg",
         "https://krisalatownships.com/assets/sky-balcony.jpg",
         "https://krisalatownships.com/assets/interiors-signature.jpg"
@@ -160,7 +160,7 @@
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://krisalatownships.com/assets/sky-balcony.jpg"
+        "url": "https://krisala.com/uploads/projects/41-zillenia-punawale/featured-600x600/1798527199606-hero-banner-41-zillenia-punawale-03.webp"
       },
       "breadcrumb": {
         "@id": "https://krisalatownships.com/projects/41-zillenia/#breadcrumb"
@@ -206,7 +206,7 @@
       "@id": "https://krisalatownships.com/projects/41-zillenia/#article",
       "headline": "41 Zillenia (Punawale, Pune) — Floor Plans, Master Layout & Guide",
       "description": "Built for the Zillenial generation bordering Punawale Forest Reserve.",
-      "image": "https://krisalatownships.com/assets/sky-balcony.jpg",
+      "image": "https://krisala.com/uploads/projects/41-zillenia-punawale/featured-600x600/1798527199606-hero-banner-41-zillenia-punawale-03.webp",
       "datePublished": "2027-01-01",
       "dateModified": "2027-01-01",
       "author": {
@@ -218,7 +218,7 @@
         "name": "Krisala Developers",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://krisalatownships.com/assets/krisala-logo.svg"
+          "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
       "about": {

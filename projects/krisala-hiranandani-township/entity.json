@@ -32,10 +32,10 @@
         "https://krisalatownships.com/projects/krisala-hiranandani-township/"
       ],
       "image": [
-        "https://krisalatownships.com/assets/hero-township.jpg",
-        "https://krisalatownships.com/assets/amenity-clubhouse.jpg",
-        "https://krisalatownships.com/assets/aventis-luxovert.jpg",
-        "https://krisalatownships.com/assets/interiors-signature.jpg"
+        "https://krisala.com/uploads/projects/krisala-hiranandani-township/featured/1798470169253-banner-1-.webp",
+        "https://krisala.com/projects/hiranandani-township/racecourse.webp",
+        "https://krisala.com/projects/hiranandani-township/ICON-Cam-14.webp",
+        "https://krisala.com/uploads/projects/krisala-hiranandani-township/gallery/1798024420228-cam-13.webp"
       ],
       "address": {
         "@type": "PostalAddress",
@@ -160,7 +160,7 @@
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://krisalatownships.com/assets/hero-township.jpg"
+        "url": "https://krisala.com/uploads/projects/krisala-hiranandani-township/featured-600x600/1798632174893-hiranandani-600x600.webp"
       },
       "breadcrumb": {
         "@id": "https://krisalatownships.com/projects/krisala-hiranandani-township/#breadcrumb"
@@ -206,7 +206,7 @@
       "@id": "https://krisalatownships.com/projects/krisala-hiranandani-township/#article",
       "headline": "Krisala × Hiranandani Township (Hinjawadi, Pune) — Floor Plans, Master Layout & Guide",
       "description": "105+ acre resort-style integrated ecosystem with 40 acres of hospitality & leisure.",
-      "image": "https://krisalatownships.com/assets/hero-township.jpg",
+      "image": "https://krisala.com/uploads/projects/krisala-hiranandani-township/featured-600x600/1798632174893-hiranandani-600x600.webp",
       "datePublished": "2027-01-01",
       "dateModified": "2027-01-01",
       "author": {
@@ -218,7 +218,7 @@
         "name": "Krisala Developers",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://krisalatownships.com/assets/krisala-logo.svg"
+          "url": "https://krisala.com/krisala-white-logo.webp"
         }
       },
       "about": {

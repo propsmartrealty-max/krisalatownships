@@ -334,24 +334,24 @@ function buildProjectFeed(p, bp) {
     <atom:link href="${feedUrl}" rel="self" type="application/rss+xml"/>
     <item>
       <title>${esc(`${p.name} Overview & Architectural Guide — ${p.status}`)}</title>
-      <link>${canonical}#article</link>
-      <guid isPermaLink="true">${canonical}#article</guid>
+      <link>${canonical}</link>
+      <guid isPermaLink="false">${esc(`${p.id}:overview`)}</guid>
       <pubDate>${PUB_UTC}</pubDate>
       <category>${esc(p.category)}</category>
       <description>${esc(p.description)}</description>
     </item>
     <item>
       <title>${esc(`${p.name} Floor Plans, Carpet Area & Master Layout`)}</title>
-      <link>${canonical}#plans</link>
-      <guid isPermaLink="true">${canonical}#plans</guid>
+      <link>${canonical}</link>
+      <guid isPermaLink="false">${esc(`${p.id}:plans`)}</guid>
       <pubDate>${PUB_UTC}</pubDate>
       <category>Floor Plans</category>
       <description>${esc(`Configurations: ${p.configs}. Carpet / Plot range: ${bp.carpet}. Precincts: ${bp.zones.map((z) => z.name).join(", ")}.`)}</description>
     </item>
     <item>
       <title>${esc(`${p.name} Technical Specs & MahaRERA Artifacts`)}</title>
-      <link>${canonical}#artifacts</link>
-      <guid isPermaLink="true">${canonical}#artifacts</guid>
+      <link>${canonical}</link>
+      <guid isPermaLink="false">${esc(`${p.id}:specs`)}</guid>
       <pubDate>${PUB_UTC}</pubDate>
       <category>Specifications</category>
       <description>${esc(`Status: ${p.status}. Registration: ${bp.rera}. Location: ${p.location}.`)}</description>

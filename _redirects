@@ -1,0 +1,32 @@
+# Clean Project + Location Canonical 301 Redirect Aliases (Cloudflare Pages)
+# Preserves indexed canonical URLs under /projects/<slug>/ & /locations/<corridor>/
+# while forwarding short project+location URLs with HTTP 301 (zero duplicates, zero 404s).
+
+# Flagship & Key Project + Location Aliases
+/krisala-hiranandani-nagpur-township   /projects/krisala-hiranandani-nagpur-township/ 301
+/nagpur-golf-township                  /projects/krisala-hiranandani-nagpur-township/ 301
+/krisala-nagpur-wardha-road-mihan      /projects/krisala-hiranandani-nagpur-township/ 301
+/krisala-hiranandani-township-hinjawadi /projects/krisala-hiranandani-township/ 301
+/krisala-aventis-tathawade             /projects/krisala-aventis/ 301
+/krisala-central-wakad                 /projects/krisala-central-wakad/ 301
+/krisala-zoy-plus-hinjawadi            /projects/krisala-zoy-plus/ 301
+/krisala-land-of-dreams-lonavala       /projects/krisala-land-of-dreams/ 301
+/41-luxovert-tathawade                 /projects/41-luxovert/ 301
+/41-zillenia-punawale                  /projects/41-zillenia/ 301
+/41-west-world-balewadi                /projects/41-west-world/ 301
+/41-commune-wakad                      /projects/41-commune-wakad/ 301
+/41-commune-hinjawadi                  /projects/41-commune-hinjawadi/ 301
+/krisala-shakai-tathawade              /projects/krisala-shakai/ 301
+
+# Short Corridor / Location Aliases
+/nagpur                                /locations/nagpur/ 301
+/hinjawadi                             /locations/hinjawadi/ 301
+/tathawade                             /locations/tathawade/ 301
+/wakad                                 /locations/wakad/ 301
+/punawale                              /locations/punawale/ 301
+/balewadi                              /locations/balewadi/ 301
+/ravet                                 /locations/ravet/ 301
+/mamurdi                               /locations/mamurdi/ 301
+/hadapsar                              /locations/hadapsar/ 301
+/lonavala                              /locations/vadgaon-lonavala/ 301
+/vadgaon-lonavala                      /locations/vadgaon-lonavala/ 301

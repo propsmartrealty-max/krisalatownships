@@ -14,7 +14,7 @@ const TOOLS = [
   {
     name: "list_projects",
     description:
-      "List or filter all 25 Krisala Developers projects across Pune & PCMC by category, status, corridor, or keyword query.",
+      "List or filter all 26 Krisala Developers projects across Pune, PCMC & Nagpur by category, status, corridor, or keyword query.",
     inputSchema: {
       type: "object",
       properties: {
@@ -41,7 +41,7 @@ const TOOLS = [
   },
   {
     name: "search_projects",
-    description: "Full-text search across all 25 Krisala Developers projects by name, location, tagline, or description.",
+    description: "Full-text search across all 26 Krisala Developers projects across Pune, PCMC & Nagpur by name, location, tagline, or description.",
     inputSchema: {
       type: "object",
       properties: { query: { type: "string" } },
@@ -231,7 +231,7 @@ export async function onRequestPost(context) {
       id,
       result: {
         resources: [
-          { uri: "https://krisalatownships.com/projects-feed.json", name: "All 25 Krisala Projects (JSON Feed v1.1)", mimeType: "application/feed+json" },
+          { uri: "https://krisalatownships.com/projects-feed.json", name: "All 26 Krisala Projects (JSON Feed v1.1)", mimeType: "application/feed+json" },
           { uri: "https://krisalatownships.com/llms.txt", name: "Krisala Portfolio LLM Summary", mimeType: "text/plain" },
           { uri: "https://krisalatownships.com/llms-full.txt", name: "Krisala Full LLM Knowledge Base", mimeType: "text/plain" },
           { uri: "https://krisalatownships.com/sitemap.xml", name: "XML Sitemap (52 URLs)", mimeType: "application/xml" },

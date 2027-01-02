@@ -52,7 +52,7 @@ export async function onRequest(context) {
     });
   }
 
-  if (!wantsMarkdown || request.method !== "GET") {
+  if (!wantsMarkdown || (request.method !== "GET" && request.method !== "HEAD")) {
     return next();
   }
 
